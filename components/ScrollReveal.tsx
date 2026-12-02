@@ -110,7 +110,7 @@ export default function ScrollReveal({
   };
 
   return (
-    <div ref={domRef} style={getAnimationStyles()} className={className}>
+    <div ref={domRef} style={getAnimationStyles()} className={`w-full ${className}`}>
       {children}
     </div>
   );

@@ -28,7 +28,7 @@ export default function AboutPage() {
       {/* 1. HEADER BANNER */}
       <section className="bg-gradient-to-b from-brand-950 via-brand-900 to-[#23120f] text-white py-10 sm:py-14 lg:py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-brand-500/15 blur-3xl pointer-events-none animate-pulse-slow" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <ScrollReveal animation="fade-down">
             <div className="max-w-3xl space-y-3 sm:space-y-4">
               <span className="text-cream-200 font-semibold tracking-wider text-xs uppercase bg-white/10 px-3.5 py-1.5 rounded-full border border-white/10 shadow-sm inline-flex items-center gap-1.5">
@@ -48,7 +48,7 @@ export default function AboutPage() {
 
       {/* 2. STORY & FOUNDER SECTION - ASYMMETRIC TABLET SHAPE */}
       <section id="story" className="py-12 sm:py-20 bg-cream-50 relative">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
             <div className="lg:col-span-7 space-y-5">
@@ -126,7 +126,7 @@ export default function AboutPage() {
 
       {/* 3. LEADERSHIP & GOVERNANCE - ASYMMETRIC CREST SHAPES */}
       <section id="governance" className="py-12 sm:py-20 bg-cream-100/60 border-t border-cream-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
@@ -203,7 +203,7 @@ export default function AboutPage() {
 
       {/* 4. VISION & MISSION - INTERLOCKING YIN-YANG CURVED PAIR */}
       <section id="vision" className="py-12 sm:py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
             {/* Vision: Left Curved */}
@@ -302,7 +302,7 @@ export default function AboutPage() {
 
       {/* 6. OUR TEAM - DYNAMIC SCALLOPED SHAPES */}
       <section id="team" className="py-12 sm:py-20 bg-cream-100/60 border-t border-cream-200">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
               <span className="text-[10px] sm:text-xs font-bold tracking-wider text-brand-800 uppercase bg-cream-200 px-3 py-1 rounded-full border border-cream-300">
@@ -431,7 +431,7 @@ export default function AboutPage() {
 
       {/* 7. VERTICALS BREAKDOWN - SLANTED PANELS */}
       <section id="verticals" className="py-12 sm:py-20 bg-cream-50 border-t border-cream-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">

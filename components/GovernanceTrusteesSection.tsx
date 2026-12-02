@@ -41,8 +41,12 @@ const TRUSTEE_CARDS: TrusteeCard[] = [
 
 export default function GovernanceTrusteesSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-white border-t border-slate-100 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light border-t border-slate-100 relative overflow-hidden">
+      <div
+        className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Section Heading */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">
@@ -73,7 +77,7 @@ export default function GovernanceTrusteesSection() {
             <ScrollReveal key={card.name} animation="fade-up" delay={idx * 70}>
               <div className="h-full bg-white rounded-2xl p-6 sm:p-7 text-center border border-slate-100 border-t-[3px] border-t-[#D6AD60] shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col items-center group">
                 {/* Navy Circular Initials Medallion with Gold Border */}
-                <div className="w-20 h-20 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                <div className="w-20 h-20 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] ring-4 ring-[#D6AD60]/15 text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md group-hover:scale-105 group-hover:ring-[#D6AD60]/35 transition-all duration-300">
                   {card.initials}
                 </div>
 

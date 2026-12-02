@@ -28,7 +28,7 @@ export default function WhereWeWorkPage() {
       {/* 1. Header Banner */}
       <section className="bg-gradient-to-b from-brand-950 via-brand-900 to-[#23120f] text-white py-10 sm:py-14 lg:py-16 relative overflow-hidden">
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-500/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <ScrollReveal animation="fade-down">
             <div className="max-w-3xl space-y-3 sm:space-y-4">
               <span className="text-cream-200 font-semibold tracking-wider text-[10px] sm:text-xs uppercase bg-white/10 px-3 py-1 rounded-full border border-white/10 inline-flex items-center gap-1.5 shadow-sm">
@@ -48,7 +48,7 @@ export default function WhereWeWorkPage() {
 
       {/* 2. Metrics Row - Circular Dials */}
       <section className="py-6 sm:py-10 bg-cream-50 border-b border-cream-200">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 text-center">
             
             <ScrollReveal animation="fade-up" delay={50}>
@@ -89,7 +89,7 @@ export default function WhereWeWorkPage() {
 
       {/* 3. Map Showcase & Interactive District Explorer */}
       <section id="districts" className="py-10 sm:py-20 bg-cream-100/60">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
             
@@ -262,7 +262,7 @@ export default function WhereWeWorkPage() {
 
       {/* 4. Training Centres Section - Asymmetric Field Hubs */}
       <section id="training-centres" className="py-12 sm:py-20 bg-cream-50 border-t border-cream-200">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
               <span className="text-[10px] sm:text-xs font-bold tracking-wider text-brand-800 uppercase bg-cream-200 px-3 py-1 rounded-full border border-cream-300">
@@ -375,7 +375,7 @@ export default function WhereWeWorkPage() {
 
       {/* 5. Partner Institutions Section */}
       <section id="institutions" className="py-12 sm:py-20 bg-brand-950 text-white border-t border-brand-900">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
               <span className="text-[10px] sm:text-xs font-bold tracking-wider text-cream-200 uppercase bg-brand-900 px-3 py-1 rounded-full border border-brand-700">

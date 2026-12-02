@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import BackToTop from '@/components/BackToTop';
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -37,10 +38,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="min-h-screen flex flex-col bg-cream-50 text-cream-950 antialiased selection:bg-brand-800 selection:text-cream-50">
+      <body className="min-h-screen flex flex-col bg-white text-slate-900 antialiased selection:bg-[#193B8A] selection:text-white">
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
+        <BackToTop />
       </body>
     </html>
   );

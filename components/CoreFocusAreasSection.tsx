@@ -6,8 +6,6 @@ import {
   HeartPulse,
   GraduationCap,
   Leaf,
-  Users,
-  TrendingUp,
   Check,
   ArrowRight,
   LucideIcon
@@ -73,45 +71,21 @@ const FOCUS_CARDS: FocusCard[] = [
     icon: Leaf,
     topBorderClass: 'border-t-[#193B8A]',
     iconBgClass: 'bg-[#193B8A]'
-  },
-  {
-    number: '04',
-    title: 'Community Development',
-    description:
-      'Strengthening village self-governance, tribal welfare, school outreach and grassroots social cohesion across 200+ villages in Odisha.',
-    items: [
-      'Village Infrastructure & Water',
-      'Tribal & Coastal Outreach',
-      'Gram Sabha Mobilisation',
-      'Rural Youth Eco-Clubs'
-    ],
-    href: '/where-we-work',
-    icon: Users,
-    topBorderClass: 'border-t-[#D6AD60]',
-    iconBgClass: 'bg-[#0B1B38]'
-  },
-  {
-    number: '05',
-    title: 'Livelihood & Socio-Economic Empowerment',
-    description:
-      'Supporting women Self-Help Groups (SHGs), micro-enterprises, agricultural value chains and CSR-backed financial independence.',
-    items: [
-      'Women SHG Micro-Enterprises',
-      'DDU-GKY & PMKVY Placement',
-      'Green Energy & Solar Trades',
-      'Financial Inclusion Drives'
-    ],
-    href: '/impact',
-    icon: TrendingUp,
-    topBorderClass: 'border-t-[#193B8A]',
-    iconBgClass: 'bg-[#193B8A]'
   }
 ];
 
 export default function CoreFocusAreasSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#F4F7FB] border-t border-slate-200/70 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section className="py-16 sm:py-20 lg:py-24 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70 relative overflow-hidden">
+      <div
+        className="absolute -top-24 right-1/4 w-96 h-96 bg-[#193B8A]/5 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute -bottom-24 left-1/4 w-80 h-80 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Section Heading */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">
@@ -124,7 +98,7 @@ export default function CoreFocusAreasSection() {
             </div>
 
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-[2.25rem] font-bold text-[#0B1B38] leading-tight mt-3">
-              Five Areas. One Purpose: Healthier, Greener, Skilled Communities
+              Three Areas. One Purpose: Healthier, Greener, Skilled Communities
             </h2>
 
             <div className="w-10 h-[2px] bg-[#D6AD60] mx-auto my-4" />
@@ -137,66 +111,66 @@ export default function CoreFocusAreasSection() {
           </div>
         </ScrollReveal>
 
-        {/* 5 Cards: 3 on first row + 2 centered underneath on lg+ */}
-        <div className="mt-12 sm:mt-14 flex flex-wrap justify-center gap-6 lg:gap-7">
+        {/* 3 Equal-Height Focus Area Cards */}
+        <div className="mt-12 sm:mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7 max-w-6xl mx-auto">
           {FOCUS_CARDS.map((card, idx) => {
             const Icon = card.icon;
             return (
-              <div
+              <ScrollReveal
                 key={card.number}
-                className="w-full md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1.25rem)] max-w-[360px]"
+                animation="fade-up"
+                delay={idx * 80}
+                className="h-full"
               >
-                <ScrollReveal animation="fade-up" delay={idx * 70}>
-                  <div
-                    className={`h-full bg-white rounded-2xl p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 border-t-[3px] ${card.topBorderClass} hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group`}
-                  >
-                    <div>
-                      {/* Top Row: Icon Box + Oversized Pale Number */}
-                      <div className="flex items-start justify-between">
-                        <div
-                          className={`w-11 h-11 rounded-xl ${card.iconBgClass} text-white flex items-center justify-center shadow-md group-hover:scale-105 transition-transform`}
-                        >
-                          <Icon className="w-5 h-5" />
-                        </div>
-                        <span className="font-serif text-4xl font-bold text-slate-100 select-none leading-none">
-                          {card.number}
-                        </span>
-                      </div>
-
-                      {/* Card Heading */}
-                      <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0B1B38] mt-5 leading-snug group-hover:text-[#193B8A] transition-colors">
-                        {card.title}
-                      </h3>
-
-                      {/* Card Description */}
-                      <p className="text-xs text-slate-500 leading-relaxed mt-2.5">
-                        {card.description}
-                      </p>
-
-                      {/* Gold Checkmark Focus List */}
-                      <ul className="space-y-2 mt-5 text-[11px] sm:text-xs text-slate-700">
-                        {card.items.map((item, itemIdx) => (
-                          <li key={itemIdx} className="flex items-start gap-2">
-                            <Check className="w-3.5 h-3.5 text-[#B69148] flex-shrink-0 mt-0.5" />
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    {/* Footer Link */}
-                    <div className="pt-5 mt-3">
-                      <Link
-                        href={card.href}
-                        className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-bold text-[#8E6F3E] hover:text-[#0B1B38] transition-colors group/link"
+                <div
+                  className={`h-full bg-white rounded-2xl p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 border-t-[3px] ${card.topBorderClass} hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group`}
+                >
+                  <div>
+                    {/* Top Row: Icon Box + Oversized Pale Number */}
+                    <div className="flex items-start justify-between">
+                      <div
+                        className={`w-11 h-11 rounded-xl ${card.iconBgClass} text-white flex items-center justify-center shadow-md group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300`}
                       >
-                        <span>Explore this area</span>
-                        <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform" />
-                      </Link>
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <span className="font-serif text-4xl font-bold text-slate-100 select-none leading-none">
+                        {card.number}
+                      </span>
                     </div>
+
+                    {/* Card Heading */}
+                    <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0B1B38] mt-5 leading-snug group-hover:text-[#193B8A] transition-colors">
+                      {card.title}
+                    </h3>
+
+                    {/* Card Description */}
+                    <p className="text-xs text-slate-500 leading-relaxed mt-2.5">
+                      {card.description}
+                    </p>
+
+                    {/* Gold Checkmark Focus List */}
+                    <ul className="space-y-2 mt-5 text-[11px] sm:text-xs text-slate-700">
+                      {card.items.map((item, itemIdx) => (
+                        <li key={itemIdx} className="flex items-start gap-2">
+                          <Check className="w-3.5 h-3.5 text-[#B69148] flex-shrink-0 mt-0.5" />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                </ScrollReveal>
-              </div>
+
+                  {/* Footer Link */}
+                  <div className="pt-5 mt-3">
+                    <Link
+                      href={card.href}
+                      className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-bold text-[#8E6F3E] hover:text-[#0B1B38] transition-colors group/link"
+                    >
+                      <span>Explore this area</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform" />
+                    </Link>
+                  </div>
+                </div>
+              </ScrollReveal>
             );
           })}
         </div>

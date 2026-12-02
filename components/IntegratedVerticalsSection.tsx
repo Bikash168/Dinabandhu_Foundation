@@ -11,8 +11,16 @@ const STEP_NUMBERS = ['01', '02', '03'];
 
 export default function IntegratedVerticalsSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-white border-t border-slate-100 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light border-t border-slate-100 relative overflow-hidden">
+      <div
+        className="absolute top-1/3 -right-24 w-72 h-72 bg-[#193B8A]/5 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute bottom-10 -left-24 w-72 h-72 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Section Heading */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">
@@ -43,7 +51,7 @@ export default function IntegratedVerticalsSection() {
             const shortName = v.name.replace(' of Technology', '');
             return (
               <ScrollReveal key={v.name} animation="fade-up" delay={idx * 90}>
-                <div className="h-full bg-white rounded-2xl p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                <div className="h-full bg-white rounded-2xl p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 border-t-[3px] border-t-transparent hover:border-t-[#D6AD60] hover:-translate-y-1.5 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group">
                   <div>
                     {/* Top Row: Gold Step Number + Official Entity Logo */}
                     <div className="flex items-start justify-between gap-4">

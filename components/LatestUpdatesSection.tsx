@@ -42,8 +42,12 @@ const UPDATE_CARDS: UpdateCard[] = [
 
 export default function LatestUpdatesSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#F4F7FB] border-t border-slate-200/70 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <section className="py-16 sm:py-20 lg:py-24 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70 relative overflow-hidden">
+      <div
+        className="absolute -top-20 left-1/4 w-72 h-72 bg-[#2563EB]/5 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Centered Header */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">

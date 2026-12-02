@@ -47,18 +47,19 @@ const CORE_VALUES: CoreValueItem[] = [
 
 export default function MissionVisionSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#0B1B38] text-white relative overflow-hidden">
-      {/* Subtle Radial Glows matching reference screenshot */}
+    <section className="py-16 sm:py-20 lg:py-24 bg-[#0B1B38] bg-texture-dark-grid text-white relative overflow-hidden">
+      {/* Subtle Grain & Radial Glows matching reference screenshot */}
+      <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       <div
-        className="absolute -top-24 -right-24 w-96 h-96 bg-[#1E40AF]/25 rounded-full blur-3xl pointer-events-none"
+        className="animate-float-gentle absolute -top-24 -right-24 w-96 h-96 bg-[#1E40AF]/25 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute -bottom-24 -left-24 w-96 h-96 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
+        className="animate-float-gentle absolute -bottom-24 -left-24 w-96 h-96 bg-[#D6AD60]/12 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Section Heading */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">
@@ -82,8 +83,8 @@ export default function MissionVisionSection() {
         <div className="mt-10 sm:mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
           {/* Card 1: Our Vision */}
           <ScrollReveal animation="fade-up" delay={60}>
-            <div className="h-full bg-[#152544]/75 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/45 transition-all duration-300">
-              <div className="w-11 h-11 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md">
+            <div className="h-full bg-[#152544]/80 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all duration-300 group">
+              <div className="w-11 h-11 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
                 <Binoculars className="w-5 h-5" />
               </div>
 
@@ -108,8 +109,8 @@ export default function MissionVisionSection() {
 
           {/* Card 2: Our Mission */}
           <ScrollReveal animation="fade-up" delay={140}>
-            <div className="h-full bg-[#152544]/75 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/45 transition-all duration-300">
-              <div className="w-11 h-11 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md">
+            <div className="h-full bg-[#152544]/80 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all duration-300 group">
+              <div className="w-11 h-11 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-110 group-hover:-rotate-3 transition-transform duration-300">
                 <Target className="w-5 h-5" />
               </div>
 

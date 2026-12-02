@@ -101,8 +101,12 @@ export default function MomentsGallerySection() {
   }, [hoveredCard]);
 
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#FFF1F6] border-t border-rose-100/80 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-16 sm:py-20 lg:py-24 bg-[#FFF1F6] bg-texture-diagonal-light border-t border-rose-100/80 relative overflow-hidden">
+      <div
+        className="absolute -top-24 -right-24 w-80 h-80 bg-[#D6AD60]/12 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Header Row */}
         <ScrollReveal animation="fade-up">
           <div className="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">

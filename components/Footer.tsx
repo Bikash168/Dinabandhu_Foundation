@@ -26,9 +26,10 @@ const FOCUS_AREA_LINKS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0B1B38] text-slate-300 border-t border-white/10">
+    <footer className="bg-[#0B1B38] bg-texture-dark-grid text-slate-300 border-t border-white/10 relative overflow-hidden">
+      <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       {/* Main 4-Column Footer */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10 sm:pt-14 sm:pb-12">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 pt-12 pb-10 sm:pt-14 sm:pb-12 relative z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
           {/* Col 1: Brand, Heritage Summary & Social Icons */}
           <div className="sm:col-span-2 lg:col-span-4 space-y-4">
@@ -137,8 +138,8 @@ export default function Footer() {
       </div>
 
       {/* Bottom Copyright & Legal Row */}
-      <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] sm:text-xs text-slate-400 text-center sm:text-left">
+      <div className="border-t border-white/10 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] sm:text-xs text-slate-400 text-center sm:text-left">
           <p>
             © 1999–2026 Dinabandhu Foundation. All Rights Reserved. Regd. under Indian Trust Act 1882.
           </p>

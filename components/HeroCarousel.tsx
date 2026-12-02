@@ -107,44 +107,47 @@ export default function HeroCarousel() {
                 fill
                 sizes="100vw"
                 priority={idx === 0}
-                className="object-cover object-center"
+                className={`object-cover object-center ${
+                  isActive ? 'animate-ken-burns' : ''
+                }`}
               />
             </div>
           );
         })}
 
-        {/* Lightened Deep Navy Filter Overlays so carousel photos remain clearly visible */}
+        {/* Lightened Deep Navy Filter Overlays + subtle grain texture */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#0B1B38]/75 via-[#0F2347]/45 to-[#0B1B38]/25" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0B1B38]/70 via-transparent to-[#0B1B38]/20" />
+        <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       </div>
 
       {/* Main Content Area */}
-      <div className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 flex-1 flex items-center py-10 sm:py-12 lg:py-14">
+      <div className="relative z-10 max-w-7xl w-full mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 flex-1 flex items-center py-8 sm:py-12 lg:py-12">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center w-full">
           {/* Left Column: Eyebrow, Serif Display Heading, Intro & Dual Pill CTAs */}
-          <div className="lg:col-span-7 space-y-4 sm:space-y-6 text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#D6AD60]/40 bg-[#0B1B38]/60 backdrop-blur-md text-[10px] sm:text-xs font-semibold tracking-[0.16em] text-slate-100 uppercase shadow-sm">
+          <div className="lg:col-span-7 space-y-4 sm:space-y-5 text-left">
+            <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full border border-[#D6AD60]/40 bg-[#0B1B38]/60 backdrop-blur-md text-[9px] xs:text-[10px] sm:text-xs font-semibold tracking-[0.14em] sm:tracking-[0.16em] text-slate-100 uppercase shadow-sm max-w-full">
               <span className="w-1.5 h-1.5 rounded-full bg-[#D6AD60] flex-shrink-0" />
-              <span>DINABANDHU FOUNDATION • EST. 1999 • BHUBANESWAR, ODISHA</span>
+              <span className="truncate">DINABANDHU FOUNDATION • EST. 1999 • BHUBANESWAR, ODISHA</span>
             </div>
 
-            <h1 className="font-serif text-3xl xs:text-4xl sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem] font-bold tracking-tight text-white leading-[1.12] drop-shadow-md">
+            <h1 className="font-serif text-[1.75rem] xs:text-3xl sm:text-4xl lg:text-[3rem] xl:text-[3.5rem] font-bold tracking-tight text-white leading-[1.14] drop-shadow-md">
               Nurturing Healthy Communities,{' '}
               <span className="text-[#D6AD60]">Resilient Ecosystems</span> &amp;
               Skilled Lives
             </h1>
 
-            <p className="text-sm sm:text-base lg:text-[17px] text-slate-100 max-w-xl font-normal leading-relaxed drop-shadow-sm">
+            <p className="text-xs xs:text-sm sm:text-base lg:text-[16px] text-slate-100 max-w-xl font-normal leading-relaxed drop-shadow-sm">
               Founded by Mrs. Shovana Devi in memory of (Late) Sri Dinabandhu
               Panigrahi, Dinabandhu Foundation bridges world-standard education
               with grassroots socio-economic empowerment across Health,
               Environment and Skill Development in Odisha.
             </p>
 
-            <div className="pt-1 flex flex-wrap items-center gap-3.5 sm:gap-4">
+            <div className="pt-1 flex flex-col xs:flex-row flex-wrap items-stretch xs:items-center gap-3 sm:gap-4">
               <Link
                 href="/what-we-do"
-                className="inline-flex items-center justify-center gap-2 bg-[#D6AD60] hover:bg-[#c89d4c] text-[#0B1B38] font-bold px-6 sm:px-7 py-3 sm:py-3.5 rounded-full shadow-lg hover:shadow-[#D6AD60]/25 transition-all transform hover:-translate-y-0.5 active:scale-95 text-xs sm:text-sm group"
+                className="btn-shine inline-flex items-center justify-center gap-2 bg-[#D6AD60] hover:bg-[#c89d4c] text-[#0B1B38] font-bold px-6 sm:px-7 py-3 sm:py-3.5 rounded-full shadow-lg hover:shadow-[#D6AD60]/30 transition-all transform hover:-translate-y-0.5 active:scale-95 text-xs sm:text-sm group"
               >
                 <span>Explore Our Work</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -160,17 +163,17 @@ export default function HeroCarousel() {
           </div>
 
           {/* Right Column: Dynamic Frosted Glass Pillar Card + Floating White Seal */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end w-full pt-4 lg:pt-0">
+          <div className="lg:col-span-5 flex justify-center lg:justify-end w-full pt-6 sm:pt-8 lg:pt-0">
             <div className="relative w-full max-w-sm sm:max-w-md">
               {/* Circular White Seal Stamp Overlapping Top-Right */}
               <div
-                className="absolute -top-7 right-2 sm:-top-10 sm:-right-7 z-20 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-2xl border border-white/80 flex items-center justify-center p-1"
+                className="absolute -top-7 right-2 sm:-top-9 sm:-right-5 z-20 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-2xl border border-white/80 flex items-center justify-center p-1"
                 aria-hidden="true"
               >
-                {/* Circular text ring around SDG logo */}
+                {/* Gently orbiting circular text ring around SDG logo */}
                 <svg
                   viewBox="0 0 120 120"
-                  className="absolute inset-0 w-full h-full pointer-events-none"
+                  className="absolute inset-0 w-full h-full pointer-events-none animate-spin-slow"
                 >
                   <defs>
                     <path
@@ -249,11 +252,11 @@ export default function HeroCarousel() {
       </div>
 
       {/* Bottom Interactive Carousel Tabs + Scroll Cue */}
-      <div className="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-5 sm:pb-6">
+      <div className="relative z-10 max-w-7xl w-full mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 pb-5 sm:pb-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           {/* 3 Slide Switcher Tabs with Gold Active Line */}
           <div
-            className="grid grid-cols-3 gap-4 sm:gap-8 w-full sm:max-w-2xl"
+            className="grid grid-cols-3 gap-2.5 sm:gap-8 w-full sm:max-w-2xl"
             role="tablist"
             aria-label="Hero Focus Areas Carousel"
           >

@@ -69,9 +69,11 @@ export default function GetInvolvedCtaSection() {
           className="object-cover object-center opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0B1B38]/90 via-[#0E2246]/80 to-[#0B1B38]/95" />
+        <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+        <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Centered Heading */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">
@@ -108,7 +110,7 @@ export default function GetInvolvedCtaSection() {
                   className="h-full bg-[#152647]/80 backdrop-blur-md border border-white/15 rounded-2xl p-6 text-left hover:border-[#D6AD60]/55 hover:-translate-y-1 transition-all duration-300 shadow-xl flex flex-col justify-between group"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                    <div className="w-10 h-10 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
 
@@ -159,7 +161,7 @@ export default function GetInvolvedCtaSection() {
               <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 items-stretch lg:items-end justify-center">
                 <Link
                   href="/csr-partnerships"
-                  className="inline-flex items-center justify-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-[13px] px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all whitespace-nowrap group"
+                  className="btn-shine inline-flex items-center justify-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-[13px] px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all whitespace-nowrap group"
                 >
                   <span>Explore CSR Collaboration</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

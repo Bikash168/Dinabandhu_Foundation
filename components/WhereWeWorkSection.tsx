@@ -9,8 +9,12 @@ import { ODISHA_DISTRICTS, UN_SDGS } from '@/data/foundationData';
 
 export default function WhereWeWorkSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-white border-t border-slate-100 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 sm:space-y-20 lg:space-y-24">
+    <section className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light border-t border-slate-100 relative overflow-hidden">
+      <div
+        className="absolute -top-20 -left-20 w-80 h-80 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-16 sm:space-y-20 lg:space-y-24 relative z-10">
         {/* Part 1: Where We Work (Left Narrative & District Chips, Right Odisha Map Card) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center max-w-6xl mx-auto">
           {/* Left Content */}
@@ -61,7 +65,7 @@ export default function WhereWeWorkSection() {
               <div className="pt-5">
                 <Link
                   href="/where-we-work"
-                  className="inline-flex items-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all group"
+                  className="btn-shine inline-flex items-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 group"
                 >
                   <span>Explore District Profiles</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -72,7 +76,7 @@ export default function WhereWeWorkSection() {
 
           {/* Right Map Image in Soft Slate Card */}
           <div className="lg:col-span-6 flex justify-center w-full">
-            <ScrollReveal animation="fade-left">
+            <ScrollReveal animation="fade-left" className="w-full flex justify-center">
               <div className="bg-[#F4F6FA] p-4 sm:p-5 rounded-2xl border border-slate-200/70 shadow-sm max-w-md w-full">
                 <div className="relative rounded-xl overflow-hidden border border-slate-200 bg-white aspect-[4/3.1] flex items-center justify-center">
                   <Image
@@ -115,7 +119,7 @@ export default function WhereWeWorkSection() {
           <div className="mt-8 sm:mt-10 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-5">
             {UN_SDGS.map((sdg, idx) => (
               <ScrollReveal key={sdg.sdg} animation="fade-up" delay={idx * 70}>
-                <div className="h-full bg-white rounded-2xl p-5 sm:p-6 border border-slate-100 border-t-[3px] border-t-[#193B8A] shadow-[0_10px_30px_-10px_rgba(11,27,56,0.08)] hover:-translate-y-1 hover:shadow-xl transition-all duration-300 group">
+                <div className="h-full bg-white rounded-2xl p-5 sm:p-6 border border-slate-100 border-t-[3px] border-t-[#193B8A] hover:border-t-[#D6AD60] shadow-[0_10px_30px_-10px_rgba(11,27,56,0.08)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 group">
                   <span className="text-[10px] font-bold tracking-widest text-[#B69148] uppercase block">
                     {sdg.sdg}
                   </span>

@@ -76,7 +76,7 @@ export default function ImpactPage() {
       {/* 1. Header Banner */}
       <section className="bg-gradient-to-b from-brand-950 via-brand-900 to-[#23120f] text-white py-10 sm:py-14 lg:py-16 relative overflow-hidden">
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-500/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <ScrollReveal animation="fade-down">
             <div className="max-w-3xl space-y-3 sm:space-y-4">
               <span className="text-cream-200 font-semibold tracking-wider text-xs uppercase bg-white/10 px-3.5 py-1.5 rounded-full border border-white/10 inline-flex items-center gap-1.5 shadow-sm">
@@ -119,7 +119,7 @@ export default function ImpactPage() {
 
       {/* 3. UN SDGs Alignment Grid with Token Shapes */}
       <section className="py-12 sm:py-20 bg-cream-100/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
@@ -202,7 +202,7 @@ export default function ImpactPage() {
 
       {/* 4. Stories of Change in Asymmetric Quote Shells */}
       <section className="py-12 sm:py-20 bg-cream-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <ScrollReveal animation="fade-up">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">

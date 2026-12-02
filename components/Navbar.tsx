@@ -287,15 +287,15 @@ export default function Navbar() {
         ref={navRef}
         className="w-full sticky top-0 z-40 bg-[#0504A5] text-white shadow-md border-b border-white/10"
       >
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-12 xl:px-16">
           <div className="flex items-center justify-between h-16 sm:h-20 gap-3">
             {/* Left: Official Logo in Crisp White Seal */}
             <Link
               href="/"
-              className="flex items-center gap-2.5 flex-shrink-0 group"
+              className="flex items-center gap-2.5 flex-shrink-0 lg:flex-shrink-0 min-w-0 group"
               aria-label="Dinabandhu Foundation Home"
             >
-              <div className="relative w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-white/25 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
+              <div className="relative w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-white/25 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
                 <Image
                   src="/images/logo.png"
                   alt="Dinabandhu Foundation Official Seal"
@@ -306,10 +306,10 @@ export default function Navbar() {
                 />
               </div>
               <div className="flex flex-col lg:hidden min-w-0">
-                <span className="font-bold text-sm sm:text-base text-white tracking-tight leading-tight truncate">
+                <span className="font-bold text-xs xs:text-sm sm:text-base text-white tracking-tight leading-tight truncate">
                   DINABANDHU FOUNDATION
                 </span>
-                <span className="text-[10px] text-blue-100/90 truncate">
+                <span className="text-[9px] xs:text-[10px] text-blue-100/90 truncate">
                   Est. 1999 • Bhubaneswar, Odisha
                 </span>
               </div>
@@ -317,7 +317,7 @@ export default function Navbar() {
 
             {/* Center/Right: Desktop Horizontal Navigation Links + Submenu Dropdowns */}
             <nav
-              className="hidden lg:flex items-center justify-center gap-3.5 xl:gap-5 2xl:gap-6 flex-1 min-w-0"
+              className="hidden lg:flex items-center justify-center gap-2.5 xl:gap-4 2xl:gap-5 flex-1 min-w-0"
               aria-label="Primary Navigation"
             >
               {NAV_ITEMS.map((item) => {
@@ -329,7 +329,7 @@ export default function Navbar() {
                     <Link
                       key={item.id}
                       href={item.href}
-                      className="font-serif text-[13px] xl:text-[15px] text-white hover:text-amber-200 transition-colors whitespace-nowrap py-2"
+                      className="font-serif text-[12.5px] xl:text-[14px] 2xl:text-[15px] text-white hover:text-amber-200 transition-colors whitespace-nowrap py-2"
                     >
                       {item.label}
                     </Link>
@@ -348,7 +348,7 @@ export default function Navbar() {
                         href={item.href}
                         onClick={() => setOpenDropdown(null)}
                         onFocus={() => setOpenDropdown(item.id)}
-                        className="inline-flex items-center gap-1 font-serif text-[13px] xl:text-[15px] text-white hover:text-amber-200 transition-colors whitespace-nowrap py-2"
+                        className="inline-flex items-center gap-1 font-serif text-[12.5px] xl:text-[14px] 2xl:text-[15px] text-white hover:text-amber-200 transition-colors whitespace-nowrap py-2"
                         aria-expanded={isOpen}
                         aria-haspopup="true"
                       >

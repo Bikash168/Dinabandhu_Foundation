@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import AnimatedCounter from './AnimatedCounter';
 
 const HIGHLIGHTS = [
   'Governed by Trustees Dr. B.B. Panigrahi, IRS (Retd.) and Mrs. Smita Panigrahi',
@@ -22,35 +23,45 @@ export default function AboutFounderSection() {
   return (
     <section
       id="hero-next-section"
-      className="py-14 sm:py-20 lg:py-24 bg-white relative overflow-hidden"
+      className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light relative overflow-hidden"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Subtle ambient glow accents */}
+      <div
+        className="absolute top-12 -left-24 w-72 h-72 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute bottom-10 right-0 w-80 h-80 bg-[#193B8A]/5 rounded-full blur-3xl pointer-events-none"
+        aria-hidden="true"
+      />
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Framed Portrait with Gold Corner Accent & Dark Navy 27+ Legacy Pill */}
-          <div className="lg:col-span-5 flex justify-center">
-            <ScrollReveal animation="fade-right">
-              <div className="relative w-full max-w-[340px] sm:max-w-[390px] mx-auto">
+          <div className="lg:col-span-5 flex justify-center px-3 sm:px-0">
+            <ScrollReveal animation="fade-right" className="w-full">
+              <div className="relative w-full max-w-[300px] xs:max-w-[340px] sm:max-w-[390px] mx-auto">
                 {/* Top-Left Thin Gold L-Bracket Decorative Border */}
                 <div
-                  className="absolute -top-3.5 -left-3.5 w-28 h-28 border-t-2 border-l-2 border-[#D6AD60] rounded-tl-3xl pointer-events-none"
+                  className="absolute -top-3.5 -left-3.5 w-28 h-28 border-t-2 border-l-2 border-[#D6AD60] rounded-tl-3xl pointer-events-none z-10"
                   aria-hidden="true"
                 />
 
                 {/* Portrait Card */}
-                <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200/80 bg-[#f5efe3] aspect-[4/4.3]">
+                <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl border border-slate-200/80 bg-[#f5efe3] aspect-[4/4.3]">
                   <Image
                     src="/images/dinabandhu-panigrahi.jpg"
                     alt="(Late) Sri Dinabandhu Panigrahi (1917–1997) — Visionary Educator from Coastal Odisha"
-                    fill
-                    sizes="(max-width: 1024px) 90vw, 400px"
-                    className="object-cover object-top"
+                    width={500}
+                    height={540}
+                    priority
+                    className="w-full h-full object-cover object-top"
                   />
                 </div>
 
                 {/* Bottom-Right Floating Dark Navy Legacy Badge */}
-                <div className="absolute -bottom-4 right-2 sm:-right-5 bg-[#0B1B38] text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl shadow-xl border border-white/10 flex items-center gap-3">
+                <div className="animate-float-gentle absolute -bottom-4 right-2 sm:-right-5 z-20 bg-[#0B1B38] text-white px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl shadow-2xl border border-[#D6AD60]/30 flex items-center gap-3">
                   <span className="font-serif text-xl sm:text-2xl font-bold text-[#D6AD60] leading-none">
-                    27+
+                    <AnimatedCounter value="27+" />
                   </span>
                   <div className="leading-tight">
                     <span className="block text-[11px] font-bold text-white">
@@ -115,7 +126,7 @@ export default function AboutFounderSection() {
                 {METRICS.map((m, idx) => (
                   <div key={idx}>
                     <span className="font-serif text-xl sm:text-2xl lg:text-[1.75rem] font-bold text-[#112A63] block leading-none">
-                      {m.value}
+                      <AnimatedCounter value={m.value} />
                     </span>
                     <span className="text-[10px] sm:text-xs text-slate-500 block mt-1.5">
                       {m.label}
@@ -145,7 +156,7 @@ export default function AboutFounderSection() {
               <div className="pt-5">
                 <Link
                   href="/about"
-                  className="inline-flex items-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-sm px-6 py-2.5 sm:py-3 rounded-full shadow-md hover:shadow-lg transition-all group"
+                  className="btn-shine inline-flex items-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-sm px-6 py-2.5 sm:py-3 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 group"
                 >
                   <span>Read More</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

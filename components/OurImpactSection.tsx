@@ -4,22 +4,25 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import AnimatedCounter from './AnimatedCounter';
 import { FOUNDATION_META } from '@/data/foundationData';
 
 export default function OurImpactSection() {
   return (
     <section className="py-16 sm:py-20 lg:py-24 bg-gradient-to-br from-[#22469E] via-[#1B3A86] to-[#132963] text-white relative overflow-hidden">
-      {/* Subtle Ambient Light Glows */}
+      {/* Texture & Subtle Ambient Light Glows */}
+      <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+      <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       <div
-        className="absolute -top-24 -right-24 w-96 h-96 bg-blue-400/15 rounded-full blur-3xl pointer-events-none"
+        className="animate-float-gentle absolute -top-24 -right-24 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-300/15 rounded-full blur-3xl pointer-events-none"
+        className="animate-float-gentle absolute -bottom-24 -left-24 w-96 h-96 bg-blue-300/15 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         {/* Section Heading */}
         <ScrollReveal animation="fade-up">
           <div className="text-center max-w-2xl mx-auto">
@@ -50,7 +53,7 @@ export default function OurImpactSection() {
             <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60}>
               <div className="h-full bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-7 text-center hover:bg-white/15 hover:border-[#D6AD60]/45 hover:-translate-y-1 transition-all duration-300 shadow-lg">
                 <span className="font-serif text-3xl sm:text-4xl font-bold text-[#D6AD60] block leading-none tracking-tight">
-                  {stat.value}
+                  <AnimatedCounter value={stat.value} />
                 </span>
                 <span className="text-xs sm:text-sm font-bold text-white block mt-2.5">
                   {stat.label}
@@ -68,7 +71,7 @@ export default function OurImpactSection() {
           <div className="mt-10 sm:mt-12 text-center">
             <Link
               href="/impact"
-              className="inline-flex items-center justify-center gap-2 bg-[#D6AD60] hover:bg-[#c89d4c] text-[#0B1B38] font-bold text-xs sm:text-sm px-7 py-3 sm:py-3.5 rounded-full shadow-lg hover:shadow-[#D6AD60]/25 transition-all transform hover:-translate-y-0.5 group"
+              className="btn-shine inline-flex items-center justify-center gap-2 bg-[#D6AD60] hover:bg-[#c89d4c] text-[#0B1B38] font-bold text-xs sm:text-sm px-7 py-3 sm:py-3.5 rounded-full shadow-lg hover:shadow-[#D6AD60]/30 transition-all transform hover:-translate-y-0.5 group"
             >
               <span>Read Impact Stories</span>
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

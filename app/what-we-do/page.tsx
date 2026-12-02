@@ -80,7 +80,7 @@ function WhatWeDoContent() {
       {/* 1. Header Banner */}
       <section className="bg-gradient-to-b from-brand-950 via-brand-900 to-[#23120f] text-white py-10 sm:py-12 lg:py-14 relative overflow-hidden">
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-500/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <ScrollReveal animation="fade-down">
             <div className="max-w-3xl space-y-3 sm:space-y-4">
               <span className="text-cream-200 font-semibold tracking-wider text-[10px] sm:text-xs uppercase bg-white/10 px-3 py-1 rounded-full border border-white/10 inline-flex items-center gap-1.5 shadow-sm">
@@ -100,7 +100,7 @@ function WhatWeDoContent() {
 
       {/* 2. Interactive Pillar Selector Tabs */}
       <section className="sticky top-16 sm:top-20 z-30 bg-white/95 backdrop-blur-md border-b border-cream-200 shadow-sm">
-        <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-3 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="flex overflow-x-auto no-scrollbar justify-start sm:justify-center py-2.5 sm:py-3 gap-2 sm:gap-4 px-2">
             {PILLARS.map((p) => {
               const isActive = activeTab === p.id;
@@ -134,7 +134,7 @@ function WhatWeDoContent() {
 
       {/* 3. Selected Pillar Spotlight in Asymmetric Curved Shell */}
       <section className="py-8 sm:py-12 bg-cream-100/60 border-b border-cream-200">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="zoom-in">
             <div className="bg-white rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl p-5 sm:p-8 lg:p-10 border-2 border-cream-200 shadow-xl">
               <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 sm:gap-6 pb-6 sm:pb-8 border-b border-cream-100">
@@ -228,7 +228,7 @@ function WhatWeDoContent() {
 
       {/* 4. 8 Focus Areas with Distinct Pillar-Specific Shapes */}
       <section className="py-10 sm:py-20 bg-cream-50">
-        <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           
           <ScrollReveal animation="fade-up">
             <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-8 sm:mb-14">
