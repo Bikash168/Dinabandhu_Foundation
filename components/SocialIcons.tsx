@@ -5,7 +5,7 @@ import { Facebook, Instagram, Linkedin, Twitter, Youtube } from 'lucide-react';
 import { SOCIAL_LINKS } from '@/data/foundationData';
 
 interface SocialIconsProps {
-  variant?: 'topbar' | 'footer' | 'drawer' | 'card';
+  variant?: 'topbar' | 'footer' | 'navy' | 'drawer' | 'card';
   className?: string;
   showLabels?: boolean;
 }
@@ -94,6 +94,27 @@ export default function SocialIcons({
                 {item.handle}
               </span>
             </div>
+          </a>
+        ))}
+      </div>
+    );
+  }
+
+  if (variant === 'navy') {
+    return (
+      <div className={`flex flex-wrap items-center gap-2.5 ${className}`}>
+        {SOCIAL_LINKS.map((item) => (
+          <a
+            key={item.name}
+            href={item.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={item.ariaLabel}
+            className="w-9 h-9 rounded-full bg-[#1C2C49] hover:bg-[#D6AD60] text-slate-200 hover:text-[#0B1B38] border border-white/10 hover:border-[#D6AD60] flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5"
+            title={`${item.name} (${item.handle})`}
+          >
+            {getIcon(item.icon, 'w-4 h-4')}
+            {showLabels && <span className="ml-2 text-xs font-medium">{item.name}</span>}
           </a>
         ))}
       </div>

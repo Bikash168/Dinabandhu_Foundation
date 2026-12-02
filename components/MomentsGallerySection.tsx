@@ -1,0 +1,200 @@
+'use client';
+
+import React, { useState, useEffect } from 'react';
+import Link from 'next/link';
+import Image from 'next/image';
+import { Images } from 'lucide-react';
+import ScrollReveal from './ScrollReveal';
+
+interface MomentCard {
+  badge: string;
+  title: string;
+  images: string[];
+}
+
+const MOMENT_CARDS: MomentCard[] = [
+  {
+    badge: 'PUBLIC HEALTH • PURI DISTRICT',
+    title: 'Mobile Diagnostic Clinic in Coastal Hamlets',
+    images: [
+      '/images/pillars/pillar-health.jpg',
+      '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+      '/images/drive/photo_6_385022059_819309399981698_5885252841370628177_n.jpg',
+      '/images/drive/photo_7_385022926_819309253315046_273852854398458510_n.jpg',
+      '/images/drive/photo_10_385363863_819309229981715_364656010134523861_n.jpg'
+    ]
+  },
+  {
+    badge: 'SKILLEM WORKSHOP • BHADRAK CENTER',
+    title: 'Women SHG Tailoring & Stitching Hub',
+    images: [
+      '/images/drive/photo_38_IMG_20250712_125403.jpg',
+      '/images/drive/photo_40_IMG_20250712_130414.jpg',
+      '/images/drive/photo_41_IMG_20250712_133612.jpg',
+      '/images/drive/photo_42_IMG_20250712_133746.jpg',
+      '/images/drive/photo_43_IMG_20250712_134816.jpg'
+    ]
+  },
+  {
+    badge: 'ENVIRONMENT • KENDRAPARA MANGROVES',
+    title: 'Panchayat Youth Afforestation Drive',
+    images: [
+      '/images/pillars/pillar-environment.jpg',
+      '/images/drive/photo_47_IMG_20251219_155359.jpg',
+      '/images/drive/photo_18_475788975_122138965892513320_4797780344660842673_n.jpg',
+      '/images/drive/photo_44_IMG_20251219_154821.jpg'
+    ]
+  },
+  {
+    badge: 'COMMUNITY • BALASORE DISTRICT',
+    title: 'Village Gram Sabha & Micro-Enterprise Meet',
+    images: [
+      '/images/drive/photo_45_IMG_20251219_155051.jpg',
+      '/images/drive/photo_46_IMG_20251219_155154.jpg',
+      '/images/drive/photo_24_649725186_17900227023241395_1965993920680395895_n.jpg',
+      '/images/drive/photo_49_IMG_20251219_155507.jpg'
+    ]
+  },
+  {
+    badge: 'INFRASTRUCTURE • BHUBANESWAR ACADEMIC WING',
+    title: 'Modern IT Educational Infrastructure',
+    images: [
+      '/images/pillars/pillar-skill.jpg',
+      '/images/drive/photo_35_Facilities12.JPG',
+      '/images/drive/photo_36_IMG_8840.JPG',
+      '/images/drive/photo_37_IMG_20240229_114035.jpg'
+    ]
+  },
+  {
+    badge: 'CONVOCATION • MAIN TRAINING CAMPUS',
+    title: 'Certified Trainees Graduation & Placement',
+    images: [
+      '/images/drive/photo_1__MG_2324.JPG',
+      '/images/drive/photo_2_55508152_2106799479439589_3739223460182753280_n.jpg',
+      '/images/drive/photo_3_55541955_2106835156102688_8434230654446600192_n.jpg',
+      '/images/drive/photo_19_475810885_122138966672513320_6008051724389098794_n.jpg'
+    ]
+  }
+];
+
+export default function MomentsGallerySection() {
+  // Staggered image index per card so each photo card changes gracefully over time
+  const [cardIndices, setCardIndices] = useState<number[]>([0, 0, 0, 0, 0, 0]);
+  const [hoveredCard, setHoveredCard] = useState<number | null>(null);
+
+  useEffect(() => {
+    let step = 0;
+    const interval = setInterval(() => {
+      const targetCard = step % MOMENT_CARDS.length;
+      step += 1;
+
+      setCardIndices((prev) => {
+        if (hoveredCard === targetCard) return prev;
+        const next = [...prev];
+        next[targetCard] =
+          (prev[targetCard] + 1) % MOMENT_CARDS[targetCard].images.length;
+        return next;
+      });
+    }, 1800);
+
+    return () => clearInterval(interval);
+  }, [hoveredCard]);
+
+  return (
+    <section className="py-16 sm:py-20 lg:py-24 bg-[#FFF1F6] border-t border-rose-100/80 relative overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header Row */}
+        <ScrollReveal animation="fade-up">
+          <div className="max-w-6xl mx-auto flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
+            <div className="space-y-2 max-w-lg">
+              <div className="flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60] flex-shrink-0" />
+                <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#9A7B3E] uppercase">
+                  REAL ACTION • REAL IMPACT
+                </span>
+              </div>
+
+              <h2 className="font-serif text-2xl sm:text-3xl lg:text-[2.25rem] font-bold text-[#0B1B38] leading-[1.18]">
+                Moments from the Ground in Odisha
+              </h2>
+
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Field teams, doctors, youth skilling workshops and coastal
+                afforestation drives across rural communities.
+              </p>
+            </div>
+
+            <Link
+              href="/media?tab=gallery"
+              className="inline-flex items-center gap-2 border border-[#193B8A]/60 hover:bg-[#193B8A] text-[#0B1B38] hover:text-white font-semibold text-xs sm:text-[13px] px-5 py-2.5 rounded-full bg-white/70 hover:shadow-md transition-all self-start sm:self-auto flex-shrink-0"
+            >
+              <span>Explore Full Gallery (50+ Photos)</span>
+              <Images className="w-4 h-4" />
+            </Link>
+          </div>
+        </ScrollReveal>
+
+        {/* 6 Full-Bleed Rotating Photo Cards */}
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          {MOMENT_CARDS.map((card, cardIdx) => {
+            const activePhotoIdx = cardIndices[cardIdx];
+            return (
+              <ScrollReveal key={card.title} animation="fade-up" delay={cardIdx * 70}>
+                <Link
+                  href="/media?tab=gallery"
+                  onMouseEnter={() => setHoveredCard(cardIdx)}
+                  onMouseLeave={() => setHoveredCard(null)}
+                  className="group relative block rounded-2xl overflow-hidden aspect-[4/3] bg-[#0B1B38] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300"
+                >
+                  {/* Cross-fading Photos */}
+                  {card.images.map((imgSrc, imgIdx) => {
+                    const isVisible = imgIdx === activePhotoIdx;
+                    return (
+                      <Image
+                        key={imgSrc}
+                        src={imgSrc}
+                        alt={card.title}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className={`object-cover transition-all duration-1000 ease-in-out group-hover:scale-105 ${
+                          isVisible ? 'opacity-100' : 'opacity-0'
+                        }`}
+                      />
+                    );
+                  })}
+
+                  {/* Deep Navy Bottom Scrim Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0B1B38]/95 via-[#0B1B38]/40 to-transparent" />
+
+                  {/* Subtle Photo Slide Indicators Top-Right */}
+                  <div className="absolute top-3 right-3 flex items-center gap-1 z-10">
+                    {card.images.map((_, dotIdx) => (
+                      <span
+                        key={dotIdx}
+                        className={`h-1 rounded-full transition-all duration-300 ${
+                          dotIdx === activePhotoIdx
+                            ? 'w-4 bg-[#D6AD60]'
+                            : 'w-1.5 bg-white/45'
+                        }`}
+                      />
+                    ))}
+                  </div>
+
+                  {/* Bottom Left Gold Badge + White Serif Title */}
+                  <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 z-10">
+                    <span className="inline-block bg-[#D6AD60] text-[#0B1B38] text-[9px] sm:text-[10px] font-bold tracking-[0.08em] uppercase px-2.5 py-1 rounded-full shadow-sm mb-2">
+                      {card.badge}
+                    </span>
+                    <h3 className="font-serif text-sm sm:text-base font-bold text-white leading-snug group-hover:text-[#D6AD60] transition-colors">
+                      {card.title}
+                    </h3>
+                  </div>
+                </Link>
+              </ScrollReveal>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}

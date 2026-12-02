@@ -134,3 +134,17 @@ body {
   backdrop-filter: blur(16px);
   border: 1px solid rgba(226, 232, 240, 0.8);
 }
+
+/* Smooth continuous horizontal ribbon marquee */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 32s linear infinite;
+}
