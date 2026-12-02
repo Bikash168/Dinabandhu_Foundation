@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import {
   Menu,
   X,
@@ -11,10 +12,9 @@ import {
   Mail,
   MapPin,
   Clock,
-  ArrowRight,
-  Instagram
+  ArrowRight
 } from 'lucide-react';
-import { FOUNDATION_META, SOCIAL_LINKS } from '@/data/foundationData';
+import { FOUNDATION_META } from '@/data/foundationData';
 import SocialIcons from './SocialIcons';
 
 interface SubMenuItem {
@@ -221,23 +221,8 @@ const NAV_ITEMS: NavItem[] = [
   }
 ];
 
-function FacebookCircleIcon({ className = 'w-4 h-4' }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
-      <path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z" />
-    </svg>
-  );
-}
-
-function XBrandIcon({ className = 'w-4 h-4' }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
-      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-    </svg>
-  );
-}
-
 export default function Navbar() {
+  const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [openAccordion, setOpenAccordion] = useState<string | null>(null);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -245,6 +230,12 @@ export default function Navbar() {
 
   const toggleAccordion = (key: string) => {
     setOpenAccordion(openAccordion === key ? null : key);
+  };
+
+  const isNavItemActive = (href: string) => {
+    const cleanHref = href.split('?')[0];
+    if (cleanHref === '/') return pathname === '/';
+    return pathname === cleanHref || pathname.startsWith(`${cleanHref}/`);
   };
 
   // Close drawer and dropdowns on Escape key press or outside click
@@ -276,26 +267,22 @@ export default function Navbar() {
     };
   }, [drawerOpen]);
 
-  const instagramLink = SOCIAL_LINKS.find((s) => s.icon === 'Instagram');
-  const facebookLink = SOCIAL_LINKS.find((s) => s.icon === 'Facebook');
-  const twitterLink = SOCIAL_LINKS.find((s) => s.icon === 'Twitter');
-
   return (
     <>
-      {/* Main Header matching reference deep royal blue (#0504A5) theme & inline serif navigation */}
+      {/* Main Header with royal blue gradient, distinct serif links, gold accents & all footer social icons */}
       <header
         ref={navRef}
-        className="w-full sticky top-0 z-40 bg-[#0504A5] text-white shadow-md border-b border-white/10"
+        className="w-full sticky top-0 z-40 bg-gradient-to-r from-[#0504A5] via-[#0808BA] to-[#0504A5] text-white shadow-lg border-b-2 border-[#D6AD60]/55 backdrop-blur-md"
       >
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-12 xl:px-16">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
           <div className="flex items-center justify-between h-16 sm:h-20 gap-3">
             {/* Left: Official Logo in Crisp White Seal */}
             <Link
               href="/"
-              className="flex items-center gap-2.5 flex-shrink-0 lg:flex-shrink-0 min-w-0 group"
+              className="flex items-center gap-2.5 flex-shrink-0 min-w-0 group"
               aria-label="Dinabandhu Foundation Home"
             >
-              <div className="relative w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-white/25 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
+              <div className="relative w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-[#D6AD60]/50 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
                 <Image
                   src="/images/logo.png"
                   alt="Dinabandhu Foundation Official Seal"
@@ -315,21 +302,28 @@ export default function Navbar() {
               </div>
             </Link>
 
-            {/* Center/Right: Desktop Horizontal Navigation Links + Submenu Dropdowns */}
+            {/* Center/Right: Larger, Distinct Desktop Horizontal Navigation Links + Submenu Dropdowns */}
             <nav
-              className="hidden lg:flex items-center justify-center gap-2.5 xl:gap-4 2xl:gap-5 flex-1 min-w-0"
+              className="hidden lg:flex items-center justify-center gap-1 xl:gap-2 2xl:gap-3 flex-1 min-w-0"
               aria-label="Primary Navigation"
             >
               {NAV_ITEMS.map((item) => {
                 const hasSubItems = Boolean(item.subItems && item.subItems.length > 0);
                 const isOpen = openDropdown === item.id;
+                const isActive = isNavItemActive(item.href);
+
+                const linkClasses = `relative inline-flex items-center gap-1 font-serif text-[13.5px] xl:text-[15.5px] 2xl:text-[16.5px] font-medium tracking-[0.015em] px-2 xl:px-2.5 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-2 after:right-2 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
+                  isActive || isOpen
+                    ? 'text-[#D6AD60] bg-white/10 after:scale-x-100'
+                    : 'text-white/95 hover:text-[#D6AD60] hover:bg-white/10 after:scale-x-0 hover:after:scale-x-100'
+                }`;
 
                 if (!hasSubItems) {
                   return (
                     <Link
                       key={item.id}
                       href={item.href}
-                      className="font-serif text-[12.5px] xl:text-[14px] 2xl:text-[15px] text-white hover:text-amber-200 transition-colors whitespace-nowrap py-2"
+                      className={linkClasses}
                     >
                       {item.label}
                     </Link>
@@ -348,7 +342,7 @@ export default function Navbar() {
                         href={item.href}
                         onClick={() => setOpenDropdown(null)}
                         onFocus={() => setOpenDropdown(item.id)}
-                        className="inline-flex items-center gap-1 font-serif text-[12.5px] xl:text-[14px] 2xl:text-[15px] text-white hover:text-amber-200 transition-colors whitespace-nowrap py-2"
+                        className={linkClasses}
                         aria-expanded={isOpen}
                         aria-haspopup="true"
                       >
@@ -356,7 +350,7 @@ export default function Navbar() {
                         {item.showChevron && (
                           <ChevronDown
                             className={`w-3.5 h-3.5 opacity-90 transition-transform duration-200 ${
-                              isOpen ? 'rotate-180' : ''
+                              isOpen ? 'rotate-180 text-[#D6AD60]' : ''
                             }`}
                           />
                         )}
@@ -366,11 +360,11 @@ export default function Navbar() {
                     {/* Dropdown Sub-menu preserving all previous submenu links */}
                     {isOpen && item.subItems && (
                       <div
-                        className={`absolute top-full pt-1.5 z-50 ${
+                        className={`absolute top-full pt-2 z-50 ${
                           item.alignRight ? 'right-0' : 'left-0'
-                        } ${item.twoColumn ? 'w-[460px]' : 'w-72'}`}
+                        } ${item.twoColumn ? 'w-[470px]' : 'w-72'}`}
                       >
-                        <div className="bg-white text-slate-800 rounded-xl shadow-2xl border border-slate-200/90 p-2.5 overflow-hidden">
+                        <div className="bg-white text-slate-800 rounded-xl shadow-2xl border border-slate-200/90 border-t-[3px] border-t-[#D6AD60] p-2.5 overflow-hidden">
                           <div
                             className={
                               item.twoColumn
@@ -406,45 +400,10 @@ export default function Navbar() {
               })}
             </nav>
 
-            {/* Right: Crisp White Social Icons (Instagram, Facebook, X) + Mobile Hamburger */}
-            <div className="flex items-center gap-3.5 sm:gap-4 flex-shrink-0">
-              <div className="hidden sm:flex items-center gap-3.5">
-                {instagramLink && (
-                  <a
-                    href={instagramLink.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={instagramLink.ariaLabel}
-                    title={instagramLink.name}
-                    className="text-white hover:text-amber-200 transition-transform duration-200 hover:scale-110"
-                  >
-                    <Instagram className="w-4 h-4" />
-                  </a>
-                )}
-                {facebookLink && (
-                  <a
-                    href={facebookLink.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={facebookLink.ariaLabel}
-                    title={facebookLink.name}
-                    className="text-white hover:text-amber-200 transition-transform duration-200 hover:scale-110"
-                  >
-                    <FacebookCircleIcon className="w-[17px] h-[17px]" />
-                  </a>
-                )}
-                {twitterLink && (
-                  <a
-                    href={twitterLink.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={twitterLink.ariaLabel}
-                    title={twitterLink.name}
-                    className="text-white hover:text-amber-200 transition-transform duration-200 hover:scale-110"
-                  >
-                    <XBrandIcon className="w-3.5 h-3.5" />
-                  </a>
-                )}
+            {/* Right: All 5 Social Media Icons (matching Footer) + Mobile Hamburger */}
+            <div className="flex items-center gap-3 sm:gap-4 flex-shrink-0">
+              <div className="hidden sm:flex items-center">
+                <SocialIcons variant="navbar" />
               </div>
 
               {/* Hamburger Menu Toggle Icon (Mobile / Tablet < lg) */}
