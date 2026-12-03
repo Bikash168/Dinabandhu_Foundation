@@ -185,9 +185,9 @@ export const VERTICALS = [
 export const PILLARS: Pillar[] = [
   {
     id: "health",
-    name: "Public Health & Nutrition",
+    name: "Health",
     pillarNumber: "01",
-    shortDesc: "Delivering last-mile preventive medical awareness, mobile health & diagnostic screening camps, maternal & child nutrition drives, and community sanitation outreach.",
+    shortDesc: "Building healthier communities through awareness, preventive healthcare education, nutrition, hygiene, and rural community outreach.",
     mission: "To empower individuals and communities with practical health knowledge and preventive-care awareness for healthier and safer lives.",
     vision: "A society where everyone has access to reliable health information, preventive care, nutritious food, safe sanitation, and quality health support.",
     accentColor: "blue",
@@ -203,51 +203,51 @@ export const PILLARS: Pillar[] = [
         number: "02",
         title: "Preventive Healthcare",
         tagline: "Encouraging early detection and prevention of common diseases through screening and education.",
-        initiatives: ["Health screening programmes", "Vaccination awareness drives", "Diabetes and blood pressure screening", "Healthy lifestyle education"]
+        initiatives: ["Health screening programmes", "Vaccination awareness", "Diabetes and blood pressure awareness", "Healthy lifestyle education"]
       },
       {
         number: "03",
         title: "Nutrition & Food Security",
         tagline: "Promoting balanced nutrition, healthy eating habits, and household food security.",
-        initiatives: ["Nutrition awareness programmes", "Maternal and child nutrition education", "Kitchen garden promotion", "Food safety & hygiene awareness"]
+        initiatives: ["Nutrition awareness programmes", "Maternal and child nutrition education", "Kitchen garden promotion", "Food safety awareness"]
       },
       {
         number: "04",
         title: "Sanitation & Hygiene",
         tagline: "Encouraging safe hygiene practices, clean surroundings, and access to safe drinking water.",
-        initiatives: ["Handwashing & personal hygiene drives", "Safe drinking-water education", "Community cleanliness & Swachhta drives", "Menstrual hygiene awareness & kits"]
+        initiatives: ["Handwashing awareness", "Safe drinking-water education", "Community cleanliness drives", "Menstrual hygiene awareness"]
       },
       {
         number: "05",
         title: "Maternal & Child Health",
         tagline: "Supporting maternal well-being and healthy child development through community education.",
-        initiatives: ["Maternal health & prenatal care awareness", "Breastfeeding education", "Child nutrition & growth monitoring", "Immunization tracking awareness"]
+        initiatives: ["Maternal health awareness", "Breastfeeding education", "Child nutrition awareness", "Immunization awareness"]
       },
       {
         number: "06",
         title: "Mental Health Awareness",
         tagline: "Promoting emotional well-being, reducing social stigma, and encouraging access to support.",
-        initiatives: ["Mental health awareness sessions", "Stress management education for youth", "Emotional well-being programmes", "Professional support and referral guidance"]
+        initiatives: ["Mental health awareness sessions", "Stress management education", "Emotional well-being programmes", "Professional support and referral awareness"]
       },
       {
         number: "07",
         title: "Rural Health Outreach",
-        tagline: "Extending health awareness and preventive education to remote and tribal communities.",
-        initiatives: ["Village mobile health camps", "Community outreach vans", "Door-to-door health education", "Referral linkages with district hospitals"]
+        tagline: "Extending health awareness and preventive education to rural and underserved communities.",
+        initiatives: ["Village health awareness camps", "Community outreach programmes", "Door-to-door health education", "Referral support and local partnerships"]
       },
       {
         number: "08",
         title: "Public Health Education",
-        tagline: "Building community preparedness and awareness around endemic and seasonal health challenges.",
-        initiatives: ["Communicable disease awareness (Malaria, Dengue)", "First-aid & emergency response education", "Seasonal disease prevention campaigns", "Public health awareness drives"]
+        tagline: "Building community preparedness and awareness around public health challenges.",
+        initiatives: ["Communicable disease awareness", "First-aid education", "Seasonal disease prevention campaigns", "Public health awareness drives"]
       }
     ]
   },
   {
     id: "environment",
-    name: "Environment & Climate Action",
+    name: "Environment and Sustainability",
     pillarNumber: "02",
-    shortDesc: "Safeguarding local biodiversity through community-led native tree plantation, watershed & soil conservation, and climate-resilient natural resource stewardship.",
+    shortDesc: "Promoting environmental responsibility and sustainable practices to protect natural resources, restore ecosystems, and build climate resilience.",
     mission: "To inspire and enable communities to protect natural resources, reduce waste, conserve water, restore green spaces, and adopt sustainable practices for a healthier planet.",
     vision: "A future where communities live in harmony with nature—where clean air, safe water, healthy soil, thriving biodiversity, and climate resilience are protected for present and future generations.",
     accentColor: "emerald",
@@ -257,19 +257,19 @@ export const PILLARS: Pillar[] = [
         number: "01",
         title: "Environmental Conservation",
         tagline: "Protecting forests, soil, wetlands, and shared community green spaces.",
-        initiatives: ["Clean-up drives in parks, lakes, rivers, beaches & schools", "Protection of local forests, wetlands & village ponds", "Single-use plastic reduction & responsible consumption", "Degraded area restoration via native planting"]
+        initiatives: ["Clean-up drives in parks, lakes, rivers, beaches & schools", "Protection of local forests, wetlands & ponds", "Single-use plastic reduction & responsible consumption", "Degraded area restoration via native planting"]
       },
       {
         number: "02",
         title: "Climate Change Awareness",
-        tagline: "Understanding coastal climate risks—cyclones, heatwaves, floods—and building local resilience.",
+        tagline: "Understanding local climate risks—heatwaves, floods, and droughts—and reducing emissions.",
         initiatives: ["Climate-awareness workshops in schools & communities", "Energy-efficient appliances & LED lighting campaigns", "Low-carbon lifestyle, transport & composting promotion", "Local climate-resilience preparedness guidance"]
       },
       {
         number: "03",
         title: "Tree Plantation Initiatives",
-        tagline: "Increasing green cover with native, climate-appropriate species and sustained nurturing.",
-        initiatives: ["Tree-plantation drives with schools, residents & panchayats", "Community sapling nurseries & sapling distribution", "Tree-care workshops on watering, mulching & protection", "Adopt-a-tree geo-mapping & survival rate monitoring"]
+        tagline: "Increasing green cover with native, climate-appropriate species and sustained care.",
+        initiatives: ["Tree-plantation drives with schools, residents & local bodies", "Community sapling nurseries & sapling distribution", "Tree-care workshops on watering, mulching & protection", "Adopt-a-tree mapping & survival rate monitoring"]
       },
       {
         number: "04",
@@ -286,28 +286,28 @@ export const PILLARS: Pillar[] = [
       {
         number: "06",
         title: "Biodiversity Protection",
-        tagline: "Safeguarding native plants, pollinators, birds, and coastal ecological habitats.",
-        initiatives: ["Butterfly & pollinator gardens in schools & communities", "Indigenous & native-species planting drives", "Biodiversity walks, bird-watching & citizen science", "Pesticide-free wetland & grassland protection"]
+        tagline: "Safeguarding native plants, pollinators, birds, and local ecological habitats.",
+        initiatives: ["Butterfly & pollinator gardens in schools & communities", "Indigenous & native-species planting", "Biodiversity walks, bird-watching & citizen science", "Pesticide-free wetland & grassland protection"]
       },
       {
         number: "07",
         title: "Sustainable Agriculture Awareness",
-        tagline: "Supporting climate-resilient, soil-friendly farming and local food security.",
-        initiatives: ["Farmer workshops on bio-composting & crop rotation", "Integrated pest management & native seed preservation", "Agroforestry, kitchen gardens & efficient irrigation", "Connecting farmers with agricultural scientists & schemes"]
+        tagline: "Supporting climate-resilient, soil-friendly farming and local food systems.",
+        initiatives: ["Farmer workshops on composting, mulching & crop rotation", "Integrated pest management & native seed diversity", "Agroforestry, kitchen gardens & efficient irrigation", "Connecting farmers with experts & government schemes"]
       },
       {
         number: "08",
         title: "Community-Based Initiatives",
-        tagline: "Building lasting local ownership and eco-leadership beyond one-time campaigns.",
-        initiatives: ["Eco-clubs in schools, colleges, offices & neighborhoods", "Green volunteer & environmental ambassador networks", "Panchayat level eco-action committees", "Youth environmental leadership fellowships"]
+        tagline: "Building lasting local ownership beyond one-time campaigns.",
+        initiatives: ["Eco-clubs in schools, colleges, offices & neighborhoods", "Green volunteer & environmental ambassador programmes"]
       }
     ]
   },
   {
     id: "skills",
-    name: "Skill Development & Livelihoods",
+    name: "Skill Development",
     pillarNumber: "03",
-    shortDesc: "Empowering rural and urban youth and women with government-aligned DDU-GKY & PMKVY vocational training, job linkages, and micro-enterprise self-employment.",
+    shortDesc: "Building practical skills, strengthening capabilities, and creating dignified, sustainable livelihood opportunities for youth, women, and underserved communities.",
     mission: "To equip individuals with practical skills, digital knowledge, entrepreneurial capability, and career guidance so they can access dignified work, build sustainable livelihoods, and improve their quality of life.",
     vision: "A society where every person has the opportunity to learn, earn, grow, and contribute—regardless of gender, background, location, or economic circumstance.",
     accentColor: "amber",
@@ -329,18 +329,18 @@ export const PILLARS: Pillar[] = [
         number: "03",
         title: "Entrepreneurship Development",
         tagline: "Guiding aspiring founders from business ideation to sustainable enterprise management.",
-        initiatives: ["Business planning, costing, pricing & basic accounting", "Marketing, branding, packaging & digital promotion", "Linkages to banks, SHGs, microfinance & govt schemes (PMEGP)", "Market fairs, buyer-seller meets & follow-up mentoring"]
+        initiatives: ["Business planning, costing, pricing & basic accounting", "Marketing, branding, packaging & digital promotion", "Linkages to banks, SHGs, microfinance & govt schemes", "Market fairs, buyer-seller meets & follow-up mentoring"]
       },
       {
         number: "04",
         title: "Youth Skill Enhancement",
-        tagline: "Bridging the gap between formal education and modern industry employment requirements.",
+        tagline: "Bridging the gap between education and employment for young people.",
         initiatives: ["Communication, confidence, teamwork & problem-solving", "Resume writing, interview prep & workplace etiquette", "Internships, apprenticeships, industry visits & job fairs", "Digital & green-economy career counseling"]
       },
       {
         number: "05",
         title: "Women Empowerment Through Skills",
-        tagline: "Strengthening women's economic independence, confidence, and community leadership.",
+        tagline: "Strengthening women’s economic independence, confidence, and community leadership.",
         initiatives: ["Flexible, local-language vocational & digital training", "Self-Help Group (SHG) & home-based enterprise support", "Financial literacy, savings, budgeting & digital payments", "Market exhibitions & successful women-mentor networks"]
       },
       {
@@ -359,7 +359,7 @@ export const PILLARS: Pillar[] = [
         number: "08",
         title: "Livelihood Development",
         tagline: "Creating long-term, diversified income pathways through skill-to-market ecosystems.",
-        initiatives: ["Household & community livelihood resource assessments", "Producer collectives, SHGs & cooperative enterprises", "Value addition in agriculture, handicrafts, food & textiles", "Green livelihoods (nurseries, composting, waste & solar repair)"]
+        initiatives: ["Household & community livelihood resource assessments", "Producer collectives, SHGs & cooperative enterprises", "Value addition in agriculture, handicrafts, food & textiles", "Green livelihoods (nurseries, composting, waste & repair)"]
       }
     ]
   }
