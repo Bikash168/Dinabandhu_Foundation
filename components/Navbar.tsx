@@ -69,15 +69,15 @@ export default function Navbar() {
     <>
       {/* Main Header: one nav item -> one page, clean royal blue gradient, serif links & social icons */}
       <header className="w-full sticky top-0 z-40 bg-[#0504A5] bg-gradient-to-r from-[#0504A5] via-[#0808BA] to-[#0504A5] text-white shadow-lg border-b-2 border-[#D6AD60]/55 backdrop-blur-md">
-        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
-          <div className="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-5 xl:px-8 2xl:px-12">
+          <div className="flex items-center justify-between h-16 sm:h-20 gap-2 sm:gap-3">
             {/* Left: Official Logo in Crisp White Seal */}
             <Link
               href="/"
-              className="flex items-center gap-2.5 flex-shrink-0 min-w-0 group"
+              className="flex items-center gap-2 sm:gap-2.5 flex-1 lg:flex-initial lg:flex-shrink-0 min-w-0 group"
               aria-label="Dinabandhu Foundation Home"
             >
-              <div className="relative w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-[#D6AD60]/50 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
+              <div className="relative w-10 h-10 sm:w-12 sm:h-12 xl:w-14 xl:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-[#D6AD60]/50 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
                 <Image
                   src="/images/logo.png"
                   alt="Dinabandhu Foundation Official Seal"
@@ -99,7 +99,7 @@ export default function Navbar() {
 
             {/* Center: Direct One-Page Desktop Horizontal Navigation Links */}
             <nav
-              className="hidden lg:flex items-center justify-center gap-1 xl:gap-2 2xl:gap-3 flex-1 min-w-0"
+              className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1.5 2xl:gap-3 flex-1 min-w-0"
               aria-label="Primary Navigation"
             >
               {NAV_ITEMS.map((item) => {
@@ -108,7 +108,7 @@ export default function Navbar() {
                   <Link
                     key={item.id}
                     href={item.href}
-                    className={`relative inline-flex items-center font-serif text-[13.5px] xl:text-[15.5px] 2xl:text-[16.5px] font-medium tracking-[0.015em] px-2.5 xl:px-3 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-2.5 after:right-2.5 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
+                    className={`relative inline-flex items-center font-serif text-[12px] xl:text-[14.5px] 2xl:text-[16px] font-medium tracking-[0.01em] px-1.5 xl:px-2.5 2xl:px-3 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-1.5 xl:after:left-2.5 after:right-1.5 xl:after:right-2.5 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
                       isActive
                         ? 'text-[#D6AD60] bg-white/10 after:scale-x-100'
                         : 'text-white/95 hover:text-[#D6AD60] hover:bg-white/10 after:scale-x-0 hover:after:scale-x-100'
@@ -121,7 +121,7 @@ export default function Navbar() {
             </nav>
 
             {/* Right: Social Media Icons + Mobile Hamburger */}
-            <div className="flex items-center gap-3 sm:gap-4 flex-shrink-0">
+            <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
               <div className="hidden sm:flex items-center">
                 <SocialIcons variant="navbar" />
               </div>
@@ -150,7 +150,7 @@ export default function Navbar() {
 
       {/* Slide-over Right Navigation Drawer for Mobile / Tablet */}
       <aside
-        className={`fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl flex flex-col justify-between transform transition-transform duration-300 ease-out ${
+        className={`fixed top-0 right-0 h-full w-full max-w-[92vw] sm:max-w-md bg-white z-50 shadow-2xl flex flex-col justify-between transform transition-transform duration-300 ease-out ${
           drawerOpen ? 'translate-x-0' : 'translate-x-full'
         }`}
         aria-label="Mobile Navigation Menu"

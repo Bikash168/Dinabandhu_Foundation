@@ -161,15 +161,15 @@ export default function GetInvolvedCtaSection() {
               <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 items-stretch lg:items-end justify-center">
                 <Link
                   href="/csr-partnerships"
-                  className="btn-shine inline-flex items-center justify-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-[13px] px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all whitespace-nowrap group"
+                  className="btn-shine inline-flex items-center justify-center gap-2 bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs sm:text-[13px] px-5 sm:px-6 py-3 rounded-full shadow-md hover:shadow-lg transition-all sm:whitespace-nowrap text-center group"
                 >
                   <span>Explore CSR Collaboration</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="w-4 h-4 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
                 </Link>
 
                 <Link
                   href="/get-involved"
-                  className="inline-flex items-center justify-center border border-[#193B8A]/50 hover:border-[#193B8A] hover:bg-blue-50 text-[#0B1B38] font-semibold text-xs sm:text-[13px] px-6 py-2.5 rounded-full transition-all whitespace-nowrap"
+                  className="inline-flex items-center justify-center border border-[#193B8A]/50 hover:border-[#193B8A] hover:bg-blue-50 text-[#0B1B38] font-semibold text-xs sm:text-[13px] px-5 sm:px-6 py-2.5 rounded-full transition-all sm:whitespace-nowrap text-center"
                 >
                   Volunteer / Internship
                 </Link>

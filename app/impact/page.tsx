@@ -159,7 +159,7 @@ export default function ImpactPage() {
             </span>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-white/20 text-center">
+          <div className="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-y-5 gap-x-4 lg:gap-0 lg:divide-x divide-white/20 text-center">
             {IMPACT_STATS.map((stat, idx) => (
               <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60}>
                 <div className="px-4 py-3 sm:py-4">
@@ -179,10 +179,10 @@ export default function ImpactPage() {
       {/* 3. Section 01 & Section 02 Open Editorial Split (No Double Card Boxes) */}
       <section className="py-14 sm:py-20 bg-white bg-texture-dots-light border-b border-slate-200/80">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-0 lg:divide-x lg:divide-slate-200">
+          <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-200">
             {/* 01 • GRASSROOTS OPPORTUNITY & GREEN SKILLS */}
             <ScrollReveal animation="fade-right">
-              <div className="lg:pr-12 space-y-5">
+              <div className="pb-10 lg:pb-0 lg:pr-12 space-y-5">
                 <div className="flex items-center gap-3">
                   <span className="w-6 h-[1.5px] bg-[#193B8A]" />
                   <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#193B8A] uppercase">
@@ -226,7 +226,7 @@ export default function ImpactPage() {
 
             {/* 02 • HUMAN IMPACT & SELF-RELIANCE */}
             <ScrollReveal animation="fade-left">
-              <div className="lg:pl-12 space-y-5 flex flex-col justify-between h-full">
+              <div className="pt-10 lg:pt-0 lg:pl-12 space-y-5 flex flex-col justify-between h-full">
                 <div className="space-y-5">
                   <div className="flex items-center gap-3">
                     <span className="w-6 h-[1.5px] bg-[#D6AD60]" />

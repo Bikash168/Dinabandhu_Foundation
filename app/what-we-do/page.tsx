@@ -244,8 +244,9 @@ function WhatWeDoContent() {
                     key={`${pillar.id}-${fa.number}`}
                     animation="fade-up"
                     delay={idx * 40}
+                    className="h-full"
                   >
-                    <div className="py-6 border-b border-slate-200/90 space-y-3 group">
+                    <div className="h-full py-6 border-b border-slate-200/90 space-y-3 group">
                       <div className="flex items-baseline gap-3">
                         <span className="font-serif text-lg sm:text-xl font-bold text-[#D6AD60] flex-shrink-0">
                           {fa.number}
@@ -260,11 +261,11 @@ function WhatWeDoContent() {
                         </div>
                       </div>
 
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-8">
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-7 sm:pl-8">
                         {fa.tagline}
                       </p>
 
-                      <ul className="pl-8 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-700 pt-1">
+                      <ul className="pl-7 sm:pl-8 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-700 pt-1">
                         {fa.initiatives.map((item, iIdx) => (
                           <li key={iIdx} className="flex items-start gap-1.5">
                             <CheckCircle2 className="w-3.5 h-3.5 text-[#193B8A] flex-shrink-0 mt-0.5" />

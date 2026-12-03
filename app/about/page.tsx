@@ -234,14 +234,14 @@ export default function AboutPage() {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-0 lg:divide-x lg:divide-slate-300/80 border-t border-slate-200 pt-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-300/80 border-t border-slate-200 pt-8">
             {LEADERSHIP_PROFILES.map((leader, i) => (
               <ScrollReveal
                 key={leader.name}
                 animation={i === 0 ? 'fade-right' : 'fade-left'}
                 delay={i * 100}
               >
-                <div className={`${i === 0 ? 'lg:pr-10' : 'lg:pl-10'} space-y-5`}>
+                <div className={`${i === 0 ? 'pb-8 lg:pb-0 lg:pr-10' : 'pt-8 lg:pt-0 lg:pl-10'} space-y-5`}>
                   <div className="flex items-start gap-4 pb-4 border-b border-slate-200/80">
                     <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] text-white flex items-center justify-center font-serif font-bold text-lg sm:text-xl flex-shrink-0 shadow-md">
                       {leader.name.split(' ')[0][0]}
@@ -389,10 +389,10 @@ export default function AboutPage() {
         className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-0 md:divide-x md:divide-slate-300/80">
+          <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-300/80">
             {/* Vision Column */}
             <ScrollReveal animation="fade-right">
-              <div className="md:pr-10 space-y-4">
+              <div className="pb-10 md:pb-0 md:pr-10 space-y-4">
                 <div className="inline-flex items-center gap-2.5 text-[#193B8A]">
                   <Compass className="w-5 h-5" />
                   <span className="text-[11px] font-bold uppercase tracking-[0.2em]">DIRECTION</span>
@@ -426,7 +426,7 @@ export default function AboutPage() {
 
             {/* Mission Column */}
             <ScrollReveal animation="fade-left">
-              <div className="md:pl-10 space-y-4">
+              <div className="pt-10 md:pt-0 md:pl-10 space-y-4">
                 <div className="inline-flex items-center gap-2.5 text-[#9A7B3E]">
                   <Target className="w-5 h-5" />
                   <span className="text-[11px] font-bold uppercase tracking-[0.2em]">PURPOSE</span>
@@ -512,9 +512,9 @@ export default function AboutPage() {
             {AREAS_OF_WORK.map((area, idx) => {
               const Icon = area.icon;
               return (
-                <ScrollReveal key={area.title} animation="fade-up" delay={idx * 50}>
+                <ScrollReveal key={area.title} animation="fade-up" delay={idx * 50} className="h-full">
                   <div
-                    className={`py-6 sm:py-7 border-b border-slate-200 flex items-start gap-5 group hover:bg-[#F4F7FB]/70 transition-colors px-2 sm:px-4 ${
+                    className={`h-full py-6 sm:py-7 border-b border-slate-200 flex items-start gap-4 sm:gap-5 group hover:bg-[#F4F7FB]/70 transition-colors px-2 sm:px-4 ${
                       idx % 2 === 0 ? 'md:border-r md:border-slate-200 md:pr-8' : 'md:pl-8'
                     }`}
                   >

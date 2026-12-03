@@ -167,7 +167,7 @@ export default function HeroCarousel() {
             <div className="relative w-full max-w-sm sm:max-w-md">
               {/* Circular White Seal Stamp Overlapping Top-Right */}
               <div
-                className="absolute -top-7 right-2 sm:-top-9 sm:-right-5 z-20 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-2xl border border-white/80 flex items-center justify-center p-1"
+                className="absolute -top-6 right-2 sm:-top-9 sm:-right-5 z-20 w-16 h-16 xs:w-20 xs:h-20 sm:w-24 sm:h-24 rounded-full bg-white shadow-2xl border border-white/80 flex items-center justify-center p-1"
                 aria-hidden="true"
               >
                 {/* Gently orbiting circular text ring around SDG logo */}
@@ -279,7 +279,7 @@ export default function HeroCarousel() {
                       }`}
                     />
                   </div>
-                  <div className="flex items-center gap-1.5 text-[11px] sm:text-xs truncate">
+                  <div className="flex items-center gap-1 sm:gap-1.5 text-[10px] xs:text-[11px] sm:text-xs truncate">
                     <span
                       className={`font-mono font-bold ${
                         isActive ? 'text-[#D6AD60]' : 'text-slate-400 group-hover:text-slate-200'

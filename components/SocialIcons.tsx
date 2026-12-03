@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Facebook, Instagram, Linkedin, Twitter, Youtube } from 'lucide-react';
+import { Facebook, Instagram, Linkedin, Youtube } from 'lucide-react';
 import { SOCIAL_LINKS } from '@/data/foundationData';
 
 interface SocialIconsProps {
@@ -25,9 +25,19 @@ export default function SocialIcons({
         return <Linkedin className={iconClassName} />;
       case 'Youtube':
         return <Youtube className={iconClassName} />;
+      case 'X':
       case 'Twitter':
       default:
-        return <Twitter className={iconClassName} />;
+        return (
+          <svg
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+            className={iconClassName}
+          >
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+        );
     }
   };
 
@@ -73,7 +83,7 @@ export default function SocialIcons({
 
   if (variant === 'card') {
     return (
-      <div className={`grid grid-cols-1 sm:grid-cols-2 gap-3 ${className}`}>
+      <div className={`grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3 ${className}`}>
         {SOCIAL_LINKS.map((item) => (
           <a
             key={item.name}
@@ -102,7 +112,7 @@ export default function SocialIcons({
 
   if (variant === 'navbar') {
     return (
-      <div className={`flex items-center gap-1.5 xl:gap-2 ${className}`}>
+      <div className={`flex items-center gap-1 xl:gap-2 ${className}`}>
         {SOCIAL_LINKS.map((item) => (
           <a
             key={item.name}
@@ -110,10 +120,10 @@ export default function SocialIcons({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.ariaLabel}
-            className="w-7 h-7 xl:w-8 xl:h-8 rounded-full bg-white/12 hover:bg-[#D6AD60] text-white hover:text-[#0B1B38] border border-white/25 hover:border-[#D6AD60] flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5 hover:shadow-md"
+            className="w-6 h-6 xl:w-8 xl:h-8 rounded-full bg-white/12 hover:bg-[#D6AD60] text-white hover:text-[#0B1B38] border border-white/25 hover:border-[#D6AD60] flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5 hover:shadow-md"
             title={`${item.name} (${item.handle})`}
           >
-            {getIcon(item.icon, 'w-3.5 h-3.5 xl:w-4 xl:h-4')}
+            {getIcon(item.icon, 'w-3 h-3 xl:w-4 xl:h-4')}
           </a>
         ))}
       </div>

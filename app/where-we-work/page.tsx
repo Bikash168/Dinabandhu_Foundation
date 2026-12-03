@@ -28,7 +28,7 @@ export default function WhereWeWorkPage() {
       <section className="py-8 sm:py-10 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white border-b-2 border-[#D6AD60]/50 relative overflow-hidden">
         <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
-          <div className="grid grid-cols-2 md:grid-cols-4 divide-y sm:divide-y-0 md:divide-x divide-white/20 text-center">
+          <div className="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-4 gap-y-5 gap-x-4 md:gap-0 md:divide-x divide-white/20 text-center">
             {[
               { value: '10', label: 'Districts Served', sub: 'Coastal to Tribal Highlands' },
               { value: '20+', label: 'Field Members', sub: 'Full-time Grassroots Staff' },
@@ -112,7 +112,7 @@ export default function WhereWeWorkPage() {
             </div>
 
             {/* Open District Dossier Column */}
-            <div className="lg:col-span-6 space-y-6 lg:border-l lg:border-slate-200 lg:pl-10">
+            <div className="lg:col-span-6 space-y-6 border-t pt-8 lg:border-t-0 lg:pt-0 lg:border-l lg:border-slate-200 lg:pl-10">
               <ScrollReveal animation="fade-left">
                 <div className="space-y-6">
                   <div className="flex items-start justify-between gap-4 pb-5 border-b border-slate-200">

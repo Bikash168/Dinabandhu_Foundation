@@ -124,23 +124,23 @@ export default function CSRPartnershipsPage() {
                   </div>
 
                   <dl className="divide-y divide-white/15 text-xs text-slate-200 relative z-10">
-                    <div className="py-3 flex justify-between items-center gap-2">
+                    <div className="py-3 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
                       <dt>Trust Act Registration</dt>
                       <dd className="font-bold text-white text-right">Indian Trust Act 1882</dd>
                     </div>
-                    <div className="py-3 flex justify-between items-center gap-2">
+                    <div className="py-3 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
                       <dt>Income Tax Exemption</dt>
                       <dd className="font-bold text-[#D6AD60] text-right">Section 12AA Regd.</dd>
                     </div>
-                    <div className="py-3 flex justify-between items-center gap-2">
+                    <div className="py-3 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
                       <dt>Donor Tax Deduction</dt>
                       <dd className="font-bold text-[#D6AD60] text-right">Section 80G Certified</dd>
                     </div>
-                    <div className="py-3 flex justify-between items-center gap-2">
+                    <div className="py-3 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
                       <dt>Jurisdiction</dt>
                       <dd className="font-bold text-white text-right">Bhubaneswar, Odisha</dd>
                     </div>
-                    <div className="py-3 flex justify-between items-center gap-2">
+                    <div className="py-3 flex flex-wrap justify-between items-center gap-x-4 gap-y-1">
                       <dt>Year of Establishment</dt>
                       <dd className="font-bold text-white text-right">1999 (27+ Years Legacy)</dd>
                     </div>
