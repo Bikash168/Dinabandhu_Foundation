@@ -139,164 +139,139 @@ function WhatWeDoContent() {
         </div>
       </section>
 
-      {/* 3. Pillars + 8 Focus Areas Each (All 3 rendered sequentially in 'all' view) */}
+      {/* 3. Editorial Pillar Sections + Borderless Divided Focus Areas (No Repetitive Cards) */}
       {visiblePillars.map((pillar, pIndex) => {
-        const isHealth = pillar.id === 'health';
-        const isEnv = pillar.id === 'environment';
         const activePhotos = PILLAR_PHOTOS[pillar.id] || PILLAR_PHOTOS.health;
         const sectionBg =
           pIndex % 2 === 0
             ? 'bg-[#F4F7FB] bg-texture-grid-light'
             : 'bg-white bg-texture-dots-light';
 
-        const cardShapeClass = isHealth
-          ? 'rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm border-l-4 border-l-[#193B8A]'
-          : isEnv
-          ? 'rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm border-l-4 border-l-[#D6AD60]'
-          : 'rounded-2xl rounded-tr-none border-t-[3px] border-t-[#193B8A]';
-
         return (
           <section
             key={pillar.id}
             id={pillar.id}
-            className={`py-14 sm:py-20 ${sectionBg} border-b border-slate-200/70`}
+            className={`py-14 sm:py-20 ${sectionBg} border-b border-slate-200/80`}
           >
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-10 sm:space-y-12">
-              {/* Pillar Spotlight Shell */}
-              <ScrollReveal animation="zoom-in">
-                <div className="bg-white rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl p-6 sm:p-8 lg:p-10 border border-slate-200/80 border-t-[3px] border-t-[#D6AD60] shadow-[0_12px_35px_-12px_rgba(11,27,56,0.1)]">
-                  <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 sm:gap-6 pb-6 sm:pb-8 border-b border-slate-100">
-                    <div className="space-y-1.5">
-                      <span className="text-[10px] sm:text-xs font-mono font-bold text-[#9A7B3E] uppercase tracking-[0.16em] bg-[#FFF8EB] px-3 py-1 rounded-full border border-[#D6AD60]/40 inline-block">
-                        PILLAR {pillar.pillarNumber}
-                      </span>
-                      <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38] mt-2">
+            <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-12">
+              {/* Top Pillar Overview Header (Open Editorial Layout) */}
+              <ScrollReveal animation="fade-up">
+                <div className="space-y-8">
+                  <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-5 pb-6 border-b border-slate-300/70">
+                    <div className="space-y-2 max-w-3xl">
+                      <div className="flex items-center gap-3">
+                        <span className="font-mono text-xs font-bold tracking-[0.18em] text-[#9A7B3E] uppercase">
+                          PILLAR {pillar.pillarNumber}
+                        </span>
+                        <span className="h-[1px] w-8 bg-[#D6AD60]" />
+                      </div>
+                      <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38]">
                         {pillar.name}
                       </h2>
-                      <p className="text-xs sm:text-sm md:text-base text-slate-600 max-w-2xl mt-1 leading-relaxed">
+                      <p className="text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed">
                         {pillar.shortDesc}
                       </p>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto">
+                    <div className="flex flex-wrap items-center gap-3 flex-shrink-0">
                       <Link
                         href="/get-involved"
-                        className="btn-shine flex-1 sm:flex-none text-center bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs px-5 py-2.5 rounded-full transition shadow-md"
+                        className="btn-shine bg-[#193B8A] hover:bg-[#0504A5] text-white font-semibold text-xs px-5 py-2.5 rounded-full transition shadow-md"
                       >
                         Support This Pillar
                       </Link>
                       <Link
                         href="/csr-partnerships"
-                        className="flex-1 sm:flex-none text-center bg-white hover:bg-blue-50 text-[#0B1B38] font-semibold text-xs px-5 py-2.5 rounded-full border border-[#193B8A]/50 transition"
+                        className="bg-white hover:bg-blue-50 text-[#0B1B38] font-semibold text-xs px-5 py-2.5 rounded-full border border-[#193B8A]/40 transition"
                       >
                         CSR Collaboration
                       </Link>
                     </div>
                   </div>
 
-                  {/* OUR MISSION & OUR VISION */}
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 pt-6 sm:pt-8">
-                    <div className="bg-[#F4F7FB] p-5 rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm border border-slate-200 border-l-4 border-l-[#193B8A] shadow-sm">
-                      <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#193B8A] block mb-1.5">
-                        OUR MISSION
-                      </span>
-                      <p className="text-xs sm:text-sm text-[#0B1B38] font-medium leading-relaxed">
-                        {pillar.mission}
-                      </p>
+                  {/* Open Mission / Vision Split + Field Photos Row */}
+                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <div className="lg:col-span-6 space-y-6">
+                      <div className="pl-4 border-l-4 border-[#193B8A] space-y-1">
+                        <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#193B8A] block">
+                          OUR MISSION
+                        </span>
+                        <p className="text-xs sm:text-sm md:text-base text-[#0B1B38] font-medium leading-relaxed">
+                          {pillar.mission}
+                        </p>
+                      </div>
+                      <div className="pl-4 border-l-4 border-[#D6AD60] space-y-1">
+                        <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#9A7B3E] block">
+                          OUR VISION
+                        </span>
+                        <p className="text-xs sm:text-sm md:text-base text-[#0B1B38] font-medium leading-relaxed">
+                          {pillar.vision}
+                        </p>
+                      </div>
                     </div>
-                    <div className="bg-[#F4F7FB] p-5 rounded-tr-2xl rounded-bl-2xl rounded-tl-sm rounded-br-sm border border-slate-200 border-l-4 border-l-[#D6AD60] shadow-sm">
-                      <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#9A7B3E] block mb-1.5">
-                        OUR VISION
-                      </span>
-                      <p className="text-xs sm:text-sm text-[#0B1B38] font-medium leading-relaxed">
-                        {pillar.vision}
-                      </p>
-                    </div>
-                  </div>
 
-                  {/* Field Action Documentation Photos */}
-                  <div className="pt-6 sm:pt-8 border-t border-slate-100 mt-6 sm:mt-8">
-                    <div className="flex items-center justify-between mb-4">
-                      <span className="text-xs font-bold uppercase tracking-wider text-[#0B1B38]">
-                        Field Documentation: {pillar.name}
-                      </span>
-                      <Link
-                        href="/media?tab=gallery"
-                        className="text-xs font-bold text-[#8E6F3E] hover:text-[#0B1B38] flex items-center gap-1"
-                      >
-                        <span>View Gallery</span>
-                        <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
-                    </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                    <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
                       {activePhotos.map((photo, i) => (
-                        <div
-                          key={i}
-                          className="group bg-[#F4F7FB] rounded-tl-3xl rounded-br-3xl rounded-tr-lg rounded-bl-lg overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition"
-                        >
-                          <div className="relative aspect-[16/9] w-full bg-[#0B1B38] overflow-hidden">
+                        <figure key={i} className="group space-y-2">
+                          <div className="relative aspect-[16/10] w-full bg-[#0B1B38] rounded-2xl overflow-hidden shadow-md border border-slate-200/80">
                             <Image
                               src={photo.src}
                               alt={photo.title}
                               fill
-                              sizes="(max-width: 640px) 100vw, 50vw"
+                              sizes="(max-width: 640px) 100vw, 25vw"
                               className="object-cover group-hover:scale-105 transition-transform duration-500"
                             />
                           </div>
-                          <div className="p-4">
-                            <h4 className="font-serif font-bold text-[#0B1B38] text-xs sm:text-sm group-hover:text-[#193B8A] transition-colors">
+                          <figcaption>
+                            <h4 className="font-serif font-bold text-[#0B1B38] text-xs sm:text-sm group-hover:text-[#193B8A] transition-colors leading-snug">
                               {photo.title}
                             </h4>
-                            <p className="text-[11px] text-slate-500 mt-0.5">
+                            <p className="text-[11px] text-slate-500 mt-0.5 leading-snug">
                               {photo.subtitle}
                             </p>
-                          </div>
-                        </div>
+                          </figcaption>
+                        </figure>
                       ))}
                     </div>
                   </div>
                 </div>
               </ScrollReveal>
 
-              {/* 8 Focus Areas Grid for this Pillar */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+              {/* 8 Focus Areas Rendered as Clean 2-Column Editorial Directory (Zero Boxes!) */}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 border-t border-slate-300/80">
                 {pillar.focusAreas.map((fa, idx) => (
                   <ScrollReveal
                     key={`${pillar.id}-${fa.number}`}
                     animation="fade-up"
-                    delay={idx * 45}
-                    className="h-full"
+                    delay={idx * 40}
                   >
-                    <div
-                      className={`bg-white hover:bg-[#F4F7FB]/80 ${cardShapeClass} p-5 sm:p-6 border border-slate-200/80 hover:border-[#193B8A]/60 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between h-full group`}
-                    >
-                      <div className="space-y-2.5">
-                        <div className="flex items-center justify-between">
-                          <span className="text-[10px] font-mono font-bold text-[#193B8A] uppercase tracking-widest bg-[#EEF4FF] px-2.5 py-0.5 rounded-full">
+                    <div className="py-6 border-b border-slate-200/90 space-y-3 group">
+                      <div className="flex items-baseline gap-3">
+                        <span className="font-serif text-lg sm:text-xl font-bold text-[#D6AD60] flex-shrink-0">
+                          {fa.number}
+                        </span>
+                        <div>
+                          <span className="text-[10px] font-mono font-bold text-[#193B8A] uppercase tracking-[0.16em] block">
                             FOCUS AREA {fa.number}
                           </span>
-                          <span className="w-2 h-2 rounded-full bg-[#D6AD60]" />
-                        </div>
-
-                        <h3 className="font-serif text-base font-bold text-[#0B1B38] leading-snug group-hover:text-[#193B8A] transition-colors">
-                          {fa.title}
-                        </h3>
-
-                        <p className="text-xs text-slate-500 leading-relaxed">
-                          {fa.tagline}
-                        </p>
-
-                        <div className="pt-2.5 border-t border-slate-100">
-                          <ul className="space-y-1.5 text-xs text-slate-700">
-                            {fa.initiatives.map((item, iIdx) => (
-                              <li key={iIdx} className="flex items-start gap-1.5">
-                                <CheckCircle2 className="w-3.5 h-3.5 text-[#193B8A] flex-shrink-0 mt-0.5" />
-                                <span>{item}</span>
-                              </li>
-                            ))}
-                          </ul>
+                          <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0B1B38] group-hover:text-[#193B8A] transition-colors">
+                            {fa.title}
+                          </h3>
                         </div>
                       </div>
+
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pl-8">
+                        {fa.tagline}
+                      </p>
+
+                      <ul className="pl-8 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-slate-700 pt-1">
+                        {fa.initiatives.map((item, iIdx) => (
+                          <li key={iIdx} className="flex items-start gap-1.5">
+                            <CheckCircle2 className="w-3.5 h-3.5 text-[#193B8A] flex-shrink-0 mt-0.5" />
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                   </ScrollReveal>
                 ))}
@@ -306,42 +281,38 @@ function WhatWeDoContent() {
         );
       })}
 
-      {/* 4. Bottom CTA Banner - Partner With Dinabandhu Foundation */}
-      <section className="py-12 sm:py-16 bg-white bg-texture-dots-light">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <ScrollReveal animation="fade-up">
-            <div className="p-6 sm:p-10 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl text-white flex flex-col lg:flex-row justify-between items-center gap-6 shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden">
-              <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
-              <div className="text-center lg:text-left relative z-10 max-w-2xl space-y-2">
-                <span className="text-[10px] sm:text-xs text-[#D6AD60] font-bold uppercase tracking-[0.18em] block">
-                  COLLABORATE WITH US
-                </span>
-                <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-white">
-                  Partner With Dinabandhu Foundation
-                </h2>
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                  Join our mission across Health, Environment &amp; Sustainability,
-                  and Skill Development to create measurable, lasting change in
-                  communities.
-                </p>
-              </div>
-              <div className="flex flex-wrap justify-center gap-3 relative z-10 flex-shrink-0">
-                <Link
-                  href="/get-involved"
-                  className="btn-shine inline-flex items-center gap-2 bg-[#D6AD60] hover:bg-[#e3be74] text-[#0B1B38] font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-full shadow-lg transition-all"
-                >
-                  <span>Get Involved</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-                <Link
-                  href="/about"
-                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs uppercase tracking-wider px-6 py-3 rounded-full border border-white/25 transition-all"
-                >
-                  <span>About Us</span>
-                </Link>
-              </div>
-            </div>
-          </ScrollReveal>
+      {/* 4. Bottom Full-Bleed Navy CTA Band */}
+      <section className="py-14 sm:py-16 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 flex flex-col lg:flex-row justify-between items-center gap-6 relative z-10">
+          <div className="text-center lg:text-left max-w-2xl space-y-2">
+            <span className="text-[10px] sm:text-xs text-[#D6AD60] font-bold uppercase tracking-[0.18em] block">
+              COLLABORATE WITH US
+            </span>
+            <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-white">
+              Partner With Dinabandhu Foundation
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+              Join our mission across Health, Environment &amp; Sustainability,
+              and Skill Development to create measurable, lasting change in
+              communities.
+            </p>
+          </div>
+          <div className="flex flex-wrap justify-center gap-3 flex-shrink-0">
+            <Link
+              href="/get-involved"
+              className="btn-shine inline-flex items-center gap-2 bg-[#D6AD60] hover:bg-[#e3be74] text-[#0B1B38] font-bold text-xs uppercase tracking-wider px-6 py-3 rounded-full shadow-lg transition-all"
+            >
+              <span>Get Involved</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/about"
+              className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs uppercase tracking-wider px-6 py-3 rounded-full border border-white/25 transition-all"
+            >
+              <span>About Us</span>
+            </Link>
+          </div>
         </div>
       </section>
     </div>

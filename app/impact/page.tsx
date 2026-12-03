@@ -26,31 +26,11 @@ const IMPACT_STATS = [
 ];
 
 const GREEN_SKILL_AREAS = [
-  {
-    label: 'Clean Energy',
-    icon: Sun,
-    shape: 'rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm',
-  },
-  {
-    label: 'Water Conservation',
-    icon: Droplets,
-    shape: 'rounded-tr-2xl rounded-bl-2xl rounded-tl-sm rounded-br-sm',
-  },
-  {
-    label: 'Waste Management',
-    icon: Recycle,
-    shape: 'rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm',
-  },
-  {
-    label: 'Earth-Friendly Farming',
-    icon: Sprout,
-    shape: 'rounded-tr-2xl rounded-bl-2xl rounded-tl-sm rounded-br-sm',
-  },
-  {
-    label: 'Gender Equity',
-    icon: Scale,
-    shape: 'rounded-t-2xl rounded-b-lg',
-  },
+  { label: 'Clean Energy', icon: Sun },
+  { label: 'Water Conservation', icon: Droplets },
+  { label: 'Waste Management', icon: Recycle },
+  { label: 'Earth-Friendly Farming', icon: Sprout },
+  { label: 'Gender Equity', icon: Scale },
 ];
 
 const IMPACT_SDGS = [
@@ -167,8 +147,8 @@ export default function ImpactPage() {
         subtitle="Across small villages and underserved communities, young men and women hold boundless energy and untapped potential. By equipping youth side by side with practical green skills, we turn local talent into dignified livelihoods, resilient families, and a thriving future."
       />
 
-      {/* 2. Key Metrics & Driving Impact Strip */}
-      <section className="py-8 sm:py-12 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white border-b-2 border-[#D6AD60]/50 relative overflow-hidden">
+      {/* 2. Borderless Typographic Metrics Strip */}
+      <section className="py-8 sm:py-10 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white border-b-2 border-[#D6AD60]/50 relative overflow-hidden">
         <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10 space-y-6">
           <div className="flex justify-center">
@@ -179,14 +159,14 @@ export default function ImpactPage() {
             </span>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-center">
+          <div className="grid grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-white/20 text-center">
             {IMPACT_STATS.map((stat, idx) => (
-              <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60} className="h-full">
-                <div className="h-full p-5 sm:p-6 rounded-[2rem] bg-white/10 backdrop-blur-md border border-white/20 hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all shadow-lg flex flex-col justify-center">
+              <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60}>
+                <div className="px-4 py-3 sm:py-4">
                   <span className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#D6AD60] block leading-tight">
                     {stat.animate ? <AnimatedCounter value={stat.value} /> : stat.value}
                   </span>
-                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.14em] text-slate-100 uppercase block mt-2">
+                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.14em] text-slate-100 uppercase block mt-1.5">
                     {stat.label}
                   </span>
                 </div>
@@ -196,17 +176,20 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      {/* 3. Section 01 & Section 02 Narratives */}
-      <section className="py-14 sm:py-20 bg-white bg-texture-dots-light border-b border-slate-100">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-10 sm:space-y-14">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+      {/* 3. Section 01 & Section 02 Open Editorial Split (No Double Card Boxes) */}
+      <section className="py-14 sm:py-20 bg-white bg-texture-dots-light border-b border-slate-200/80">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-0 lg:divide-x lg:divide-slate-200">
             {/* 01 • GRASSROOTS OPPORTUNITY & GREEN SKILLS */}
-            <ScrollReveal animation="fade-right" className="h-full">
-              <div className="h-full p-6 sm:p-9 bg-[#F4F7FB] border border-slate-200/80 border-t-[3px] border-t-[#193B8A] rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl shadow-lg space-y-5 relative overflow-hidden">
-                <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#193B8A] uppercase bg-white px-3.5 py-1 rounded-full border border-[#193B8A]/20 inline-block">
-                  01 • GRASSROOTS OPPORTUNITY &amp; GREEN SKILLS
-                </span>
-                <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-[#0B1B38] leading-snug">
+            <ScrollReveal animation="fade-right">
+              <div className="lg:pr-12 space-y-5">
+                <div className="flex items-center gap-3">
+                  <span className="w-6 h-[1.5px] bg-[#193B8A]" />
+                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#193B8A] uppercase">
+                    01 • GRASSROOTS OPPORTUNITY &amp; GREEN SKILLS
+                  </span>
+                </div>
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38] leading-snug">
                   Hands-On Skills That Open Doors to Real Work
                 </h2>
                 <div className="space-y-3.5 text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed">
@@ -223,18 +206,18 @@ export default function ImpactPage() {
                   </p>
                 </div>
 
-                {/* 5 Key Green Skill Domains */}
-                <div className="pt-2 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                {/* Inline Skill Chips */}
+                <div className="pt-2 flex flex-wrap gap-2.5">
                   {GREEN_SKILL_AREAS.map((skill) => {
                     const Icon = skill.icon;
                     return (
-                      <div
+                      <span
                         key={skill.label}
-                        className={`flex items-center gap-2 px-3 py-2.5 bg-white ${skill.shape} border border-slate-200 shadow-sm text-xs font-semibold text-[#0B1B38]`}
+                        className="inline-flex items-center gap-2 px-3.5 py-2 bg-[#F4F7FB] rounded-full border border-slate-200 text-xs font-semibold text-[#0B1B38]"
                       >
-                        <Icon className="w-4 h-4 text-[#193B8A] flex-shrink-0" />
+                        <Icon className="w-3.5 h-3.5 text-[#193B8A] flex-shrink-0" />
                         <span>{skill.label}</span>
-                      </div>
+                      </span>
                     );
                   })}
                 </div>
@@ -242,17 +225,19 @@ export default function ImpactPage() {
             </ScrollReveal>
 
             {/* 02 • HUMAN IMPACT & SELF-RELIANCE */}
-            <ScrollReveal animation="fade-left" className="h-full">
-              <div className="h-full p-6 sm:p-9 bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white border border-white/15 border-t-[3px] border-t-[#D6AD60] rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-xl rounded-br-xl shadow-2xl space-y-5 relative overflow-hidden flex flex-col justify-between">
-                <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
-                <div className="space-y-5 relative z-10">
-                  <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#D6AD60] uppercase bg-white/10 px-3.5 py-1 rounded-full border border-[#D6AD60]/30 inline-block">
-                    02 • HUMAN IMPACT &amp; SELF-RELIANCE
-                  </span>
-                  <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-white leading-snug">
+            <ScrollReveal animation="fade-left">
+              <div className="lg:pl-12 space-y-5 flex flex-col justify-between h-full">
+                <div className="space-y-5">
+                  <div className="flex items-center gap-3">
+                    <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
+                    <span className="text-[10px] sm:text-xs font-bold tracking-[0.18em] text-[#9A7B3E] uppercase">
+                      02 • HUMAN IMPACT &amp; SELF-RELIANCE
+                    </span>
+                  </div>
+                  <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38] leading-snug">
                     Real Change Seen in Homes &amp; Villages
                   </h2>
-                  <div className="space-y-3.5 text-xs sm:text-sm md:text-base text-slate-200 leading-relaxed">
+                  <div className="space-y-3.5 text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed">
                     <p>
                       True transformation is measured in human dignity—not just
                       numbers on paper. We see it in a young woman earning her own
@@ -267,119 +252,108 @@ export default function ImpactPage() {
                   </div>
                 </div>
 
-                <div className="pt-4 border-t border-white/15 flex items-center gap-3 relative z-10 text-xs text-slate-300">
-                  <HeartHandshake className="w-5 h-5 text-[#D6AD60] flex-shrink-0" />
+                <blockquote className="pl-4 border-l-4 border-[#D6AD60] text-xs sm:text-sm text-[#0B1B38] italic flex items-center gap-3">
+                  <HeartHandshake className="w-5 h-5 text-[#9A7B3E] flex-shrink-0" />
                   <span>
                     Measured in household dignity, self-employment, and vibrant rural communities across Odisha.
                   </span>
-                </div>
+                </blockquote>
               </div>
             </ScrollReveal>
           </div>
         </div>
       </section>
 
-      {/* 4. 03 • GLOBAL SUSTAINABILITY FRAMEWORK (UN SDGs) */}
+      {/* 4. 03 • GLOBAL SUSTAINABILITY FRAMEWORK - BORDERLESS TOP-ACCENTED COLUMNS */}
       <section className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
-            <div className="text-center max-w-2xl mx-auto space-y-2.5 mb-12">
-              <div className="inline-flex items-center justify-center gap-3">
-                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
+            <div className="max-w-2xl space-y-2.5 mb-12">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
                 <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
                   03 • GLOBAL SUSTAINABILITY FRAMEWORK
                 </span>
-                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
               </div>
               <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] tracking-tight">
                 Aligned with UN Sustainable Development Goals
               </h2>
-              <div className="w-10 h-[2px] bg-[#D6AD60] mx-auto" />
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {IMPACT_SDGS.map((sdg, i) => (
-              <ScrollReveal key={sdg.sdg} animation="fade-up" delay={i * 70} className="h-full">
+              <ScrollReveal key={sdg.sdg} animation="fade-up" delay={i * 70}>
                 <div
-                  className="bg-white rounded-tl-md rounded-tr-2xl rounded-bl-2xl rounded-br-[3rem] p-6 sm:p-7 border border-slate-200/80 border-l-4 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between h-full group"
-                  style={{ borderLeftColor: sdg.color }}
+                  className="pt-6 border-t-4 space-y-3 group"
+                  style={{ borderTopColor: sdg.color }}
                 >
-                  <div className="space-y-4">
-                    <div
-                      className="w-12 h-12 rounded-xl flex items-center justify-center text-white font-black text-xs shadow-md group-hover:scale-110 transition-transform"
+                  <div className="flex items-center justify-between">
+                    <span
+                      className="px-2.5 py-1 rounded-md text-white font-black text-xs shadow-sm"
                       style={{ backgroundColor: sdg.color }}
                     >
                       {sdg.sdg}
-                    </div>
-                    <h3 className="font-serif text-lg font-bold text-[#0B1B38] group-hover:text-[#193B8A] transition-colors">
-                      {sdg.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      {sdg.description}
-                    </p>
+                    </span>
+                    <CheckCircle2 className="w-4 h-4 text-[#193B8A]" />
                   </div>
-
-                  <div className="pt-4 mt-4 border-t border-slate-100 flex items-center gap-1.5 text-xs font-semibold text-slate-500">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-[#193B8A]" />
-                    <span>Dinabandhu Core Metric</span>
-                  </div>
+                  <h3 className="font-serif text-lg font-bold text-[#0B1B38] group-hover:text-[#193B8A] transition-colors">
+                    {sdg.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {sdg.description}
+                  </p>
                 </div>
               </ScrollReveal>
             ))}
           </div>
-
-          {/* 5. 04 • NATION BUILDING & CALL TO ACTION (2036 & 2047) */}
-          <ScrollReveal animation="zoom-in" delay={150}>
-            <div
-              id="vision2036"
-              className="mt-12 sm:mt-16 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl p-6 sm:p-12 text-white shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden"
-            >
-              <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center relative z-10">
-                <div className="lg:col-span-8 space-y-3">
-                  <span className="text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.16em] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30 inline-block">
-                    04 • NATION BUILDING &amp; CALL TO ACTION
-                  </span>
-                  <h2 className="font-serif text-xl sm:text-3xl font-bold text-white mt-1">
-                    Developed Odisha 2036 &amp; Viksit Bharat 2047
-                  </h2>
-                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                    A developed nation is not built through roads and concrete
-                    alone—it is built through skilled, confident, and
-                    compassionate young leaders.
-                  </p>
-                  <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
-                    Thousands more young people across Odisha are waiting for
-                    their chance. Volunteer your time, partner with our mission,
-                    or share our story to build a greener, fairer, and brighter
-                    Odisha.
-                  </p>
-                </div>
-
-                <div className="lg:col-span-4 flex flex-col gap-3">
-                  <Link
-                    href="/get-involved?type=volunteer"
-                    className="btn-shine w-full text-center bg-[#D6AD60] hover:bg-[#c89d4c] text-[#0B1B38] font-bold px-6 py-3 rounded-full shadow-lg transition-all text-xs sm:text-sm transform hover:-translate-y-0.5 inline-flex items-center justify-center gap-2"
-                  >
-                    <span>Volunteer With Us</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
-                  <Link
-                    href="/csr-partnerships"
-                    className="w-full text-center bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-full border border-white/30 transition-all text-xs sm:text-sm"
-                  >
-                    Partner &amp; Support
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </ScrollReveal>
         </div>
       </section>
 
-      {/* 6. Marquee Ribbon */}
-      <div className="bg-[#0B1B38] border-y border-[#D6AD60]/40 py-3.5 overflow-hidden select-none">
+      {/* 5. 04 • FULL-BLEED NATION BUILDING BANNER + MARQUEE */}
+      <section
+        id="vision2036"
+        className="py-14 sm:py-20 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white relative overflow-hidden"
+      >
+        <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div className="lg:col-span-8 space-y-3">
+            <span className="text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.18em] block">
+              04 • NATION BUILDING &amp; CALL TO ACTION
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-white">
+              Developed Odisha 2036 &amp; Viksit Bharat 2047
+            </h2>
+            <p className="text-xs sm:text-sm md:text-base text-slate-200 leading-relaxed max-w-2xl">
+              A developed nation is not built through roads and concrete alone—it
+              is built through skilled, confident, and compassionate young leaders.
+            </p>
+            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-2xl">
+              Thousands more young people across Odisha are waiting for their
+              chance. Volunteer your time, partner with our mission, or share our
+              story to build a greener, fairer, and brighter Odisha.
+            </p>
+          </div>
+
+          <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+            <Link
+              href="/get-involved?type=volunteer"
+              className="btn-shine w-full text-center bg-[#D6AD60] hover:bg-[#c89d4c] text-[#0B1B38] font-bold px-6 py-3 rounded-full shadow-lg transition-all text-xs sm:text-sm inline-flex items-center justify-center gap-2"
+            >
+              <span>Volunteer With Us</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/csr-partnerships"
+              className="w-full text-center bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3 rounded-full border border-white/30 transition-all text-xs sm:text-sm"
+            >
+              Partner &amp; Support
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <div className="bg-[#08152D] border-y border-[#D6AD60]/40 py-3.5 overflow-hidden select-none">
         <div className="flex w-max animate-marquee whitespace-nowrap">
           {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, idx) => (
             <span
@@ -392,8 +366,8 @@ export default function ImpactPage() {
         </div>
       </div>
 
-      {/* 7. Grassroots Stories of Change */}
-      <section className="py-14 sm:py-20 bg-white bg-texture-dots-light border-t border-slate-100">
+      {/* 6. Grassroots Stories of Change (Kept as Clean Featured Cards) */}
+      <section className="py-14 sm:py-20 bg-white bg-texture-dots-light">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">
@@ -412,7 +386,6 @@ export default function ImpactPage() {
                 </p>
               </div>
 
-              {/* Category Filter Pills */}
               <div className="flex flex-wrap gap-2">
                 {[
                   { id: 'all', label: 'All Stories' },
@@ -444,7 +417,7 @@ export default function ImpactPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
             {filteredStories.map((story, i) => (
               <ScrollReveal key={i} animation="fade-up" delay={i * 70} className="h-full">
-                <div className="h-full bg-white rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl p-6 sm:p-8 border border-slate-200/80 border-t-[3px] border-t-[#193B8A] shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div className="h-full bg-white rounded-tl-[2.5rem] rounded-br-[2.5rem] rounded-tr-xl rounded-bl-xl p-6 sm:p-8 border border-slate-200/80 border-t-[3px] border-t-[#193B8A] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                   <div className="space-y-3.5">
                     <div className="flex items-center justify-between gap-2 flex-wrap">
                       <span className="text-[10px] font-bold uppercase tracking-wider text-[#193B8A] bg-[#EEF4FF] px-3 py-1 rounded-full">
@@ -468,13 +441,9 @@ export default function ImpactPage() {
                     </blockquote>
                   </div>
 
-                  <div className="pt-4 mt-6 border-t border-slate-100">
-                    <div className="p-3 bg-[#F4F7FB] rounded-xl border border-slate-200 flex items-center gap-2 shadow-sm">
-                      <Award className="w-4 h-4 text-[#B69148] flex-shrink-0" />
-                      <span className="text-xs font-bold text-[#0B1B38]">
-                        {story.impactMetric}
-                      </span>
-                    </div>
+                  <div className="pt-4 mt-5 border-t border-slate-100 flex items-center gap-2 text-xs font-bold text-[#0B1B38]">
+                    <Award className="w-4 h-4 text-[#B69148] flex-shrink-0" />
+                    <span>{story.impactMetric}</span>
                   </div>
                 </div>
               </ScrollReveal>

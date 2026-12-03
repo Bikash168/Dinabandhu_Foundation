@@ -14,28 +14,24 @@ import { FOUNDATION_META } from '@/data/foundationData';
 
 const CSR_HIGHLIGHTS = [
   {
-    title: '12AA & 80G Certification:',
+    num: '01',
+    title: '12AA & 80G Certification',
     desc: 'Immediate 50% tax deductions for contributing entities under the Indian Income Tax Act 1961.',
-    shape: 'rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm border-l-[#193B8A]',
-    iconColor: 'text-[#193B8A]',
   },
   {
-    title: 'Complete Financial Auditing & Real-time Transparency:',
+    num: '02',
+    title: 'Complete Financial Auditing & Real-time Transparency',
     desc: 'Quarterly utilization certificates, audited expense books, geo-tagged field records, and baseline-endline impact assessment.',
-    shape: 'rounded-tr-2xl rounded-bl-2xl rounded-tl-sm rounded-br-sm border-l-[#D6AD60]',
-    iconColor: 'text-[#9A7B3E]',
   },
   {
-    title: 'Multi-Disciplinary Academic & Engineering Backing:',
+    num: '03',
+    title: 'Multi-Disciplinary Academic & Engineering Backing',
     desc: 'Backed by faculty and laboratory resources of Trident Academy of Technology for environmental testing, water validation, and high-tech skilling.',
-    shape: 'rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm border-l-[#0B1B38]',
-    iconColor: 'text-[#0B1B38]',
   },
   {
-    title: 'Presence in 10 High-Priority Odisha Districts:',
+    num: '04',
+    title: 'Presence in 10 High-Priority Odisha Districts',
     desc: 'Direct village network across Bhadrak, Khordha, Puri, Ganjam, Balasore, Kendrapara, Jagatsinghpur, Jajpur, Koraput, and Nuapada.',
-    shape: 'rounded-tr-2xl rounded-bl-2xl rounded-tl-sm rounded-br-sm border-l-[#193B8A]',
-    iconColor: 'text-[#193B8A]',
   },
 ];
 
@@ -70,11 +66,11 @@ export default function CSRPartnershipsPage() {
       {/* 2. Trust Badges */}
       <TrustBadges />
 
-      {/* 3. Apex Integrator Value Proposition */}
+      {/* 3. Apex Integrator Value Proposition - Clean Numbered Checklist + Statutory Ledger */}
       <section className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-dots-light">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-7 space-y-5">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div className="lg:col-span-7 space-y-6">
               <ScrollReveal animation="fade-right">
                 <div className="space-y-3">
                   <div className="flex items-center gap-3 text-[11px] font-bold tracking-[0.2em] uppercase text-[#9A7B3E]">
@@ -89,18 +85,20 @@ export default function CSRPartnershipsPage() {
                   </p>
                 </div>
 
-                <div className="space-y-3.5 pt-4">
+                {/* Divided Numbered Editorial Rows (No Stacked Cards) */}
+                <div className="divide-y divide-slate-200 border-t border-b border-slate-200 mt-6">
                   {CSR_HIGHLIGHTS.map((item) => (
-                    <div
-                      key={item.title}
-                      className={`flex items-start gap-3.5 p-4 bg-white ${item.shape} border border-slate-200/80 border-l-4 shadow-[0_8px_24px_-12px_rgba(11,27,56,0.08)] hover:shadow-[0_14px_30px_-12px_rgba(11,27,56,0.14)] hover:-translate-y-0.5 transition-all`}
-                    >
-                      <CheckCircle2 className={`w-5 h-5 ${item.iconColor} flex-shrink-0 mt-0.5`} />
-                      <div>
-                        <strong className="font-serif text-[#0B1B38] text-sm sm:text-base block mb-0.5">
+                    <div key={item.num} className="py-4 sm:py-5 flex items-start gap-4">
+                      <span className="font-serif text-lg sm:text-xl font-bold text-[#D6AD60] flex-shrink-0 pt-0.5">
+                        {item.num}
+                      </span>
+                      <div className="space-y-1">
+                        <strong className="font-serif text-[#0B1B38] text-sm sm:text-base block">
                           {item.title}
                         </strong>
-                        <span className="text-xs text-slate-600 leading-relaxed">{item.desc}</span>
+                        <span className="text-xs sm:text-sm text-slate-600 leading-relaxed block">
+                          {item.desc}
+                        </span>
                       </div>
                     </div>
                   ))}
@@ -108,14 +106,14 @@ export default function CSRPartnershipsPage() {
               </ScrollReveal>
             </div>
 
-            {/* Quick Compliance Statutory Plaque */}
+            {/* Single Signature Dark Statutory Credentials Plaque with Ledger Rows */}
             <div className="lg:col-span-5">
               <ScrollReveal animation="fade-left">
                 <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] text-white rounded-tl-[3.25rem] rounded-br-[3.25rem] rounded-tr-xl rounded-bl-xl p-6 sm:p-8 shadow-[0_24px_60px_-18px_rgba(11,27,56,0.45)] border border-[#D6AD60]/40 space-y-5 relative overflow-hidden">
                   <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
                   <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
 
-                  <div className="flex items-center gap-3.5 relative z-10">
+                  <div className="flex items-center gap-3.5 relative z-10 pb-3 border-b border-white/15">
                     <div className="p-3 bg-[#D6AD60]/15 text-[#D6AD60] rounded-2xl border border-[#D6AD60]/30 shadow-lg">
                       <ShieldCheck className="w-6 h-6" />
                     </div>
@@ -125,28 +123,28 @@ export default function CSRPartnershipsPage() {
                     </div>
                   </div>
 
-                  <div className="space-y-2.5 text-xs text-slate-200 relative z-10">
-                    <div className="p-3 bg-white/5 rounded-xl border border-white/10 flex justify-between items-center gap-2">
-                      <span>Trust Act Registration</span>
-                      <strong className="text-white">Indian Trust Act 1882</strong>
+                  <dl className="divide-y divide-white/15 text-xs text-slate-200 relative z-10">
+                    <div className="py-3 flex justify-between items-center gap-2">
+                      <dt>Trust Act Registration</dt>
+                      <dd className="font-bold text-white text-right">Indian Trust Act 1882</dd>
                     </div>
-                    <div className="p-3 bg-white/5 rounded-xl border border-[#D6AD60]/35 flex justify-between items-center gap-2">
-                      <span>Income Tax Exemption</span>
-                      <strong className="text-[#D6AD60]">Section 12AA Regd.</strong>
+                    <div className="py-3 flex justify-between items-center gap-2">
+                      <dt>Income Tax Exemption</dt>
+                      <dd className="font-bold text-[#D6AD60] text-right">Section 12AA Regd.</dd>
                     </div>
-                    <div className="p-3 bg-white/5 rounded-xl border border-[#D6AD60]/35 flex justify-between items-center gap-2">
-                      <span>Donor Tax Deduction</span>
-                      <strong className="text-[#D6AD60]">Section 80G Certified</strong>
+                    <div className="py-3 flex justify-between items-center gap-2">
+                      <dt>Donor Tax Deduction</dt>
+                      <dd className="font-bold text-[#D6AD60] text-right">Section 80G Certified</dd>
                     </div>
-                    <div className="p-3 bg-white/5 rounded-xl border border-white/10 flex justify-between items-center gap-2">
-                      <span>Jurisdiction</span>
-                      <strong className="text-white">Bhubaneswar, Odisha</strong>
+                    <div className="py-3 flex justify-between items-center gap-2">
+                      <dt>Jurisdiction</dt>
+                      <dd className="font-bold text-white text-right">Bhubaneswar, Odisha</dd>
                     </div>
-                    <div className="p-3 bg-white/5 rounded-xl border border-white/10 flex justify-between items-center gap-2">
-                      <span>Year of Establishment</span>
-                      <strong className="text-white">1999 (27+ Years Legacy)</strong>
+                    <div className="py-3 flex justify-between items-center gap-2">
+                      <dt>Year of Establishment</dt>
+                      <dd className="font-bold text-white text-right">1999 (27+ Years Legacy)</dd>
                     </div>
-                  </div>
+                  </dl>
 
                   <div className="pt-2 relative z-10">
                     <a
@@ -164,14 +162,12 @@ export default function CSRPartnershipsPage() {
         </div>
       </section>
 
-      {/* 4. Corporate Inquiry Form in Sculpted Capsule Shell */}
+      {/* 4. Corporate Inquiry Form */}
       <section className="py-14 sm:py-20 bg-white bg-texture-grid-light border-t border-slate-200/80">
         <div className="max-w-4xl mx-auto px-5 sm:px-8">
           <ScrollReveal animation="zoom-in">
             <div className="bg-white rounded-[2.5rem] rounded-tr-md rounded-bl-md p-6 sm:p-10 lg:p-12 border border-slate-200 border-t-4 border-t-[#193B8A] shadow-[0_24px_60px_-20px_rgba(11,27,56,0.14)] space-y-8 relative overflow-hidden">
-              <div className="absolute -bottom-24 -left-24 w-48 h-48 bg-[#193B8A]/5 rounded-full blur-2xl pointer-events-none" />
-
-              <div className="text-center space-y-2.5 relative z-10">
+              <div className="text-center space-y-2.5">
                 <div className="flex items-center justify-center gap-3 text-[11px] font-bold tracking-[0.2em] uppercase text-[#9A7B3E]">
                   <span className="h-[1px] w-7 bg-[#D6AD60]" />
                   <span>PROPOSAL &amp; PARTNERSHIP INTAKE</span>
@@ -186,7 +182,7 @@ export default function CSRPartnershipsPage() {
               </div>
 
               {submitted ? (
-                <div className="p-8 bg-[#F4F7FB] border border-[#D6AD60]/60 rounded-2xl text-center space-y-3 relative z-10">
+                <div className="p-8 bg-[#F4F7FB] border border-[#D6AD60]/60 rounded-2xl text-center space-y-3">
                   <div className="w-14 h-14 rounded-2xl bg-[#0B1B38] text-[#D6AD60] flex items-center justify-center mx-auto shadow-md">
                     <CheckCircle2 className="w-7 h-7" />
                   </div>
@@ -197,7 +193,7 @@ export default function CSRPartnershipsPage() {
                   </p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-5 relative z-10">
+                <form onSubmit={handleSubmit} className="space-y-5">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
                       <label className="block text-[11px] font-bold text-[#0B1B38] uppercase tracking-wider mb-1.5">

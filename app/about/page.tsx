@@ -34,7 +34,6 @@ const LEADERSHIP_PROFILES = [
       'PG Solid State Physics • LL.B.',
       'Pro-Bono Chief Mentor & CEO',
     ],
-    shape: 'rounded-tl-[3.5rem] rounded-br-2xl rounded-tr-xl rounded-bl-xl border-t-[3px] border-t-[#193B8A]',
   },
   {
     name: 'Smt. Smitarani Panigrahi',
@@ -52,52 +51,45 @@ const LEADERSHIP_PROFILES = [
       'Founder of Indevin CSR Vertical',
       'Chairperson, Trident Group',
     ],
-    shape: 'rounded-tr-[3.5rem] rounded-bl-2xl rounded-tl-xl rounded-br-xl border-t-[3px] border-t-[#D6AD60]',
   },
 ];
 
 const AREAS_OF_WORK = [
   {
+    num: '01',
     title: 'Education',
     desc: 'Formal education, primary education and English education.',
     icon: GraduationCap,
-    shape: 'rounded-tl-[2rem] rounded-br-[2rem] rounded-tr-md rounded-bl-md border-t-[#193B8A]',
-    iconBg: 'bg-[#193B8A] text-white',
   },
   {
+    num: '02',
     title: 'Skill Development',
     desc: 'Skill development, vocational education and job-linked training.',
     icon: Wrench,
-    shape: 'rounded-tr-[2rem] rounded-bl-[2rem] rounded-tl-md rounded-br-md border-t-[#D6AD60]',
-    iconBg: 'bg-[#0B1B38] text-[#D6AD60]',
   },
   {
+    num: '03',
     title: 'Public Health',
     desc: 'Contributing to public health and community well-being.',
     icon: HeartPulse,
-    shape: 'rounded-t-[2rem] rounded-b-xl border-t-[#193B8A]',
-    iconBg: 'bg-[#193B8A] text-white',
   },
   {
+    num: '04',
     title: 'Women’s Empowerment',
     desc: 'Supporting the socio-economic empowerment of women.',
     icon: Users,
-    shape: 'rounded-tl-[2rem] rounded-br-[2rem] rounded-tr-md rounded-bl-md border-t-[#D6AD60]',
-    iconBg: 'bg-[#0B1B38] text-[#D6AD60]',
   },
   {
+    num: '05',
     title: 'Environment',
     desc: 'Contributing towards environmental awareness and sustainability.',
     icon: Leaf,
-    shape: 'rounded-tr-[2rem] rounded-bl-[2rem] rounded-tl-md rounded-br-md border-t-[#193B8A]',
-    iconBg: 'bg-[#193B8A] text-white',
   },
   {
+    num: '06',
     title: 'CSR & Social Development',
     desc: 'Promoting transparent and impactful use of CSR funds through grassroots implementers.',
     icon: HandHeart,
-    shape: 'rounded-t-[2rem] rounded-b-xl border-t-[#D6AD60]',
-    iconBg: 'bg-[#0B1B38] text-[#D6AD60]',
   },
 ];
 
@@ -117,7 +109,7 @@ export default function AboutPage() {
         className="py-14 sm:py-20 bg-white bg-texture-dots-light relative"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <div className="lg:col-span-7 space-y-5">
               <ScrollReveal animation="fade-right">
                 <div className="flex items-center gap-3">
@@ -158,14 +150,14 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                {/* Archival Highlight Ribbon */}
-                <div className="p-4 bg-[#F4F7FB] border border-slate-200/80 border-l-4 border-l-[#D6AD60] rounded-r-2xl rounded-l-sm text-xs sm:text-sm text-[#0B1B38] italic shadow-sm mt-5">
+                {/* Editorial pullquote line without heavy card */}
+                <blockquote className="pl-4 border-l-4 border-[#D6AD60] text-xs sm:text-sm text-[#0B1B38] italic mt-6">
                   Founded in 1999 • Inspiring education, research, and socio-economic empowerment from coastal Bhadrak across Odisha.
-                </div>
+                </blockquote>
               </ScrollReveal>
             </div>
 
-            {/* Founder Archival Tablet Shape with Real Portrait */}
+            {/* Founder Archival Portrait Cameo Card */}
             <div id="founder" className="lg:col-span-5">
               <ScrollReveal animation="fade-left">
                 <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white rounded-t-[4.5rem] rounded-b-2xl p-6 sm:p-8 shadow-2xl border border-white/15 border-t-4 border-t-[#D6AD60] space-y-5 text-center relative overflow-hidden group">
@@ -194,20 +186,20 @@ export default function AboutPage() {
                     </p>
                   </div>
 
-                  <div className="space-y-2 text-xs text-slate-200 text-left bg-white/5 p-4 rounded-2xl border border-white/10 backdrop-blur-sm relative z-10">
-                    <p>
+                  <ul className="space-y-2 text-xs text-slate-200 text-left border-t border-white/15 pt-4 relative z-10">
+                    <li>
                       • <strong className="text-white">Commonwealth Scholar</strong>{' '}
                       (University of Leeds, UK, 1946)
-                    </p>
-                    <p>
+                    </li>
+                    <li>
                       • <strong className="text-white">Master&rsquo;s in Education</strong>{' '}
                       (Patna University &amp; University of Leeds)
-                    </p>
-                    <p>• Educational Administration: Primary, Secondary &amp; Adult Education</p>
-                    <p>• Pioneer Village School Founder in Bhadrak, Odisha</p>
-                  </div>
+                    </li>
+                    <li>• Educational Administration: Primary, Secondary &amp; Adult Education</li>
+                    <li>• Pioneer Village School Founder in Bhadrak, Odisha</li>
+                  </ul>
 
-                  <div className="pt-2 text-xs text-slate-300 border-t border-white/10 relative z-10">
+                  <div className="pt-3 text-xs text-slate-300 border-t border-white/15 relative z-10">
                     <span>Conceptualised &amp; Founded By: </span>
                     <strong className="text-[#D6AD60]">Mrs. Shovana Devi (1999)</strong>
                   </div>
@@ -218,25 +210,23 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 3. LEADERSHIP & GOVERNANCE - OUR MANAGEMENT */}
+      {/* 3. LEADERSHIP & GOVERNANCE - OPEN SPLIT PROFILES (NO BOXED CARDS) */}
       <section
         id="governance"
         className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
-            <div className="text-center max-w-2xl mx-auto space-y-2.5 mb-12">
-              <div className="inline-flex items-center justify-center gap-3">
-                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
+            <div className="max-w-2xl space-y-2.5 mb-10 sm:mb-12">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
                 <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
                   LEADERSHIP &amp; GOVERNANCE
                 </span>
-                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
               </div>
               <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] tracking-tight">
                 Our Management
               </h2>
-              <div className="w-10 h-[2px] bg-gradient-to-r from-[#D6AD60] to-[#193B8A] mx-auto" />
               <p className="text-xs sm:text-sm text-slate-600">
                 Meet the dedicated leadership guiding Dinabandhu Foundation
                 towards educational excellence and sustainable social development.
@@ -244,206 +234,176 @@ export default function AboutPage() {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {LEADERSHIP_PROFILES.map((leader, i) => {
-              const isFirst = i === 0;
-              return (
-                <ScrollReveal
-                  key={leader.name}
-                  animation={isFirst ? 'fade-right' : 'fade-left'}
-                  delay={i * 100}
-                  className="h-full"
-                >
-                  <div
-                    className={`bg-white ${leader.shape} p-6 sm:p-8 border border-slate-200/80 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-5 flex flex-col justify-between h-full`}
-                  >
-                    <div className="space-y-4">
-                      <div className="flex items-start gap-4">
-                        <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] text-white flex items-center justify-center font-serif font-bold text-lg sm:text-xl flex-shrink-0 shadow-md">
-                          {leader.name.split(' ')[0][0]}
-                          {leader.name.split(' ')[1] ? leader.name.split(' ')[1][0] : ''}
-                        </div>
-                        <div>
-                          <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0B1B38]">
-                            {leader.name}
-                          </h3>
-                          <p className="text-xs font-semibold text-[#193B8A] mt-0.5">
-                            {leader.role1}
-                          </p>
-                          <p className="text-[11px] text-slate-500 font-medium mt-0.5">
-                            {leader.role2}
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        {leader.paragraphs.map((p, pIdx) => (
-                          <p key={pIdx}>{p}</p>
-                        ))}
-                      </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-0 lg:divide-x lg:divide-slate-300/80 border-t border-slate-200 pt-8">
+            {LEADERSHIP_PROFILES.map((leader, i) => (
+              <ScrollReveal
+                key={leader.name}
+                animation={i === 0 ? 'fade-right' : 'fade-left'}
+                delay={i * 100}
+              >
+                <div className={`${i === 0 ? 'lg:pr-10' : 'lg:pl-10'} space-y-5`}>
+                  <div className="flex items-start gap-4 pb-4 border-b border-slate-200/80">
+                    <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] text-white flex items-center justify-center font-serif font-bold text-lg sm:text-xl flex-shrink-0 shadow-md">
+                      {leader.name.split(' ')[0][0]}
+                      {leader.name.split(' ')[1] ? leader.name.split(' ')[1][0] : ''}
                     </div>
-
-                    {/* Key Highlights */}
-                    <div className="pt-4 border-t border-slate-100">
-                      <span className="text-[10px] sm:text-[11px] font-bold text-[#9A7B3E] uppercase tracking-wider block mb-2">
-                        Key Credentials &amp; Leadership:
-                      </span>
-                      <div className="flex flex-wrap gap-1.5">
-                        {leader.credentials.map((c) => (
-                          <span
-                            key={c}
-                            className="px-3 py-1 bg-[#F4F7FB] rounded-full text-[11px] font-medium text-[#0B1B38] border border-slate-200"
-                          >
-                            {c}
-                          </span>
-                        ))}
-                      </div>
+                    <div>
+                      <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0B1B38]">
+                        {leader.name}
+                      </h3>
+                      <p className="text-xs sm:text-sm font-semibold text-[#193B8A] mt-0.5">
+                        {leader.role1}
+                      </p>
+                      <p className="text-xs text-slate-500 font-medium mt-0.5">
+                        {leader.role2}
+                      </p>
                     </div>
                   </div>
-                </ScrollReveal>
-              );
-            })}
+
+                  <div className="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {leader.paragraphs.map((p, pIdx) => (
+                      <p key={pIdx}>{p}</p>
+                    ))}
+                  </div>
+
+                  <div className="pt-3 flex flex-wrap gap-2">
+                    {leader.credentials.map((c) => (
+                      <span
+                        key={c}
+                        className="px-3 py-1 bg-white/80 rounded-full text-[11px] font-semibold text-[#0B1B38] border border-slate-200"
+                      >
+                        {c}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </ScrollReveal>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* 4. THE TRUST - NAVY CONSTITUTION PLAQUE */}
+      {/* 4. THE TRUST - FULL-BLEED DARK NAVY CONSTITUTION BAND */}
       <section
         id="trust"
-        className="py-14 sm:py-20 bg-white bg-texture-dots-light border-t border-slate-100"
+        className="py-14 sm:py-20 bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white border-y border-[#D6AD60]/30 relative overflow-hidden"
       >
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <ScrollReveal animation="zoom-in">
-            <div
-              id="legal"
-              className="p-6 sm:p-10 lg:p-12 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden"
-            >
-              <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start relative z-10">
-                <div className="lg:col-span-8 space-y-4">
-                  <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.16em] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30">
-                    <ShieldCheck className="w-3.5 h-3.5" />
-                    <span>STATUTORY CONSTITUTION</span>
-                  </div>
-                  <h2 className="font-serif text-2xl sm:text-3xl font-bold text-white">
-                    The Trust
-                  </h2>
-                  <div className="space-y-3 text-xs sm:text-sm text-slate-200 leading-relaxed">
-                    <p>
-                      Mrs. Shovana Devi formed{' '}
-                      <strong className="text-white">
-                        Dinabandhu Foundation for Educational Research and Socio
-                        Economic Development (Dinabandhu Foundation)
-                      </strong>{' '}
-                      as a trust, which was registered under the{' '}
-                      <strong className="text-[#D6AD60]">
-                        Indian Trust Act, 1882
-                      </strong>
-                      , by the registering authority at Bhubaneswar. She
-                      appointed Dr. B. B. Panigrahi and Mrs. Smita Panigrahi as
-                      trustees of the foundation.
-                    </p>
-                    <p>
-                      The trust has eventually been registered under{' '}
-                      <strong className="text-[#D6AD60]">
-                        Sections 12AA and 80G
-                      </strong>{' '}
-                      of the Indian Income-tax Act, 1961.
-                    </p>
-                    <p>
-                      <strong className="text-white">
-                        Trident Academy of Technology
-                      </strong>
-                      , the college under the trust, is engaged in formal
-                      education at undergraduate and postgraduate levels in the
-                      areas of Engineering, Biotechnology and Computer
-                      Applications.
-                    </p>
-                    <p>
-                      The foundation has also ventured into skill development and
-                      vocational education, implementing government-sponsored
-                      schemes like{' '}
-                      <strong className="text-white">DDU-GKY and PMKVY</strong>{' '}
-                      with its brand of{' '}
-                      <strong className="text-[#D6AD60]">SkillEM</strong>.
-                    </p>
-                    <p>
-                      Towards its duty for the underprivileged, the foundation,
-                      with the brand{' '}
-                      <strong className="text-[#D6AD60]">&ldquo;indevin&rdquo;</strong>,
-                      is on its way to contribute in the fields of primary
-                      education, English education, vocational education, public
-                      health, women&rsquo;s empowerment and the environment.
-                    </p>
-                    <p>
-                      Fundraising for these activities is targeted towards the
-                      CSR spending of the corporate sector. The foundation
-                      intends to work as an apex body, ensuring the right kind
-                      of spending of CSR funds through grassroots implementers in
-                      India.
-                    </p>
-                  </div>
-                </div>
+        <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
+          <div id="legal" className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-7 space-y-4">
+              <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.18em]">
+                <ShieldCheck className="w-4 h-4" />
+                <span>STATUTORY CONSTITUTION</span>
+              </div>
+              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-white">
+                The Trust
+              </h2>
+              <div className="space-y-3 text-xs sm:text-sm text-slate-200 leading-relaxed">
+                <p>
+                  Mrs. Shovana Devi formed{' '}
+                  <strong className="text-white">
+                    Dinabandhu Foundation for Educational Research and Socio
+                    Economic Development (Dinabandhu Foundation)
+                  </strong>{' '}
+                  as a trust, which was registered under the{' '}
+                  <strong className="text-[#D6AD60]">
+                    Indian Trust Act, 1882
+                  </strong>
+                  , by the registering authority at Bhubaneswar. She appointed
+                  Dr. B. B. Panigrahi and Mrs. Smita Panigrahi as trustees of
+                  the foundation.
+                </p>
+                <p>
+                  The trust has eventually been registered under{' '}
+                  <strong className="text-[#D6AD60]">
+                    Sections 12AA and 80G
+                  </strong>{' '}
+                  of the Indian Income-tax Act, 1961.
+                </p>
+                <p>
+                  <strong className="text-white">
+                    Trident Academy of Technology
+                  </strong>
+                  , the college under the trust, is engaged in formal
+                  education at undergraduate and postgraduate levels in the
+                  areas of Engineering, Biotechnology and Computer Applications.
+                </p>
+                <p>
+                  The foundation has also ventured into skill development and
+                  vocational education, implementing government-sponsored
+                  schemes like{' '}
+                  <strong className="text-white">DDU-GKY and PMKVY</strong>{' '}
+                  with its brand of{' '}
+                  <strong className="text-[#D6AD60]">SkillEM</strong>.
+                </p>
+                <p>
+                  Towards its duty for the underprivileged, the foundation,
+                  with the brand{' '}
+                  <strong className="text-[#D6AD60]">&ldquo;indevin&rdquo;</strong>,
+                  is on its way to contribute in the fields of primary
+                  education, English education, vocational education, public
+                  health, women&rsquo;s empowerment and the environment.
+                </p>
+                <p>
+                  Fundraising for these activities is targeted towards the CSR
+                  spending of the corporate sector. The foundation intends to
+                  work as an apex body, ensuring the right kind of spending of
+                  CSR funds through grassroots implementers in India.
+                </p>
+              </div>
+            </div>
 
-                <div className="lg:col-span-4 flex flex-col gap-3 text-xs lg:pt-8">
-                  <div className="bg-white/10 p-3.5 rounded-xl border border-white/15 backdrop-blur-sm">
-                    <strong className="text-white block">
-                      Indian Trust Act, 1882
-                    </strong>
-                    <span className="text-slate-300 text-[11px]">
-                      Registered at Bhubaneswar (Est. 1999)
-                    </span>
-                  </div>
-                  <div className="bg-white/10 p-3.5 rounded-xl border border-[#D6AD60]/40 backdrop-blur-sm">
-                    <strong className="text-[#D6AD60] block">
-                      Sections 12AA &amp; 80G Registered
-                    </strong>
-                    <span className="text-slate-300 text-[11px]">
-                      Indian Income-tax Act, 1961
-                    </span>
-                  </div>
-                  <div className="bg-white/10 p-3.5 rounded-xl border border-white/15 backdrop-blur-sm">
-                    <strong className="text-white block">
-                      Trident Academy of Technology
-                    </strong>
-                    <span className="text-slate-300 text-[11px]">
-                      UG &amp; PG: Engineering, Biotechnology &amp; Computer Applications
-                    </span>
-                  </div>
-                  <div className="bg-white/10 p-3.5 rounded-xl border border-[#D6AD60]/40 backdrop-blur-sm">
-                    <strong className="text-[#D6AD60] block">
-                      SkillEM &amp; indevin
-                    </strong>
-                    <span className="text-slate-300 text-[11px]">
-                      DDU-GKY, PMKVY Skilling &amp; Apex CSR Integration
-                    </span>
-                  </div>
+            {/* Clean Statutory Ledger Rows (No Stacked Cards) */}
+            <div className="lg:col-span-5 lg:pt-10">
+              <div className="border-t border-b border-white/20 divide-y divide-white/15 text-xs sm:text-sm">
+                <div className="py-4 flex justify-between items-baseline gap-4">
+                  <strong className="text-white font-semibold">Indian Trust Act, 1882</strong>
+                  <span className="text-[#D6AD60] text-xs text-right">Bhubaneswar (Est. 1999)</span>
+                </div>
+                <div className="py-4 flex justify-between items-baseline gap-4">
+                  <strong className="text-white font-semibold">Sections 12AA &amp; 80G</strong>
+                  <span className="text-[#D6AD60] text-xs text-right">Income-tax Act, 1961</span>
+                </div>
+                <div className="py-4 flex justify-between items-baseline gap-4">
+                  <strong className="text-white font-semibold">Trident Academy of Technology</strong>
+                  <span className="text-slate-300 text-xs text-right">Engineering, Biotech &amp; MCA</span>
+                </div>
+                <div className="py-4 flex justify-between items-baseline gap-4">
+                  <strong className="text-white font-semibold">SkillEM Vertical</strong>
+                  <span className="text-slate-300 text-xs text-right">DDU-GKY &amp; PMKVY Skilling</span>
+                </div>
+                <div className="py-4 flex justify-between items-baseline gap-4">
+                  <strong className="text-white font-semibold">indevin Vertical</strong>
+                  <span className="text-slate-300 text-xs text-right">CSR Apex Integrator</span>
                 </div>
               </div>
             </div>
-          </ScrollReveal>
+          </div>
         </div>
       </section>
 
-      {/* 5. VISION & MISSION - SWEPT WING CURVED PAIR */}
+      {/* 5. VISION & MISSION - OPEN BORDERLESS COLUMNS */}
       <section
         id="vision"
-        className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70"
+        className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
-            {/* Vision: Left Swept Wing */}
-            <ScrollReveal animation="fade-right" className="h-full">
-              <div className="h-full bg-white p-6 sm:p-10 rounded-tl-[3rem] rounded-br-xl rounded-tr-2xl rounded-bl-[3rem] border border-slate-200/80 border-t-[3px] border-t-[#193B8A] shadow-md hover:shadow-xl transition-all space-y-4">
-                <div className="w-12 h-12 bg-[#193B8A] text-white rounded-xl flex items-center justify-center shadow-md">
-                  <Compass className="w-6 h-6" />
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-0 md:divide-x md:divide-slate-300/80">
+            {/* Vision Column */}
+            <ScrollReveal animation="fade-right">
+              <div className="md:pr-10 space-y-4">
+                <div className="inline-flex items-center gap-2.5 text-[#193B8A]">
+                  <Compass className="w-5 h-5" />
+                  <span className="text-[11px] font-bold uppercase tracking-[0.2em]">DIRECTION</span>
                 </div>
-                <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#0B1B38]">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38]">
                   Our Vision
                 </h2>
-                <div className="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                <div className="w-12 h-[2px] bg-[#193B8A]" />
+                <div className="space-y-4 pt-2 text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed">
                   <p className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#193B8A] flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#193B8A] flex-shrink-0 mt-1" />
                     <span>
                       To excel in imparting various kinds of education to Indian
                       students, ensuring quality with a delivery mechanism which
@@ -451,7 +411,7 @@ export default function AboutPage() {
                     </span>
                   </p>
                   <p className="flex items-start gap-2.5">
-                    <CheckCircle2 className="w-4 h-4 text-[#193B8A] flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-4 h-4 text-[#193B8A] flex-shrink-0 mt-1" />
                     <span>
                       To contribute towards raising of income-earning
                       capability and livelihood of rural and urban poor by
@@ -464,16 +424,18 @@ export default function AboutPage() {
               </div>
             </ScrollReveal>
 
-            {/* Mission: Right Swept Wing */}
-            <ScrollReveal animation="fade-left" className="h-full">
-              <div className="h-full bg-white p-6 sm:p-10 rounded-tr-[3rem] rounded-bl-xl rounded-tl-2xl rounded-br-[3rem] border border-slate-200/80 border-t-[3px] border-t-[#D6AD60] shadow-md hover:shadow-xl transition-all space-y-4">
-                <div className="w-12 h-12 bg-[#D6AD60] text-[#0B1B38] rounded-xl flex items-center justify-center shadow-md">
-                  <Target className="w-6 h-6" />
+            {/* Mission Column */}
+            <ScrollReveal animation="fade-left">
+              <div className="md:pl-10 space-y-4">
+                <div className="inline-flex items-center gap-2.5 text-[#9A7B3E]">
+                  <Target className="w-5 h-5" />
+                  <span className="text-[11px] font-bold uppercase tracking-[0.2em]">PURPOSE</span>
                 </div>
-                <h2 className="font-serif text-xl sm:text-2xl font-bold text-[#0B1B38]">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38]">
                   Our Mission
                 </h2>
-                <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
+                <div className="w-12 h-[2px] bg-[#D6AD60]" />
+                <ul className="space-y-3 pt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#B69148] flex-shrink-0 mt-0.5" />
                     <span>
@@ -521,25 +483,23 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 6. OUR AREAS OF WORK - 6 DISTINCT SCULPTED CARDS */}
+      {/* 6. OUR AREAS OF WORK - CLEAN NUMBERED EDITORIAL INDEX (NO CARDS) */}
       <section
         id="areas-of-work"
-        className="py-14 sm:py-20 bg-white bg-texture-dots-light border-t border-slate-100"
+        className="py-14 sm:py-20 bg-white bg-texture-dots-light border-t border-slate-200/80"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
-            <div className="text-center max-w-2xl mx-auto space-y-2.5 mb-12">
-              <div className="inline-flex items-center justify-center gap-3">
-                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
+            <div className="max-w-2xl space-y-2.5 mb-10 sm:mb-12">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
                 <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
                   CORE CONTRIBUTIONS
                 </span>
-                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
               </div>
               <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] tracking-tight">
                 Our Areas of Work
               </h2>
-              <div className="w-10 h-[2px] bg-gradient-to-r from-[#D6AD60] to-[#193B8A] mx-auto" />
               <p className="text-xs sm:text-sm text-slate-600">
                 Through its educational, vocational and social development
                 initiatives, the foundation&rsquo;s areas of contribution
@@ -548,30 +508,30 @@ export default function AboutPage() {
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 border-t border-slate-200">
             {AREAS_OF_WORK.map((area, idx) => {
               const Icon = area.icon;
               return (
-                <ScrollReveal
-                  key={area.title}
-                  animation="fade-up"
-                  delay={idx * 70}
-                  className="h-full"
-                >
+                <ScrollReveal key={area.title} animation="fade-up" delay={idx * 50}>
                   <div
-                    className={`h-full bg-[#F4F7FB]/70 hover:bg-white ${area.shape} border border-slate-200/80 border-t-[3px] p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.08)] hover:shadow-xl hover:-translate-y-1 transition-all duration-300 space-y-4 group`}
+                    className={`py-6 sm:py-7 border-b border-slate-200 flex items-start gap-5 group hover:bg-[#F4F7FB]/70 transition-colors px-2 sm:px-4 ${
+                      idx % 2 === 0 ? 'md:border-r md:border-slate-200 md:pr-8' : 'md:pl-8'
+                    }`}
                   >
-                    <div
-                      className={`w-12 h-12 rounded-xl ${area.iconBg} flex items-center justify-center shadow-md group-hover:scale-110 transition-transform`}
-                    >
-                      <Icon className="w-6 h-6" />
+                    <span className="font-serif text-2xl sm:text-3xl font-bold text-[#D6AD60] leading-none pt-0.5 flex-shrink-0 w-9">
+                      {area.num}
+                    </span>
+                    <div className="space-y-1.5 flex-1">
+                      <div className="flex items-center gap-2.5">
+                        <Icon className="w-4 h-4 text-[#193B8A] flex-shrink-0" />
+                        <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0B1B38] group-hover:text-[#193B8A] transition-colors">
+                          {area.title}
+                        </h3>
+                      </div>
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        {area.desc}
+                      </p>
                     </div>
-                    <h3 className="font-serif text-lg sm:text-xl font-bold text-[#0B1B38] group-hover:text-[#193B8A] transition-colors">
-                      {area.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      {area.desc}
-                    </p>
                   </div>
                 </ScrollReveal>
               );

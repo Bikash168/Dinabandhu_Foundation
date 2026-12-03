@@ -30,7 +30,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'impact', label: 'Impact Stories', href: '/impact' },
   { id: 'involved', label: 'Get Involved', href: '/get-involved' },
   { id: 'media', label: 'Media Corner', href: '/media' },
-  { id: 'blog', label: 'Blog', href: '/media?tab=stories' },
+  { id: 'blog', label: 'Blog', href: '/blog' },
   { id: 'contact', label: 'Contact Us', href: '/contact' },
 ];
 
@@ -39,7 +39,6 @@ export default function Navbar() {
   const [drawerOpen, setDrawerOpen] = useState(false);
 
   const isNavItemActive = (item: NavItem) => {
-    if (item.id === 'blog') return false;
     const cleanHref = item.href.split('?')[0];
     if (cleanHref === '/') return pathname === '/';
     return pathname === cleanHref || pathname.startsWith(`${cleanHref}/`);
