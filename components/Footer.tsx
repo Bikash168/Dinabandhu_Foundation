@@ -28,6 +28,19 @@ export default function Footer() {
   return (
     <footer className="bg-[#0B1B38] bg-texture-dark-grid text-slate-300 relative overflow-hidden">
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
+      {/* Subtle Decorative Logo Watermark in Bottom-Right Background */}
+      <div
+        className="pointer-events-none select-none absolute -bottom-16 -right-14 sm:-bottom-20 sm:-right-16 w-64 h-64 sm:w-80 sm:h-80 lg:w-[26rem] lg:h-[26rem] opacity-[0.08] z-0"
+        aria-hidden="true"
+      >
+        <Image
+          src="/images/logo.png"
+          alt=""
+          fill
+          sizes="(max-width: 640px) 256px, (max-width: 1024px) 320px, 416px"
+          className="object-contain"
+        />
+      </div>
       {/* Main 4-Column Footer */}
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 pt-12 pb-10 sm:pt-14 sm:pb-12 relative z-10">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">

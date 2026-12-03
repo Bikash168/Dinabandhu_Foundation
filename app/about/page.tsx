@@ -21,6 +21,7 @@ import SectionDivider from '@/components/SectionDivider';
 const LEADERSHIP_PROFILES = [
   {
     name: 'Dr. B. B. Panigrahi, IRS (Retd.)',
+    photo: '/images/bb-panigrahi.jpg',
     role1: 'Chief Mentor, Trident Group of Institutions',
     role2: 'Chief Executive Officer, Dinabandhu Foundation (Indevin & SkillEM)',
     paragraphs: [
@@ -38,6 +39,7 @@ const LEADERSHIP_PROFILES = [
   },
   {
     name: 'Smt. Smitarani Panigrahi',
+    photo: '/images/smitarani-panigrahi.jpg',
     role1: 'Chairperson, Trident Group of Institutions',
     role2: 'Managing Trustee, Dinabandhu Foundation',
     paragraphs: [
@@ -248,9 +250,14 @@ export default function AboutPage() {
               >
                 <div className={`${i === 0 ? 'pb-8 lg:pb-0 lg:pr-10' : 'pt-8 lg:pt-0 lg:pl-10'} space-y-5`}>
                   <div className="flex items-start gap-4 pb-4 border-b border-slate-200/80">
-                    <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] text-white flex items-center justify-center font-serif font-bold text-lg sm:text-xl flex-shrink-0 shadow-md">
-                      {leader.name.split(' ')[0][0]}
-                      {leader.name.split(' ')[1] ? leader.name.split(' ')[1][0] : ''}
+                    <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden bg-[#0F2761] border-2 border-[#D6AD60] ring-4 ring-[#D6AD60]/15 flex-shrink-0 shadow-md">
+                      <Image
+                        src={leader.photo}
+                        alt={leader.name}
+                        width={96}
+                        height={96}
+                        className="w-full h-full object-cover object-top"
+                      />
                     </div>
                     <div>
                       <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#0B1B38]">
