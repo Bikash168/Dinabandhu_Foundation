@@ -5,11 +5,12 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 import AnimatedCounter from './AnimatedCounter';
+import SectionDivider from './SectionDivider';
 import { FOUNDATION_META } from '@/data/foundationData';
 
 export default function OurImpactSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-gradient-to-br from-[#22469E] via-[#1B3A86] to-[#132963] text-white relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-gradient-to-br from-[#22469E] via-[#1B3A86] to-[#132963] text-white relative overflow-hidden">
       {/* Texture & Subtle Ambient Light Glows */}
       <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
@@ -83,6 +84,8 @@ export default function OurImpactSection() {
           </div>
         </ScrollReveal>
       </div>
+
+      <SectionDivider variant="slant-down" fillColor="#ffffff" />
     </section>
   );
 }

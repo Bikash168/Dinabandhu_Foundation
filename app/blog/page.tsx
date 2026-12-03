@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { BookOpen, ArrowRight, MapPin, Calendar, Tag } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 
 interface BlogPost {
   id: string;
@@ -96,6 +97,8 @@ export default function BlogPage() {
         eyebrow="BLOG • VOICES FROM ODISHA"
         title="Stories of Change & Grassroots Reflections"
         subtitle="Personal journeys of youth, women’s self-help groups, artisans, and community stewards building resilient livelihoods across Odisha."
+        bottomShape="peaks"
+        bottomColor="#ffffff"
       />
 
       {/* 2. Filter Bar */}
@@ -130,7 +133,7 @@ export default function BlogPage() {
       </section>
 
       {/* 3. Editorial Blog Stream (Featured Lead Story + Clean Article Rows) */}
-      <section className="py-12 sm:py-20 bg-white bg-texture-dots-light">
+      <section className="pt-12 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-5 sm:px-8 space-y-12">
           {/* Featured Lead Story */}
           {featuredPost && (
@@ -276,6 +279,8 @@ export default function BlogPage() {
             </div>
           </div>
         </div>
+
+        <SectionDivider variant="curve-concave" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );

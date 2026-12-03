@@ -10,6 +10,7 @@ import {
 import TrustBadges from '@/components/TrustBadges';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 import { FOUNDATION_META } from '@/data/foundationData';
 
 const CSR_HIGHLIGHTS = [
@@ -61,13 +62,15 @@ export default function CSRPartnershipsPage() {
         eyebrow="CORPORATE SOCIAL RESPONSIBILITY (CSR) DESK"
         title="Partner With Dinabandhu Foundation for High-Impact CSR Programs"
         subtitle="As a Section 12AA & 80G registered apex body, we ensure transparent, accountable, and audited deployment of corporate CSR funds across Health, Environment, Education, and Skill Development in Odisha."
+        bottomShape="step-gold"
+        bottomColor="#F4F7FB"
       />
 
       {/* 2. Trust Badges */}
       <TrustBadges />
 
       {/* 3. Apex Integrator Value Proposition - Clean Numbered Checklist + Statutory Ledger */}
-      <section className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-dots-light">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             <div className="lg:col-span-7 space-y-6">
@@ -160,10 +163,12 @@ export default function CSRPartnershipsPage() {
             </div>
           </div>
         </div>
+
+        <SectionDivider variant="slant-down" fillColor="#ffffff" />
       </section>
 
       {/* 4. Corporate Inquiry Form */}
-      <section className="py-14 sm:py-20 bg-white bg-texture-grid-light border-t border-slate-200/80">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-grid-light relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-5 sm:px-8">
           <ScrollReveal animation="zoom-in">
             <div className="bg-white rounded-[2.5rem] rounded-tr-md rounded-bl-md p-6 sm:p-10 lg:p-12 border border-slate-200 border-t-4 border-t-[#193B8A] shadow-[0_24px_60px_-20px_rgba(11,27,56,0.14)] space-y-8 relative overflow-hidden">
@@ -311,6 +316,8 @@ export default function CSRPartnershipsPage() {
             </div>
           </ScrollReveal>
         </div>
+
+        <SectionDivider variant="curve-convex" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );

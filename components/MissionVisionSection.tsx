@@ -11,6 +11,7 @@ import {
   LucideIcon
 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 
 interface CoreValueItem {
   title: string;
@@ -47,7 +48,7 @@ const CORE_VALUES: CoreValueItem[] = [
 
 export default function MissionVisionSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#0B1B38] bg-texture-dark-grid text-white relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-[#0B1B38] bg-texture-dark-grid text-white relative overflow-hidden">
       {/* Subtle Grain & Radial Glows matching reference screenshot */}
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       <div
@@ -164,6 +165,8 @@ export default function MissionVisionSection() {
           </div>
         </div>
       </div>
+
+      <SectionDivider variant="wave" fillColor="#1B3A86" />
     </section>
   );
 }

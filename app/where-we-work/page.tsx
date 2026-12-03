@@ -7,6 +7,7 @@ import { MapPin, CheckCircle2 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import AnimatedCounter from '@/components/AnimatedCounter';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 import { ODISHA_DISTRICTS } from '@/data/foundationData';
 
 export default function WhereWeWorkPage() {
@@ -22,10 +23,12 @@ export default function WhereWeWorkPage() {
         eyebrow="GEOGRAPHIC FOOTPRINT • 10 ODISHA DISTRICTS"
         title="Where We Work: Across 10 Districts of Odisha"
         subtitle="Our organization is committed to empowering poor, vulnerable, and marginalized communities across coastal, tribal highland, and western dryland belts of Odisha."
+        bottomShape="step-gold"
+        bottomColor="#1B3A86"
       />
 
       {/* 2. Borderless Typographic Metrics Strip */}
-      <section className="py-8 sm:py-10 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white border-b-2 border-[#D6AD60]/50 relative overflow-hidden">
+      <section className="pt-8 pb-20 sm:pt-12 sm:pb-24 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <div className="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-4 gap-y-5 gap-x-4 md:gap-0 md:divide-x divide-white/20 text-center">
@@ -51,10 +54,12 @@ export default function WhereWeWorkPage() {
             ))}
           </div>
         </div>
+
+        <SectionDivider variant="slant-down" fillColor="#ffffff" />
       </section>
 
       {/* 3. Interactive Map Showcase & Open District Dossier */}
-      <section id="districts" className="py-14 sm:py-20 bg-white bg-texture-dots-light">
+      <section id="districts" className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* Map Column */}
@@ -96,11 +101,10 @@ export default function WhereWeWorkPage() {
                           key={d.name}
                           type="button"
                           onClick={() => setSelectedDistrict(d.name)}
-                          className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all duration-200 ${
-                            selectedDistrict === d.name
-                              ? 'bg-[#193B8A] text-white shadow-md scale-105'
-                              : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:border-[#193B8A] hover:text-[#193B8A]'
-                          }`}
+                          className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all duration-200 ${selectedDistrict === d.name
+                            ? 'bg-[#193B8A] text-white shadow-md scale-105'
+                            : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:border-[#193B8A] hover:text-[#193B8A]'
+                            }`}
                         >
                           {d.name}
                         </button>
@@ -216,12 +220,14 @@ export default function WhereWeWorkPage() {
             </div>
           </ScrollReveal>
         </div>
+
+        <SectionDivider variant="peaks" fillColor="#F4F7FB" />
       </section>
 
       {/* 4. Training Centres Section - Photo-First Editorial Figures */}
       <section
         id="training-centres"
-        className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70"
+        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
@@ -298,12 +304,14 @@ export default function WhereWeWorkPage() {
             ))}
           </div>
         </div>
+
+        <SectionDivider variant="curve-concave" fillColor="#0B1B38" accentGold />
       </section>
 
       {/* 5. Partner Institutions - 3-Column Dark Institutional Directory */}
       <section
         id="institutions"
-        className="py-14 sm:py-20 bg-[#0B1B38] bg-texture-dark-grid text-white border-t border-white/10 relative overflow-hidden"
+        className="py-14 sm:py-20 bg-[#0B1B38] bg-texture-dark-grid text-white relative overflow-hidden"
       >
         <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">

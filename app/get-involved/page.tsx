@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 
 function GetInvolvedContent() {
   const searchParams = useSearchParams();
@@ -89,10 +90,12 @@ function GetInvolvedContent() {
         eyebrow="COMMUNITY PARTICIPATION"
         title="Get Involved with Dinabandhu Foundation"
         subtitle="If you believe in the dream of a healthier, greener, and skilled Odisha, come walk with us. Choose how you want to create lasting impact."
+        bottomShape="curve-concave"
+        bottomColor="#F4F7FB"
       />
 
       {/* 2. Split Workbench: Pathway Selector List (Left) + Application Form (Right) */}
-      <section className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-dots-light">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* Left Column: Clean Vertical Selector Index (No Boxed Card Grid) */}
@@ -307,6 +310,8 @@ function GetInvolvedContent() {
             </div>
           </div>
         </div>
+
+        <SectionDivider variant="wave" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );

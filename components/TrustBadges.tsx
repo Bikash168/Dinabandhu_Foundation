@@ -37,7 +37,7 @@ export default function TrustBadges() {
   ];
 
   return (
-    <div className="w-full bg-[#F4F7FB] bg-texture-grid-light border-y border-slate-200/80 py-5 sm:py-7 relative overflow-hidden">
+    <div className="w-full bg-[#F4F7FB] bg-texture-grid-light border-b border-slate-200/80 py-5 sm:py-7 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
         <div className="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
           {badges.map((b, idx) => {

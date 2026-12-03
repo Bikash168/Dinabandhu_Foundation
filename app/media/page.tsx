@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 import { FOUNDATION_META } from '@/data/foundationData';
 import { GALLERY_PHOTOS, GalleryPhoto } from '@/data/galleryImages';
 import SocialIcons from '@/components/SocialIcons';
@@ -164,11 +165,11 @@ function MediaCornerContent() {
     label: string;
     icon: React.ComponentType<{ className?: string }>;
   }> = [
-    { id: 'news', label: 'News & Updates', icon: Newspaper },
-    { id: 'events', label: 'Events & Campaigns', icon: Calendar },
-    { id: 'gallery', label: 'Photo & Video Gallery', icon: ImageIcon },
-    { id: 'reports', label: 'Annual & Impact Reports', icon: FileText },
-  ];
+      { id: 'news', label: 'News & Updates', icon: Newspaper },
+      { id: 'events', label: 'Events & Campaigns', icon: Calendar },
+      { id: 'gallery', label: 'Photo & Video Gallery', icon: ImageIcon },
+      { id: 'reports', label: 'Annual & Impact Reports', icon: FileText },
+    ];
 
   return (
     <div className="w-full overflow-x-hidden">
@@ -177,6 +178,8 @@ function MediaCornerContent() {
         eyebrow="MEDIA CORNER & PUBLICATIONS"
         title="Media Corner: News, Field Updates & Publications"
         subtitle="Explore ground-level dispatches, events & campaigns, photo & video galleries, audited annual reports, and newsletters from Dinabandhu Foundation."
+        bottomShape="slant-down"
+        bottomColor="#ffffff"
       />
 
       {/* 2. Interactive Navigation Tabs */}
@@ -191,11 +194,10 @@ function MediaCornerContent() {
                   key={tab.id}
                   type="button"
                   onClick={() => setActiveTab(tab.id)}
-                  className={`flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full font-semibold text-xs sm:text-sm whitespace-nowrap transition-all ${
-                    isActive
-                      ? 'bg-gradient-to-r from-[#0B1B38] to-[#193B8A] text-white shadow-md scale-[1.03] border border-[#D6AD60]/50'
-                      : 'bg-[#F4F7FB] text-[#0B1B38] hover:bg-slate-200/70 border border-slate-200'
-                  }`}
+                  className={`flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-full font-semibold text-xs sm:text-sm whitespace-nowrap transition-all ${isActive
+                    ? 'bg-gradient-to-r from-[#0B1B38] to-[#193B8A] text-white shadow-md scale-[1.03] border border-[#D6AD60]/50'
+                    : 'bg-[#F4F7FB] text-[#0B1B38] hover:bg-slate-200/70 border border-slate-200'
+                    }`}
                 >
                   <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#D6AD60]' : 'text-[#193B8A]'}`} />
                   <span>{tab.label}</span>
@@ -207,7 +209,7 @@ function MediaCornerContent() {
       </section>
 
       {/* 3. Tab Content Section */}
-      <section className="py-12 sm:py-20 bg-[#F4F7FB] bg-texture-dots-light">
+      <section className="pt-12 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           {/* Tab 1: News & Updates - Clean Editorial Newsroom Feed (Zero Repetitive Cards) */}
           {activeTab === 'news' && (
@@ -378,11 +380,10 @@ function MediaCornerContent() {
                       key={cat.id}
                       type="button"
                       onClick={() => setGalleryCategory(cat.id)}
-                      className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 ${
-                        galleryCategory === cat.id
-                          ? 'bg-[#193B8A] text-white shadow-md scale-105 border border-[#193B8A]'
-                          : 'bg-white text-[#0B1B38] hover:border-[#D6AD60] border border-slate-200'
-                      }`}
+                      className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 ${galleryCategory === cat.id
+                        ? 'bg-[#193B8A] text-white shadow-md scale-105 border border-[#193B8A]'
+                        : 'bg-white text-[#0B1B38] hover:border-[#D6AD60] border border-slate-200'
+                        }`}
                     >
                       {cat.label}
                     </button>
@@ -551,6 +552,8 @@ function MediaCornerContent() {
             </div>
           )}
         </div>
+
+        <SectionDivider variant="peaks" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );

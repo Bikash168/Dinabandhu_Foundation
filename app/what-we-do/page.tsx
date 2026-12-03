@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 import { PILLARS } from '@/data/foundationData';
 
 const PILLAR_PHOTOS: Record<
@@ -95,6 +96,8 @@ function WhatWeDoContent() {
         eyebrow="WHAT WE DO • DINABANDHU FOUNDATION"
         title="Empowering People. Protecting Nature. Building a Healthier Future."
         subtitle="At Dinabandhu Foundation, we believe that a healthier society, a sustainable environment, and a skilled population are the foundations of meaningful development. Our work is centred around three interconnected areas: Health, Environment, and Skill Development. Through awareness initiatives, community engagement, educational activities, and capacity-building programmes, we strive to address essential social challenges and create opportunities for lasting change."
+        bottomShape="slant-down"
+        bottomColor="#ffffff"
       />
 
       {/* 2. Sticky Pillar Index Bar */}
@@ -104,11 +107,10 @@ function WhatWeDoContent() {
             <button
               type="button"
               onClick={() => setSelectedView('all')}
-              className={`flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm whitespace-nowrap transition-all duration-300 flex-shrink-0 ${
-                selectedView === 'all'
-                  ? 'bg-[#0B1B38] text-[#D6AD60] shadow-lg border border-[#D6AD60]/50 scale-[1.03]'
-                  : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:bg-blue-50'
-              }`}
+              className={`flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm whitespace-nowrap transition-all duration-300 flex-shrink-0 ${selectedView === 'all'
+                ? 'bg-[#0B1B38] text-[#D6AD60] shadow-lg border border-[#D6AD60]/50 scale-[1.03]'
+                : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:bg-blue-50'
+                }`}
             >
               <Layers className="w-4 h-4" />
               <span>All 3 Pillars</span>
@@ -124,11 +126,10 @@ function WhatWeDoContent() {
                   key={p.id}
                   type="button"
                   onClick={() => setSelectedView(p.id as 'health' | 'environment' | 'skills')}
-                  className={`flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm whitespace-nowrap transition-all duration-300 flex-shrink-0 ${
-                    isActive
-                      ? 'bg-[#193B8A] text-white shadow-lg shadow-[#193B8A]/25 scale-[1.03]'
-                      : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:bg-blue-50'
-                  }`}
+                  className={`flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 rounded-full font-bold text-xs sm:text-sm whitespace-nowrap transition-all duration-300 flex-shrink-0 ${isActive
+                    ? 'bg-[#193B8A] text-white shadow-lg shadow-[#193B8A]/25 scale-[1.03]'
+                    : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:bg-blue-50'
+                    }`}
                 >
                   <Icon className={`w-4 h-4 ${isActive ? 'text-[#D6AD60]' : 'text-[#193B8A]'}`} />
                   <span>{meta.label}</span>
@@ -142,6 +143,17 @@ function WhatWeDoContent() {
       {/* 3. Editorial Pillar Sections + Borderless Divided Focus Areas (No Repetitive Cards) */}
       {visiblePillars.map((pillar, pIndex) => {
         const activePhotos = PILLAR_PHOTOS[pillar.id] || PILLAR_PHOTOS.health;
+        const isLastPillar = pIndex === visiblePillars.length - 1;
+        const nextBg = isLastPillar
+          ? '#0B1B38'
+          : (pIndex + 1) % 2 === 0
+            ? '#F4F7FB'
+            : '#ffffff';
+        const dividerVariant = isLastPillar
+          ? 'slant-up'
+          : pIndex === 0
+            ? 'wave'
+            : 'curve-concave';
         const sectionBg =
           pIndex % 2 === 0
             ? 'bg-[#F4F7FB] bg-texture-grid-light'
@@ -151,7 +163,7 @@ function WhatWeDoContent() {
           <section
             key={pillar.id}
             id={pillar.id}
-            className={`py-14 sm:py-20 ${sectionBg} border-b border-slate-200/80`}
+            className={`pt-14 pb-24 sm:pt-20 sm:pb-28 ${sectionBg} relative overflow-hidden`}
           >
             <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-12">
               {/* Top Pillar Overview Header (Open Editorial Layout) */}
@@ -278,6 +290,12 @@ function WhatWeDoContent() {
                 ))}
               </div>
             </div>
+
+            <SectionDivider
+              variant={dividerVariant}
+              fillColor={nextBg}
+              accentGold={isLastPillar}
+            />
           </section>
         );
       })}

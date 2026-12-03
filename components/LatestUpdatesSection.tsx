@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 
 interface UpdateCard {
   badge: string;
@@ -42,7 +43,7 @@ const UPDATE_CARDS: UpdateCard[] = [
 
 export default function LatestUpdatesSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70 relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden">
       <div
         className="absolute -top-20 left-1/4 w-72 h-72 bg-[#2563EB]/5 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -105,6 +106,8 @@ export default function LatestUpdatesSection() {
           ))}
         </div>
       </div>
+
+      <SectionDivider variant="curve-concave" fillColor="#0B1B38" accentGold />
     </section>
   );
 }

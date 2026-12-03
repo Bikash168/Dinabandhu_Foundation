@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 import { FOUNDATION_META } from '@/data/foundationData';
 import SocialIcons from '@/components/SocialIcons';
 
@@ -58,10 +59,12 @@ export default function ContactPage() {
         eyebrow="CONTACT & FIELD DESK"
         title="Collaborate for Healthier Communities, Greener Ecosystems & Skilled Livelihoods"
         subtitle="Have a question about our grassroots initiatives, CSR partnerships, or volunteer opportunities? Reach out to the Dinabandhu Foundation team—we welcome every conversation that drives lasting social impact."
+        bottomShape="curve-convex"
+        bottomColor="#F4F7FB"
       />
 
       {/* 2. Open Contact Directory (Left) & Message Form (Right) */}
-      <section className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-dots-light">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             {/* Left Column: Clean Open Directory (No Nested Boxed Cards) */}
@@ -260,10 +263,12 @@ export default function ContactPage() {
             </div>
           </div>
         </div>
+
+        <SectionDivider variant="wave" fillColor="#ffffff" />
       </section>
 
       {/* 3. True Interactive Accordion FAQs (Zero Boxed FAQ Cards) */}
-      <section className="py-14 sm:py-20 bg-white bg-texture-grid-light border-t border-slate-200/80">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-grid-light relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-5 sm:px-8 space-y-8">
           <ScrollReveal animation="fade-up">
             <div className="text-center space-y-2.5">
@@ -311,6 +316,8 @@ export default function ContactPage() {
             })}
           </div>
         </div>
+
+        <SectionDivider variant="slant-up" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );

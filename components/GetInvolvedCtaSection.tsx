@@ -12,6 +12,7 @@ import {
   LucideIcon
 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 
 interface ActionCard {
   title: string;
@@ -58,7 +59,7 @@ const ACTION_CARDS: ActionCard[] = [
 
 export default function GetInvolvedCtaSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#0B1B38] text-white relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-[#0B1B38] text-white relative overflow-hidden">
       {/* Background Photo with Deep Navy Translucent Filter */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -178,6 +179,8 @@ export default function GetInvolvedCtaSection() {
           </div>
         </ScrollReveal>
       </div>
+
+      <SectionDivider variant="wave" fillColor="#F4F7FB" />
     </section>
   );
 }

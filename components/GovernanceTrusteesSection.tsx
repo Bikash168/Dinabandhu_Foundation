@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 
 interface TrusteeCard {
   initials: string;
@@ -41,7 +42,7 @@ const TRUSTEE_CARDS: TrusteeCard[] = [
 
 export default function GovernanceTrusteesSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light border-t border-slate-100 relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-white bg-texture-dots-light relative overflow-hidden">
       <div
         className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -113,6 +114,8 @@ export default function GovernanceTrusteesSection() {
           </div>
         </ScrollReveal>
       </div>
+
+      <SectionDivider variant="step-gold" fillColor="#0B1B38" accentGold />
     </section>
   );
 }

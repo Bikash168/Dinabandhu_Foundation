@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Images } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 
 interface MomentCard {
   badge: string;
@@ -101,7 +102,7 @@ export default function MomentsGallerySection() {
   }, [hoveredCard]);
 
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-[#FFF1F6] bg-texture-diagonal-light border-t border-rose-100/80 relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-[#FFF1F6] bg-texture-diagonal-light relative overflow-hidden">
       <div
         className="absolute -top-24 -right-24 w-80 h-80 bg-[#D6AD60]/12 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -207,6 +208,8 @@ export default function MomentsGallerySection() {
           })}
         </div>
       </div>
+
+      <SectionDivider variant="curve-concave" fillColor="#ffffff" />
     </section>
   );
 }

@@ -2,19 +2,31 @@
 
 import React from 'react';
 import { Sparkles } from 'lucide-react';
+import SectionDivider, { DividerVariant } from './SectionDivider';
 
 interface PageHeaderProps {
   eyebrow: string;
   title: string;
   subtitle: string;
+  bottomShape?: DividerVariant;
+  bottomColor?: string;
+  accentGold?: boolean;
 }
 
 /**
- * Consistent sub-page hero banner matching the portal's deep navy, royal blue, and gold theme.
+ * Consistent sub-page hero banner matching the portal's deep navy, royal blue, and gold theme,
+ * with a configurable SVG bottom transition divider into the first page section.
  */
-export default function PageHeader({ eyebrow, title, subtitle }: PageHeaderProps) {
+export default function PageHeader({
+  eyebrow,
+  title,
+  subtitle,
+  bottomShape = 'curve-concave',
+  bottomColor = '#ffffff',
+  accentGold = true,
+}: PageHeaderProps) {
   return (
-    <section className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] text-white py-12 sm:py-16 lg:py-20 relative overflow-hidden border-b-2 border-[#D6AD60]/40">
+    <section className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] text-white pt-12 pb-20 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28 relative overflow-hidden">
       <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       <div
@@ -41,6 +53,12 @@ export default function PageHeader({ eyebrow, title, subtitle }: PageHeaderProps
           </p>
         </div>
       </div>
+
+      <SectionDivider
+        variant={bottomShape}
+        fillColor={bottomColor}
+        accentGold={accentGold}
+      />
     </section>
   );
 }

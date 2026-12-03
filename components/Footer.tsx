@@ -26,7 +26,7 @@ const FOCUS_AREA_LINKS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0B1B38] bg-texture-dark-grid text-slate-300 border-t border-white/10 relative overflow-hidden">
+    <footer className="bg-[#0B1B38] bg-texture-dark-grid text-slate-300 relative overflow-hidden">
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       {/* Main 4-Column Footer */}
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 pt-12 pb-10 sm:pt-14 sm:pb-12 relative z-10">

@@ -5,11 +5,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 import { ODISHA_DISTRICTS, UN_SDGS } from '@/data/foundationData';
 
 export default function WhereWeWorkSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light border-t border-slate-100 relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-white bg-texture-dots-light relative overflow-hidden">
       <div
         className="absolute -top-20 -left-20 w-80 h-80 bg-[#D6AD60]/10 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -141,6 +142,8 @@ export default function WhereWeWorkSection() {
           </div>
         </div>
       </div>
+
+      <SectionDivider variant="peaks" fillColor="#FFF1F6" />
     </section>
   );
 }

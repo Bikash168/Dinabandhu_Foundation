@@ -5,13 +5,14 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+import SectionDivider from './SectionDivider';
 import { VERTICALS } from '@/data/foundationData';
 
 const STEP_NUMBERS = ['01', '02', '03'];
 
 export default function IntegratedVerticalsSection() {
   return (
-    <section className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light border-t border-slate-100 relative overflow-hidden">
+    <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-white bg-texture-dots-light relative overflow-hidden">
       <div
         className="absolute top-1/3 -right-24 w-72 h-72 bg-[#193B8A]/5 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
@@ -123,6 +124,8 @@ export default function IntegratedVerticalsSection() {
           })}
         </div>
       </div>
+
+      <SectionDivider variant="slant-up" fillColor="#0B1B38" accentGold />
     </section>
   );
 }

@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 import AnimatedCounter from './AnimatedCounter';
+import SectionDivider from './SectionDivider';
 
 const HIGHLIGHTS = [
   'Governed by Trustees Dr. B.B. Panigrahi, IRS (Retd.) and Mrs. Smita Panigrahi',
@@ -23,7 +24,7 @@ export default function AboutFounderSection() {
   return (
     <section
       id="hero-next-section"
-      className="py-16 sm:py-20 lg:py-24 bg-white bg-texture-dots-light relative overflow-hidden"
+      className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-white bg-texture-dots-light relative overflow-hidden"
     >
       {/* Subtle ambient glow accents */}
       <div
@@ -166,6 +167,8 @@ export default function AboutFounderSection() {
           </div>
         </div>
       </div>
+
+      <SectionDivider variant="slant-down" fillColor="#F4F7FB" />
     </section>
   );
 }

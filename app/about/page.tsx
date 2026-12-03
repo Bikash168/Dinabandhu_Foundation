@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 
 const LEADERSHIP_PROFILES = [
   {
@@ -101,12 +102,14 @@ export default function AboutPage() {
         eyebrow="ABOUT US"
         title="Building Education, Skills and Social Progress"
         subtitle="Dinabandhu Foundation works towards quality education, skill development and the socio-economic empowerment of underserved communities."
+        bottomShape="wave"
+        bottomColor="#ffffff"
       />
 
       {/* 2. OUR BACKGROUND & FOUNDER PORTRAIT */}
       <section
         id="story"
-        className="py-14 sm:py-20 bg-white bg-texture-dots-light relative"
+        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -208,12 +211,14 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+
+        <SectionDivider variant="slant-down" fillColor="#F4F7FB" />
       </section>
 
       {/* 3. LEADERSHIP & GOVERNANCE - OPEN SPLIT PROFILES (NO BOXED CARDS) */}
       <section
         id="governance"
-        className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70"
+        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
@@ -281,12 +286,14 @@ export default function AboutPage() {
             ))}
           </div>
         </div>
+
+        <SectionDivider variant="slant-up" fillColor="#0B1B38" accentGold />
       </section>
 
       {/* 4. THE TRUST - FULL-BLEED DARK NAVY CONSTITUTION BAND */}
       <section
         id="trust"
-        className="py-14 sm:py-20 bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white border-y border-[#D6AD60]/30 relative overflow-hidden"
+        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white relative overflow-hidden"
       >
         <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
@@ -381,12 +388,14 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+
+        <SectionDivider variant="curve-convex" fillColor="#F4F7FB" />
       </section>
 
       {/* 5. VISION & MISSION - OPEN BORDERLESS COLUMNS */}
       <section
         id="vision"
-        className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light"
+        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-300/80">
@@ -481,12 +490,14 @@ export default function AboutPage() {
             </ScrollReveal>
           </div>
         </div>
+
+        <SectionDivider variant="peaks" fillColor="#ffffff" />
       </section>
 
       {/* 6. OUR AREAS OF WORK - CLEAN NUMBERED EDITORIAL INDEX (NO CARDS) */}
       <section
         id="areas-of-work"
-        className="py-14 sm:py-20 bg-white bg-texture-dots-light border-t border-slate-200/80"
+        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
@@ -538,6 +549,8 @@ export default function AboutPage() {
             })}
           </div>
         </div>
+
+        <SectionDivider variant="step-gold" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );

@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
+import SectionDivider from '@/components/SectionDivider';
 import AnimatedCounter from '@/components/AnimatedCounter';
 
 const IMPACT_STATS = [
@@ -145,10 +146,12 @@ export default function ImpactPage() {
         eyebrow="EMPOWERING RURAL YOUTH ACROSS ODISHA • 2,000+ LIVES TRANSFORMED"
         title="Every Young Person in Odisha Deserves a Fair Chance to Thrive"
         subtitle="Across small villages and underserved communities, young men and women hold boundless energy and untapped potential. By equipping youth side by side with practical green skills, we turn local talent into dignified livelihoods, resilient families, and a thriving future."
+        bottomShape="slant-up"
+        bottomColor="#1B3A86"
       />
 
       {/* 2. Borderless Typographic Metrics Strip */}
-      <section className="py-8 sm:py-10 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white border-b-2 border-[#D6AD60]/50 relative overflow-hidden">
+      <section className="pt-8 pb-20 sm:pt-12 sm:pb-24 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10 space-y-6">
           <div className="flex justify-center">
@@ -174,10 +177,12 @@ export default function ImpactPage() {
             ))}
           </div>
         </div>
+
+        <SectionDivider variant="wave" fillColor="#ffffff" />
       </section>
 
       {/* 3. Section 01 & Section 02 Open Editorial Split (No Double Card Boxes) */}
-      <section className="py-14 sm:py-20 bg-white bg-texture-dots-light border-b border-slate-200/80">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-200">
             {/* 01 • GRASSROOTS OPPORTUNITY & GREEN SKILLS */}
@@ -262,10 +267,12 @@ export default function ImpactPage() {
             </ScrollReveal>
           </div>
         </div>
+
+        <SectionDivider variant="curve-convex" fillColor="#F4F7FB" />
       </section>
 
       {/* 4. 03 • GLOBAL SUSTAINABILITY FRAMEWORK - BORDERLESS TOP-ACCENTED COLUMNS */}
-      <section className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
             <div className="max-w-2xl space-y-2.5 mb-12">
@@ -308,6 +315,8 @@ export default function ImpactPage() {
             ))}
           </div>
         </div>
+
+        <SectionDivider variant="slant-up" fillColor="#0B1B38" accentGold />
       </section>
 
       {/* 5. 04 • FULL-BLEED NATION BUILDING BANNER + MARQUEE */}
@@ -367,7 +376,7 @@ export default function ImpactPage() {
       </div>
 
       {/* 6. Grassroots Stories of Change (Kept as Clean Featured Cards) */}
-      <section className="py-14 sm:py-20 bg-white bg-texture-dots-light">
+      <section className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
             <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">
@@ -401,11 +410,10 @@ export default function ImpactPage() {
                         cat.id as 'all' | 'green-skills' | 'health' | 'women'
                       )
                     }
-                    className={`px-4 py-2 rounded-full text-xs font-bold transition-all ${
-                      selectedCategory === cat.id
-                        ? 'bg-[#193B8A] text-white shadow-md'
-                        : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:bg-blue-50'
-                    }`}
+                    className={`px-4 py-2 rounded-full text-xs font-bold transition-all ${selectedCategory === cat.id
+                      ? 'bg-[#193B8A] text-white shadow-md'
+                      : 'bg-[#F4F7FB] text-[#0B1B38] border border-slate-200 hover:bg-blue-50'
+                      }`}
                   >
                     {cat.label}
                   </button>
@@ -450,6 +458,8 @@ export default function ImpactPage() {
             ))}
           </div>
         </div>
+
+        <SectionDivider variant="curve-concave" fillColor="#0B1B38" accentGold />
       </section>
     </div>
   );
