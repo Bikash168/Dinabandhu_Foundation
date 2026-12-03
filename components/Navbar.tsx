@@ -29,9 +29,9 @@ const NAV_ITEMS: NavItem[] = [
   { id: 'where', label: 'Where we work', href: '/where-we-work' },
   { id: 'impact', label: 'Impact Stories', href: '/impact' },
   { id: 'involved', label: 'Get Involved', href: '/get-involved' },
-  { id: 'contact', label: 'Contact Us', href: '/contact' },
   { id: 'media', label: 'Media Corner', href: '/media' },
   { id: 'blog', label: 'Blog', href: '/media?tab=stories' },
+  { id: 'contact', label: 'Contact Us', href: '/contact' },
 ];
 
 export default function Navbar() {
