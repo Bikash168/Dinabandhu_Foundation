@@ -205,8 +205,8 @@ export default function HeroCarousel() {
                 </div>
               </div>
 
-              {/* Frosted Glass Pillar Preview Card synced to active slide */}
-              <div className="relative z-10 bg-[#182644]/65 backdrop-blur-xl border border-white/15 rounded-3xl p-6 sm:p-8 shadow-2xl transition-all duration-500">
+              {/* Frosted Glass Pillar Preview Card synced to active slide — swept shield silhouette */}
+              <div className="relative z-10 bg-[#182644]/65 backdrop-blur-xl border border-white/15 rounded-tl-[2.75rem] rounded-br-[2.75rem] rounded-tr-2xl rounded-bl-md p-6 sm:p-8 shadow-2xl transition-all duration-500">
                 <div className="space-y-1.5 pr-12 sm:pr-10">
                   <span className="text-xs font-mono font-semibold text-[#D6AD60] tracking-widest block">
                     {currentSlide.number} / 0{HERO_SLIDES.length}

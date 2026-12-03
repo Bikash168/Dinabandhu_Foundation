@@ -50,8 +50,12 @@ export default function OurImpactSection() {
         {/* 6 Stat Cards (3x2 on desktop) */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 max-w-4xl mx-auto">
           {FOUNDATION_META.stats.map((stat, idx) => (
-            <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60}>
-              <div className="h-full bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-7 text-center hover:bg-white/15 hover:border-[#D6AD60]/45 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+            <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60} className="h-full">
+              <div className="h-full bg-white/10 backdrop-blur-md border border-white/20 rounded-[2.5rem] px-6 py-7 sm:px-7 sm:py-8 text-center hover:bg-white/15 hover:border-[#D6AD60]/55 hover:-translate-y-1.5 transition-all duration-300 shadow-lg relative group">
+                <span
+                  className="block w-8 h-[2px] bg-[#D6AD60]/60 group-hover:w-14 group-hover:bg-[#D6AD60] transition-all duration-300 mx-auto mb-3 rounded-full"
+                  aria-hidden="true"
+                />
                 <span className="font-serif text-3xl sm:text-4xl font-bold text-[#D6AD60] block leading-none tracking-tight">
                   <AnimatedCounter value={stat.value} />
                 </span>

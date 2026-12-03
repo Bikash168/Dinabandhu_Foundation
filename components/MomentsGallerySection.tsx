@@ -138,17 +138,25 @@ export default function MomentsGallerySection() {
           </div>
         </ScrollReveal>
 
-        {/* 6 Full-Bleed Rotating Photo Cards */}
+        {/* 6 Full-Bleed Rotating Photo Cards in Distinct Mosaic Silhouettes */}
         <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {MOMENT_CARDS.map((card, cardIdx) => {
             const activePhotoIdx = cardIndices[cardIdx];
+            const mosaicShapes = [
+              'rounded-tl-[3.25rem] rounded-br-[3.25rem] rounded-tr-lg rounded-bl-lg',
+              'rounded-tr-[3.25rem] rounded-bl-[3.25rem] rounded-tl-lg rounded-br-lg',
+              'rounded-t-[3.25rem] rounded-b-lg',
+              'rounded-b-[3.25rem] rounded-t-lg',
+              'rounded-tl-[3.25rem] rounded-br-[3.25rem] rounded-tr-lg rounded-bl-lg',
+              'rounded-tr-[3.25rem] rounded-bl-[3.25rem] rounded-tl-lg rounded-br-lg'
+            ];
             return (
               <ScrollReveal key={card.title} animation="fade-up" delay={cardIdx * 70}>
                 <Link
                   href="/media?tab=gallery"
                   onMouseEnter={() => setHoveredCard(cardIdx)}
                   onMouseLeave={() => setHoveredCard(null)}
-                  className="group relative block rounded-2xl overflow-hidden aspect-[4/3] bg-[#0B1B38] shadow-lg hover:shadow-2xl hover:-translate-y-1 transition-all duration-300"
+                  className={`group relative block ${mosaicShapes[cardIdx % mosaicShapes.length]} overflow-hidden aspect-[4/3] bg-[#0B1B38] shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300`}
                 >
                   {/* Cross-fading Photos */}
                   {card.images.map((imgSrc, imgIdx) => {

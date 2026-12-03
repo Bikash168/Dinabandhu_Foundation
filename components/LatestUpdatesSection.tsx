@@ -72,11 +72,11 @@ export default function LatestUpdatesSection() {
           </div>
         </ScrollReveal>
 
-        {/* 3 White Cards with Top Blue Accent Bar */}
+        {/* 3 Editorial Index-Tab Cards with Sharp Top-Left Corner & Blue Top Rule */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {UPDATE_CARDS.map((card, idx) => (
-            <ScrollReveal key={card.title} animation="fade-up" delay={idx * 80}>
-              <div className="h-full bg-white rounded-2xl p-6 sm:p-7 border border-slate-100 border-t-[3px] border-t-[#2563EB] shadow-[0_12px_35px_-12px_rgba(11,27,56,0.08)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+            <ScrollReveal key={card.title} animation="fade-up" delay={idx * 80} className="h-full">
+              <div className="h-full bg-white rounded-tl-none rounded-tr-3xl rounded-br-md rounded-bl-3xl p-6 sm:p-7 border border-slate-100 border-t-[3px] border-t-[#2563EB] hover:border-t-[#D6AD60] shadow-[0_12px_35px_-12px_rgba(11,27,56,0.08)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group relative overflow-hidden">
                 <div>
                   <span className="inline-block bg-[#EEF4FF] text-[#193B8A] text-[9px] sm:text-[10px] font-bold tracking-[0.12em] uppercase px-3 py-1 rounded-full">
                     {card.badge}

@@ -245,3 +245,12 @@ body {
 .btn-shine:hover::after {
   animation: shineSweep 0.75s ease-out;
 }
+
+/* Distinct Architectural Card Shapes */
+.shape-chamfer-tr {
+  clip-path: polygon(0 0, calc(100% - 28px) 0, 100% 28px, 100% 100%, 0 100%);
+}
+
+.shape-chamfer-bl-tr {
+  clip-path: polygon(24px 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%, 0 24px);
+}

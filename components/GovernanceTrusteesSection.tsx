@@ -71,11 +71,11 @@ export default function GovernanceTrusteesSection() {
           </div>
         </ScrollReveal>
 
-        {/* 4 Trustee Cards */}
+        {/* 4 Trustee Dome-Crest Cards */}
         <div className="mt-12 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 max-w-6xl mx-auto">
           {TRUSTEE_CARDS.map((card, idx) => (
-            <ScrollReveal key={card.name} animation="fade-up" delay={idx * 70}>
-              <div className="h-full bg-white rounded-2xl p-6 sm:p-7 text-center border border-slate-100 border-t-[3px] border-t-[#D6AD60] shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col items-center group">
+            <ScrollReveal key={card.name} animation="fade-up" delay={idx * 70} className="h-full">
+              <div className="h-full bg-white rounded-t-[5.5rem] rounded-b-2xl p-6 pt-8 sm:p-7 sm:pt-9 text-center border border-slate-100 border-t-[4px] border-t-[#D6AD60] shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col items-center group">
                 {/* Navy Circular Initials Medallion with Gold Border */}
                 <div className="w-20 h-20 rounded-full bg-[#0F2761] border-2 border-[#D6AD60] ring-4 ring-[#D6AD60]/15 text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md group-hover:scale-105 group-hover:ring-[#D6AD60]/35 transition-all duration-300">
                   {card.initials}

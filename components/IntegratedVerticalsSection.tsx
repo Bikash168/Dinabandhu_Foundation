@@ -50,9 +50,15 @@ export default function IntegratedVerticalsSection() {
           {VERTICALS.map((v, idx) => {
             const shortName = v.name.replace(' of Technology', '');
             return (
-              <ScrollReveal key={v.name} animation="fade-up" delay={idx * 90}>
-                <div className="h-full bg-white rounded-2xl p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 border-t-[3px] border-t-transparent hover:border-t-[#D6AD60] hover:-translate-y-1.5 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group">
-                  <div>
+              <ScrollReveal key={v.name} animation="fade-up" delay={idx * 90} className="h-full">
+                <div className="h-full drop-shadow-[0_12px_28px_rgba(11,27,56,0.08)] hover:drop-shadow-[0_18px_36px_rgba(11,27,56,0.14)] hover:-translate-y-1.5 transition-all duration-300 group">
+                  <div className="h-full bg-white shape-chamfer-tr p-6 sm:p-7 border border-slate-200/80 border-l-4 border-l-[#193B8A] group-hover:border-l-[#D6AD60] transition-colors flex flex-col justify-between relative">
+                    {/* Subtle beveled corner fold indicator */}
+                    <span
+                      className="absolute top-0 right-0 w-7 h-7 bg-gradient-to-bl from-slate-200/80 via-[#D6AD60]/25 to-transparent pointer-events-none"
+                      aria-hidden="true"
+                    />
+                    <div>
                     {/* Top Row: Gold Step Number + Official Entity Logo */}
                     <div className="flex items-start justify-between gap-4">
                       <span className="font-serif text-2xl sm:text-3xl font-bold text-[#D6AD60] leading-none">
@@ -110,6 +116,7 @@ export default function IntegratedVerticalsSection() {
                       <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform" />
                     </Link>
                   </div>
+                </div>
                 </div>
               </ScrollReveal>
             );

@@ -21,6 +21,7 @@ interface FocusCard {
   icon: LucideIcon;
   topBorderClass: string;
   iconBgClass: string;
+  shapeClass: string;
 }
 
 const FOCUS_CARDS: FocusCard[] = [
@@ -38,7 +39,8 @@ const FOCUS_CARDS: FocusCard[] = [
     href: '/what-we-do?tab=health',
     icon: HeartPulse,
     topBorderClass: 'border-t-[#193B8A]',
-    iconBgClass: 'bg-[#193B8A]'
+    iconBgClass: 'bg-[#193B8A]',
+    shapeClass: 'rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-lg rounded-bl-lg'
   },
   {
     number: '02',
@@ -54,7 +56,8 @@ const FOCUS_CARDS: FocusCard[] = [
     href: '/what-we-do?tab=skills',
     icon: GraduationCap,
     topBorderClass: 'border-t-[#D6AD60]',
-    iconBgClass: 'bg-[#0B1B38]'
+    iconBgClass: 'bg-[#0B1B38]',
+    shapeClass: 'rounded-t-[2.75rem] rounded-b-xl'
   },
   {
     number: '03',
@@ -70,7 +73,8 @@ const FOCUS_CARDS: FocusCard[] = [
     href: '/what-we-do?tab=environment',
     icon: Leaf,
     topBorderClass: 'border-t-[#193B8A]',
-    iconBgClass: 'bg-[#193B8A]'
+    iconBgClass: 'bg-[#193B8A]',
+    shapeClass: 'rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-lg rounded-br-lg'
   }
 ];
 
@@ -123,7 +127,7 @@ export default function CoreFocusAreasSection() {
                 className="h-full"
               >
                 <div
-                  className={`h-full bg-white rounded-2xl p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 border-t-[3px] ${card.topBorderClass} hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group`}
+                  className={`h-full bg-white ${card.shapeClass} p-6 sm:p-7 shadow-[0_12px_35px_-12px_rgba(11,27,56,0.09)] border border-slate-100 border-t-[3px] ${card.topBorderClass} hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group`}
                 >
                   <div>
                     {/* Top Row: Icon Box + Oversized Pale Number */}

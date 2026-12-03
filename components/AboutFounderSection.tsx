@@ -40,14 +40,14 @@ export default function AboutFounderSection() {
           <div className="lg:col-span-5 flex justify-center px-3 sm:px-0">
             <ScrollReveal animation="fade-right" className="w-full">
               <div className="relative w-full max-w-[300px] xs:max-w-[340px] sm:max-w-[390px] mx-auto">
-                {/* Top-Left Thin Gold L-Bracket Decorative Border */}
+                {/* Top-Left Thin Gold Arch Bracket Decorative Border */}
                 <div
-                  className="absolute -top-3.5 -left-3.5 w-28 h-28 border-t-2 border-l-2 border-[#D6AD60] rounded-tl-3xl pointer-events-none z-10"
+                  className="absolute -top-3.5 -left-3.5 w-28 h-28 border-t-2 border-l-2 border-[#D6AD60] rounded-tl-[5.5rem] pointer-events-none z-10"
                   aria-hidden="true"
                 />
 
-                {/* Portrait Card */}
-                <div className="relative w-full rounded-2xl overflow-hidden shadow-2xl border border-slate-200/80 bg-[#f5efe3] aspect-[4/4.3]">
+                {/* Portrait Card — Memorial Cathedral Arch Silhouette */}
+                <div className="relative w-full rounded-t-[5.5rem] rounded-b-2xl overflow-hidden shadow-2xl border border-slate-200/80 bg-[#f5efe3] aspect-[4/4.3]">
                   <Image
                     src="/images/dinabandhu-panigrahi.jpg"
                     alt="(Late) Sri Dinabandhu Panigrahi (1917–1997) — Visionary Educator from Coastal Odisha"
@@ -135,8 +135,8 @@ export default function AboutFounderSection() {
                 ))}
               </div>
 
-              {/* Soft Slate "OUR GUIDING INSPIRATION" Callout */}
-              <div className="mt-6 bg-[#F4F6FA] rounded-xl p-4 sm:p-5 border border-slate-200/70">
+              {/* Soft Slate "OUR GUIDING INSPIRATION" Ribbon-Tab Callout */}
+              <div className="mt-6 bg-[#F4F6FA] rounded-r-2xl rounded-l-sm p-4 sm:p-5 border border-slate-200/70 border-l-4 border-l-[#D6AD60]">
                 <div className="flex items-center gap-2.5">
                   <span className="w-5 h-[1.5px] bg-[#D6AD60] flex-shrink-0" />
                   <span className="text-[10px] font-bold tracking-[0.16em] text-[#0B1B38] uppercase">

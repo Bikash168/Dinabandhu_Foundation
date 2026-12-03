@@ -74,11 +74,11 @@ export default function WhereWeWorkSection() {
             </ScrollReveal>
           </div>
 
-          {/* Right Map Image in Soft Slate Card */}
+          {/* Right Map Image in Soft Slate Scalloped Frame */}
           <div className="lg:col-span-6 flex justify-center w-full">
             <ScrollReveal animation="fade-left" className="w-full flex justify-center">
-              <div className="bg-[#F4F6FA] p-4 sm:p-5 rounded-2xl border border-slate-200/70 shadow-sm max-w-md w-full">
-                <div className="relative rounded-xl overflow-hidden border border-slate-200 bg-white aspect-[4/3.1] flex items-center justify-center">
+              <div className="bg-[#F4F6FA] p-4 sm:p-5 rounded-tl-[3.5rem] rounded-br-[3.5rem] rounded-tr-xl rounded-bl-xl border border-slate-200/80 shadow-md max-w-md w-full">
+                <div className="relative rounded-tl-[2.5rem] rounded-br-[2.5rem] rounded-tr-lg rounded-bl-lg overflow-hidden border border-slate-200 bg-white aspect-[4/3.1] flex items-center justify-center">
                   <Image
                     src="/images/odisha-map.png"
                     alt="Odisha Districts Map with Dinabandhu Foundation Operations"
@@ -118,9 +118,15 @@ export default function WhereWeWorkSection() {
 
           <div className="mt-8 sm:mt-10 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-5">
             {UN_SDGS.map((sdg, idx) => (
-              <ScrollReveal key={sdg.sdg} animation="fade-up" delay={idx * 70}>
-                <div className="h-full bg-white rounded-2xl p-5 sm:p-6 border border-slate-100 border-t-[3px] border-t-[#193B8A] hover:border-t-[#D6AD60] shadow-[0_10px_30px_-10px_rgba(11,27,56,0.08)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 group">
-                  <span className="text-[10px] font-bold tracking-widest text-[#B69148] uppercase block">
+              <ScrollReveal key={sdg.sdg} animation="fade-up" delay={idx * 70} className="h-full">
+                <div
+                  className="h-full bg-white rounded-tl-md rounded-tr-2xl rounded-bl-2xl rounded-br-[3rem] p-5 sm:p-6 border border-slate-100 border-l-4 shadow-[0_10px_30px_-10px_rgba(11,27,56,0.08)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 group"
+                  style={{ borderLeftColor: sdg.color }}
+                >
+                  <span
+                    className="inline-block text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full text-white shadow-sm"
+                    style={{ backgroundColor: sdg.color }}
+                  >
                     {sdg.sdg}
                   </span>
                   <h4 className="font-serif text-base font-bold text-[#0B1B38] mt-1.5 group-hover:text-[#193B8A] transition-colors">

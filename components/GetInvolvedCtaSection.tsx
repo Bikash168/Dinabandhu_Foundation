@@ -99,15 +99,15 @@ export default function GetInvolvedCtaSection() {
           </div>
         </ScrollReveal>
 
-        {/* 4 Frosted Navy Glass Action Cards */}
+        {/* 4 Frosted Navy Glass Action Cards — Diagonal Shield Silhouettes */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-5xl mx-auto">
           {ACTION_CARDS.map((card, idx) => {
             const Icon = card.icon;
             return (
-              <ScrollReveal key={card.title} animation="fade-up" delay={idx * 70}>
+              <ScrollReveal key={card.title} animation="fade-up" delay={idx * 70} className="h-full">
                 <Link
                   href={card.href}
-                  className="h-full bg-[#152647]/80 backdrop-blur-md border border-white/15 rounded-2xl p-6 text-left hover:border-[#D6AD60]/55 hover:-translate-y-1 transition-all duration-300 shadow-xl flex flex-col justify-between group"
+                  className="h-full bg-[#152647]/80 backdrop-blur-md border border-white/15 rounded-tl-xl rounded-tr-[2.75rem] rounded-bl-[2.75rem] rounded-br-md p-6 text-left hover:border-[#D6AD60]/55 hover:-translate-y-1.5 transition-all duration-300 shadow-xl flex flex-col justify-between group"
                 >
                   <div>
                     <div className="w-10 h-10 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
@@ -133,9 +133,9 @@ export default function GetInvolvedCtaSection() {
           })}
         </div>
 
-        {/* Bottom White CSR Partnership Banner Card */}
+        {/* Bottom White CSR Partnership Banner — Ribbon Architectural Cut */}
         <ScrollReveal animation="fade-up" delay={200}>
-          <div className="mt-10 sm:mt-12 max-w-5xl mx-auto bg-white rounded-2xl p-6 sm:p-8 lg:p-10 shadow-2xl border-l-4 border-l-[#D6AD60]">
+          <div className="mt-10 sm:mt-12 max-w-5xl mx-auto bg-white rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-xl p-6 sm:p-8 lg:p-10 shadow-2xl border-l-4 border-l-[#D6AD60]">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
               <div className="lg:col-span-8 space-y-2">
                 <div className="flex items-center gap-2.5">

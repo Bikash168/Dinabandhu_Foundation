@@ -81,9 +81,9 @@ export default function MissionVisionSection() {
 
         {/* Top 2 Vision & Mission Cards */}
         <div className="mt-10 sm:mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-          {/* Card 1: Our Vision */}
+          {/* Card 1: Our Vision — Swept Left-Wing Silhouette */}
           <ScrollReveal animation="fade-up" delay={60}>
-            <div className="h-full bg-[#152544]/80 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all duration-300 group">
+            <div className="h-full bg-[#152544]/80 backdrop-blur-md border border-white/15 rounded-tl-[3rem] rounded-br-xl rounded-tr-2xl rounded-bl-[3rem] p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all duration-300 group">
               <div className="w-11 h-11 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
                 <Binoculars className="w-5 h-5" />
               </div>
@@ -107,9 +107,9 @@ export default function MissionVisionSection() {
             </div>
           </ScrollReveal>
 
-          {/* Card 2: Our Mission */}
+          {/* Card 2: Our Mission — Mirror Right-Wing Silhouette */}
           <ScrollReveal animation="fade-up" delay={140}>
-            <div className="h-full bg-[#152544]/80 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all duration-300 group">
+            <div className="h-full bg-[#152544]/80 backdrop-blur-md border border-white/15 rounded-tr-[3rem] rounded-bl-xl rounded-tl-2xl rounded-br-[3rem] p-6 sm:p-8 shadow-xl hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all duration-300 group">
               <div className="w-11 h-11 rounded-xl bg-[#D6AD60] text-[#0B1B38] flex items-center justify-center shadow-md group-hover:scale-110 group-hover:-rotate-3 transition-transform duration-300">
                 <Target className="w-5 h-5" />
               </div>
@@ -147,11 +147,11 @@ export default function MissionVisionSection() {
               const Icon = val.icon;
               return (
                 <ScrollReveal key={val.title} animation="fade-up" delay={200 + idx * 60}>
-                  <div className="group">
-                    <div className="w-9 h-9 rounded-lg bg-[#1D4ED8] text-white flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
-                      <Icon className="w-4 h-4" />
+                  <div className="group p-4 rounded-tl-2xl rounded-br-2xl rounded-tr-sm rounded-bl-sm bg-white/[0.04] border border-white/10 hover:bg-white/[0.08] hover:border-[#D6AD60]/40 transition-all duration-300 h-full">
+                    <div className="w-9 h-9 rounded-lg rotate-45 bg-[#1D4ED8] text-white flex items-center justify-center shadow-md group-hover:scale-110 transition-transform mt-1 ml-1">
+                      <Icon className="w-4 h-4 -rotate-45" />
                     </div>
-                    <h4 className="font-serif text-sm sm:text-[15px] font-bold text-white leading-snug mt-4">
+                    <h4 className="font-serif text-sm sm:text-[15px] font-bold text-white leading-snug mt-5">
                       {val.title}
                     </h4>
                     <p className="text-[11px] sm:text-xs text-slate-300/85 leading-relaxed mt-2">
