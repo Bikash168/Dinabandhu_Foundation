@@ -111,8 +111,9 @@ export default function CSRPartnershipsPage() {
             {/* Quick Compliance Statutory Plaque */}
             <div className="lg:col-span-5">
               <ScrollReveal animation="fade-left">
-                <div className="bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] bg-texture-dark-grid text-white rounded-tl-[3.25rem] rounded-br-[3.25rem] rounded-tr-xl rounded-bl-xl p-6 sm:p-8 shadow-[0_24px_60px_-18px_rgba(11,27,56,0.45)] border border-[#D6AD60]/40 space-y-5 relative overflow-hidden">
-                  <div className="bg-texture-noise" />
+                <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] text-white rounded-tl-[3.25rem] rounded-br-[3.25rem] rounded-tr-xl rounded-bl-xl p-6 sm:p-8 shadow-[0_24px_60px_-18px_rgba(11,27,56,0.45)] border border-[#D6AD60]/40 space-y-5 relative overflow-hidden">
+                  <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+                  <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
 
                   <div className="flex items-center gap-3.5 relative z-10">
                     <div className="p-3 bg-[#D6AD60]/15 text-[#D6AD60] rounded-2xl border border-[#D6AD60]/30 shadow-lg">

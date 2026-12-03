@@ -180,9 +180,10 @@ export default function ImpactPage() {
           <ScrollReveal animation="zoom-in" delay={150}>
             <div
               id="vision2036"
-              className="mt-12 sm:mt-16 bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] bg-texture-dark-grid rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl p-6 sm:p-12 text-white shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60]"
+              className="mt-12 sm:mt-16 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl p-6 sm:p-12 text-white shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden"
             >
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+              <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center relative z-10">
                 <div className="lg:col-span-8 space-y-3">
                   <span className="text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.16em] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30 inline-block">
                     COMMITTED TO ODISHA&apos;S CENTENARY &amp; INDIA&apos;S

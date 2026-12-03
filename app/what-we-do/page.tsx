@@ -310,8 +310,9 @@ function WhatWeDoContent() {
 
           {/* Bottom Switcher Navigation */}
           <ScrollReveal animation="fade-up" delay={100}>
-            <div className="mt-12 sm:mt-16 p-6 sm:p-8 bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] bg-texture-dark-grid rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl text-white flex flex-col sm:flex-row justify-between items-center gap-4 sm:gap-6 shadow-xl border border-white/15 border-l-4 border-l-[#D6AD60]">
-              <div className="text-center sm:text-left">
+            <div className="mt-12 sm:mt-16 p-6 sm:p-8 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl text-white flex flex-col sm:flex-row justify-between items-center gap-4 sm:gap-6 shadow-xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden">
+              <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+              <div className="text-center sm:text-left relative z-10">
                 <span className="text-[10px] sm:text-xs text-[#D6AD60] font-bold uppercase tracking-[0.16em] block">
                   EXPLORE ANOTHER PILLAR
                 </span>

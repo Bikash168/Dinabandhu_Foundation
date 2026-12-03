@@ -28,8 +28,9 @@ export default function WhereWeWorkPage() {
       />
 
       {/* 2. Metrics Row - Stadium Capsule Cards */}
-      <section className="py-8 sm:py-12 bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] bg-texture-dark-grid text-white border-b-2 border-[#D6AD60]/50">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
+      <section className="py-8 sm:py-12 bg-[#1B3A86] bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] text-white border-b-2 border-[#D6AD60]/50 relative overflow-hidden">
+        <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-center">
             {[
               { value: '10', label: 'Districts Served', sub: 'Coastal to Tribal Highlands' },
@@ -188,9 +189,10 @@ export default function WhereWeWorkPage() {
               <ScrollReveal animation="fade-left" delay={100}>
                 <div
                   id="beneficiaries"
-                  className="bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] bg-texture-dark-grid text-white p-6 sm:p-8 rounded-tl-sm rounded-bl-sm rounded-tr-[2.5rem] rounded-br-xl shadow-xl border border-white/15 border-l-4 border-l-[#D6AD60] space-y-4"
+                  className="bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white p-6 sm:p-8 rounded-tl-sm rounded-bl-sm rounded-tr-[2.5rem] rounded-br-xl shadow-xl border border-white/15 border-l-4 border-l-[#D6AD60] space-y-4 relative overflow-hidden"
                 >
-                  <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.16em] text-[#D6AD60] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30 inline-block">
+                  <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+                  <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.16em] text-[#D6AD60] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30 inline-block relative z-10">
                     BENEFICIARY PROFILE
                   </span>
                   <h3 className="font-serif text-lg sm:text-xl font-bold text-white">

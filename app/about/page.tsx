@@ -88,7 +88,8 @@ export default function AboutPage() {
             {/* Founder Archival Tablet Shape with Real Portrait */}
             <div id="founder" className="lg:col-span-5">
               <ScrollReveal animation="fade-left">
-                <div className="bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] bg-texture-dark-grid text-white rounded-t-[4.5rem] rounded-b-2xl p-6 sm:p-8 shadow-2xl border border-white/15 border-t-4 border-t-[#D6AD60] space-y-5 text-center relative overflow-hidden group">
+                <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white rounded-t-[4.5rem] rounded-b-2xl p-6 sm:p-8 shadow-2xl border border-white/15 border-t-4 border-t-[#D6AD60] space-y-5 text-center relative overflow-hidden group">
+                  <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
                   <div className="absolute top-0 right-0 w-36 h-36 bg-[#D6AD60]/10 rounded-full blur-2xl pointer-events-none" />
 
                   {/* Real Portrait Cameo */}
@@ -327,11 +328,12 @@ export default function AboutPage() {
           <ScrollReveal animation="zoom-in" delay={100}>
             <div
               id="trust"
-              className="mt-10 sm:mt-14 p-6 sm:p-10 bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] bg-texture-dark-grid text-white rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden"
+              className="mt-10 sm:mt-14 p-6 sm:p-10 bg-[#0B1B38] bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white rounded-tl-sm rounded-bl-sm rounded-tr-[3rem] rounded-br-2xl shadow-2xl border border-white/15 border-l-4 border-l-[#D6AD60] relative overflow-hidden"
             >
+              <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
               <div
                 id="legal"
-                className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center"
+                className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center relative z-10"
               >
                 <div className="lg:col-span-8 space-y-2.5">
                   <span className="text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.16em] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30 inline-block">

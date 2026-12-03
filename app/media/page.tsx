@@ -292,8 +292,9 @@ function MediaCornerContent() {
               </div>
 
               {/* Social Channels Live Feed Banner */}
-              <div className="bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] bg-texture-dark-grid text-white rounded-3xl p-6 sm:p-8 border border-[#D6AD60]/40 shadow-[0_20px_50px_-15px_rgba(11,27,56,0.4)] flex flex-col sm:flex-row items-center justify-between gap-5 mt-8 relative overflow-hidden">
-                <div className="bg-texture-noise" />
+              <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132C63] to-[#0B1B38] text-white rounded-3xl p-6 sm:p-8 border border-[#D6AD60]/40 shadow-[0_20px_50px_-15px_rgba(11,27,56,0.4)] flex flex-col sm:flex-row items-center justify-between gap-5 mt-8 relative overflow-hidden">
+                <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
+                <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
                 <div className="relative z-10 text-center sm:text-left">
                   <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#D6AD60]">
                     REAL-TIME UPDATES
