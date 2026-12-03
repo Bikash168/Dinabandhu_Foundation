@@ -3,115 +3,84 @@
 import React, { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { 
-  MapPin, 
-  Users, 
-  Building2, 
-  CheckCircle2, 
-  ArrowRight, 
-  Sparkles,
-  TreePine,
-  ShieldCheck,
-  Globe2
-} from 'lucide-react';
+import { MapPin, CheckCircle2 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
+import PageHeader from '@/components/PageHeader';
+import AnimatedCounter from '@/components/AnimatedCounter';
 import { ODISHA_DISTRICTS } from '@/data/foundationData';
 
 export default function WhereWeWorkPage() {
-  const [selectedDistrict, setSelectedDistrict] = useState(ODISHA_DISTRICTS[0].name);
+  const [selectedDistrict, setSelectedDistrict] = useState(
+    ODISHA_DISTRICTS[0].name
+  );
 
-  const activeDistrictData = ODISHA_DISTRICTS.find(d => d.name === selectedDistrict) || ODISHA_DISTRICTS[0];
+  const activeDistrictData =
+    ODISHA_DISTRICTS.find((d) => d.name === selectedDistrict) ||
+    ODISHA_DISTRICTS[0];
 
   return (
     <div className="w-full overflow-x-hidden">
-      
       {/* 1. Header Banner */}
-      <section className="bg-gradient-to-b from-brand-950 via-brand-900 to-[#23120f] text-white py-10 sm:py-14 lg:py-16 relative overflow-hidden">
-        <div className="absolute top-0 right-1/4 w-96 h-96 bg-brand-500/15 rounded-full blur-3xl pointer-events-none animate-float-slow" />
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
-          <ScrollReveal animation="fade-down">
-            <div className="max-w-3xl space-y-3 sm:space-y-4">
-              <span className="text-cream-200 font-semibold tracking-wider text-[10px] sm:text-xs uppercase bg-white/10 px-3 py-1 rounded-full border border-white/10 inline-flex items-center gap-1.5 shadow-sm">
-                <Sparkles className="w-3.5 h-3.5 text-cream-300" />
-                <span>GEOGRAPHIC FOOTPRINT • 10 ODISHA DISTRICTS</span>
-              </span>
-              <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight">
-                Where We Work: Across 10 Districts of Odisha
-              </h1>
-              <p className="text-xs sm:text-base md:text-lg text-cream-200 leading-relaxed">
-                Our organization is committed to empowering poor, vulnerable, and marginalized communities across coastal, tribal highland, and western dryland belts of Odisha.
-              </p>
-            </div>
-          </ScrollReveal>
-        </div>
-      </section>
+      <PageHeader
+        eyebrow="GEOGRAPHIC FOOTPRINT • 10 ODISHA DISTRICTS"
+        title="Where We Work: Across 10 Districts of Odisha"
+        subtitle="Our organization is committed to empowering poor, vulnerable, and marginalized communities across coastal, tribal highland, and western dryland belts of Odisha."
+      />
 
-      {/* 2. Metrics Row - Circular Dials */}
-      <section className="py-6 sm:py-10 bg-cream-50 border-b border-cream-200">
+      {/* 2. Metrics Row - Stadium Capsule Cards */}
+      <section className="py-8 sm:py-12 bg-gradient-to-r from-[#22469E] via-[#1B3A86] to-[#132963] bg-texture-dark-grid text-white border-b-2 border-[#D6AD60]/50">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 text-center">
-            
-            <ScrollReveal animation="fade-up" delay={50}>
-              <div className="p-4 sm:p-5 rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm bg-white border-2 border-brand-200 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all">
-                <span className="text-2xl sm:text-4xl font-black text-brand-900 block font-mono">10</span>
-                <span className="text-xs sm:text-sm font-bold text-brand-950 block mt-1">Districts Served</span>
-                <span className="text-[10px] sm:text-[11px] text-cream-700 line-clamp-1">Coastal to Tribal Highlands</span>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={100}>
-              <div className="p-4 sm:p-5 rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm bg-white border-2 border-cream-300 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all">
-                <span className="text-2xl sm:text-4xl font-black text-brand-800 block font-mono">20+</span>
-                <span className="text-xs sm:text-sm font-bold text-brand-950 block mt-1">Field Members</span>
-                <span className="text-[10px] sm:text-[11px] text-cream-700 line-clamp-1">Full-time Grassroots Staff</span>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={150}>
-              <div className="p-4 sm:p-5 rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm bg-white border-2 border-brand-200 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all">
-                <span className="text-2xl sm:text-4xl font-black text-brand-900 block font-mono">200+</span>
-                <span className="text-xs sm:text-sm font-bold text-brand-950 block mt-1">Villages Reached</span>
-                <span className="text-[10px] sm:text-[11px] text-cream-700 line-clamp-1">Rural Community Connect</span>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={200}>
-              <div className="p-4 sm:p-5 rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm bg-white border-2 border-cream-300 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all">
-                <span className="text-2xl sm:text-4xl font-black text-brand-800 block font-mono">10,000+</span>
-                <span className="text-xs sm:text-sm font-bold text-brand-950 block mt-1">Community Members</span>
-                <span className="text-[10px] sm:text-[11px] text-cream-700 line-clamp-1">Benefited across Odisha</span>
-              </div>
-            </ScrollReveal>
-
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 text-center">
+            {[
+              { value: '10', label: 'Districts Served', sub: 'Coastal to Tribal Highlands' },
+              { value: '20+', label: 'Field Members', sub: 'Full-time Grassroots Staff' },
+              { value: '200+', label: 'Villages Reached', sub: 'Rural Community Connect' },
+              { value: '10,000+', label: 'Community Members', sub: 'Benefited across Odisha' }
+            ].map((stat, idx) => (
+              <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60} className="h-full">
+                <div className="h-full p-5 rounded-[2rem] bg-white/10 backdrop-blur-md border border-white/20 hover:border-[#D6AD60]/60 hover:-translate-y-1 transition-all shadow-lg">
+                  <span className="font-serif text-2xl sm:text-4xl font-bold text-[#D6AD60] block leading-none">
+                    <AnimatedCounter value={stat.value} />
+                  </span>
+                  <span className="text-xs sm:text-sm font-bold text-white block mt-2">
+                    {stat.label}
+                  </span>
+                  <span className="text-[10px] sm:text-[11px] text-blue-100/80 block mt-0.5 line-clamp-1">
+                    {stat.sub}
+                  </span>
+                </div>
+              </ScrollReveal>
+            ))}
           </div>
         </div>
       </section>
 
       {/* 3. Map Showcase & Interactive District Explorer */}
-      <section id="districts" className="py-10 sm:py-20 bg-cream-100/60">
+      <section
+        id="districts"
+        className="py-12 sm:py-20 bg-white bg-texture-dots-light"
+      >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
-          
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            
             {/* Map Column */}
             <div className="lg:col-span-6 space-y-4 sm:space-y-6">
               <ScrollReveal animation="fade-right">
-                <div className="bg-white p-4 sm:p-6 rounded-[2.5rem] rounded-bl-lg border border-cream-200 shadow-xl">
-                  <div className="flex items-center justify-between pb-3 sm:pb-4 border-b border-cream-100">
+                <div className="bg-[#F4F7FB] p-5 sm:p-7 rounded-tl-[3.5rem] rounded-br-[3.5rem] rounded-tr-xl rounded-bl-xl border border-slate-200/80 shadow-xl">
+                  <div className="flex items-center justify-between pb-3 sm:pb-4 border-b border-slate-200/80 gap-3">
                     <div>
-                      <h3 className="text-base sm:text-lg font-bold text-brand-950">
+                      <h3 className="font-serif text-base sm:text-lg font-bold text-[#0B1B38]">
                         Official Operational Map of Odisha
                       </h3>
-                      <p className="text-[11px] sm:text-xs text-cream-700">
+                      <p className="text-[11px] sm:text-xs text-slate-500">
                         Highlighted red districts signify active field interventions
                       </p>
                     </div>
-                    <span className="text-xs font-semibold px-3 py-1 bg-brand-50 text-brand-800 rounded-full whitespace-nowrap shadow-sm border border-brand-200">
+                    <span className="text-xs font-bold px-3 py-1 bg-[#193B8A] text-white rounded-full whitespace-nowrap shadow-sm">
                       10 Districts
                     </span>
                   </div>
 
-                  <div className="relative mt-3 sm:mt-4 rounded-2xl overflow-hidden border border-cream-100 bg-cream-50 aspect-[4/3] flex items-center justify-center">
+                  <div className="relative mt-4 rounded-tl-[2.5rem] rounded-br-[2.5rem] rounded-tr-lg rounded-bl-lg overflow-hidden border border-slate-200 bg-white aspect-[4/3] flex items-center justify-center">
                     <Image
                       src="/images/odisha-map.png"
                       alt="Official Map of Odisha highlighting Dinabandhu Foundation Operational Districts"
@@ -123,19 +92,19 @@ export default function WhereWeWorkPage() {
                   </div>
 
                   {/* District Interactive Pills */}
-                  <div className="mt-4 sm:mt-6">
-                    <span className="text-[11px] sm:text-xs font-bold text-cream-800 uppercase tracking-wider block mb-2">
+                  <div className="mt-5">
+                    <span className="text-[10px] sm:text-xs font-bold text-[#9A7B3E] uppercase tracking-[0.14em] block mb-2.5">
                       Click a district to view localized initiatives:
                     </span>
-                    <div className="flex flex-wrap gap-1.5 sm:gap-2">
+                    <div className="flex flex-wrap gap-2">
                       {ODISHA_DISTRICTS.map((d) => (
                         <button
                           key={d.name}
                           onClick={() => setSelectedDistrict(d.name)}
-                          className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all duration-200 ${
+                          className={`px-3.5 py-1.5 rounded-full text-xs font-bold transition-all duration-200 ${
                             selectedDistrict === d.name
-                              ? 'bg-brand-800 text-cream-50 shadow-md scale-105'
-                              : 'bg-cream-100 text-cream-950 hover:bg-cream-200'
+                              ? 'bg-[#193B8A] text-white shadow-md scale-105'
+                              : 'bg-white text-[#0B1B38] border border-slate-200 hover:border-[#193B8A] hover:text-[#193B8A]'
                           }`}
                         >
                           {d.name}
@@ -147,68 +116,67 @@ export default function WhereWeWorkPage() {
               </ScrollReveal>
             </div>
 
-            {/* District Details Column in Coastal Plaque Shape */}
-            <div className="lg:col-span-6 space-y-4 sm:space-y-6">
-              
+            {/* District Details Column */}
+            <div className="lg:col-span-6 space-y-5 sm:space-y-6">
               <ScrollReveal animation="fade-left">
-                <div className="bg-white p-5 sm:p-8 rounded-tl-[3rem] rounded-br-[3rem] rounded-tr-xl rounded-bl-xl border-2 border-cream-200 shadow-xl space-y-4 sm:space-y-6">
-                  <div className="flex items-start justify-between gap-4 pb-4 sm:pb-6 border-b border-cream-100">
+                <div className="bg-white p-6 sm:p-8 rounded-tr-[3rem] rounded-bl-[3rem] rounded-tl-xl rounded-br-xl border border-slate-200/80 border-t-[3px] border-t-[#D6AD60] shadow-xl space-y-5">
+                  <div className="flex items-start justify-between gap-4 pb-4 sm:pb-5 border-b border-slate-100">
                     <div>
-                      <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-brand-800 bg-cream-100 px-3 py-1 rounded-full border border-cream-300">
+                      <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#9A7B3E] bg-[#FFF8EB] px-3 py-1 rounded-full border border-[#D6AD60]/40 inline-block">
                         {activeDistrictData.zone}
                       </span>
-                      <h2 className="text-2xl sm:text-3xl font-extrabold text-brand-950 mt-2">
+                      <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38] mt-2">
                         {activeDistrictData.name} District
                       </h2>
-                      <p className="text-xs text-cream-700 mt-0.5">
+                      <p className="text-xs text-slate-500 mt-0.5">
                         Operational District • Dinabandhu Foundation Odisha Network
                       </p>
                     </div>
 
-                    <div className="w-12 h-12 rounded-2xl bg-brand-50 border border-brand-200 flex items-center justify-center text-brand-800 flex-shrink-0 shadow-sm">
+                    <div className="w-12 h-12 rounded-xl bg-[#0B1B38] text-[#D6AD60] flex items-center justify-center flex-shrink-0 shadow-md">
                       <MapPin className="w-6 h-6" />
                     </div>
                   </div>
 
-                  <div className="space-y-3 sm:space-y-4">
+                  <div className="space-y-4">
                     <div>
-                      <span className="text-[10px] sm:text-xs font-bold text-cream-600 uppercase tracking-wider block">
+                      <span className="text-[10px] sm:text-xs font-bold text-[#193B8A] uppercase tracking-wider block">
                         Core Strategic Focus:
                       </span>
-                      <h4 className="text-sm sm:text-base font-bold text-brand-950 mt-0.5">
+                      <h4 className="font-serif text-sm sm:text-base font-bold text-[#0B1B38] mt-0.5">
                         {activeDistrictData.focus}
                       </h4>
                     </div>
 
                     <div>
-                      <span className="text-[10px] sm:text-xs font-bold text-cream-600 uppercase tracking-wider block">
-                        Ground Realities & Description:
+                      <span className="text-[10px] sm:text-xs font-bold text-[#9A7B3E] uppercase tracking-wider block">
+                        Ground Realities &amp; Description:
                       </span>
-                      <p className="text-xs sm:text-sm text-cream-900/80 mt-1 leading-relaxed">
+                      <p className="text-xs sm:text-sm text-slate-600 mt-1 leading-relaxed">
                         {activeDistrictData.description}
                       </p>
                     </div>
 
-                    <div className="p-4 bg-cream-50 rounded-2xl border border-cream-200 space-y-1">
-                      <span className="text-[10px] sm:text-xs font-bold text-brand-900 uppercase tracking-wider block">
+                    <div className="p-4 bg-[#F4F7FB] rounded-r-2xl rounded-l-sm border border-slate-200 border-l-4 border-l-[#193B8A] space-y-1">
+                      <span className="text-[10px] sm:text-xs font-bold text-[#193B8A] uppercase tracking-wider block">
                         Key Grassroots Interventions:
                       </span>
-                      <p className="text-xs sm:text-sm text-cream-950 font-medium">
+                      <p className="text-xs sm:text-sm text-[#0B1B38] font-medium">
                         {activeDistrictData.keyWork}
                       </p>
                     </div>
                   </div>
 
-                  <div className="pt-3 sm:pt-4 border-t border-cream-100 flex flex-wrap gap-2 sm:gap-3">
+                  <div className="pt-3 sm:pt-4 border-t border-slate-100 flex flex-wrap gap-2.5 sm:gap-3">
                     <Link
                       href="/get-involved?type=volunteer"
-                      className="flex-1 sm:flex-none text-center bg-brand-800 hover:bg-brand-900 text-cream-50 text-xs font-bold px-5 py-2.5 rounded-full transition shadow-md"
+                      className="btn-shine flex-1 sm:flex-none text-center bg-[#193B8A] hover:bg-[#0504A5] text-white text-xs font-bold px-5 py-2.5 rounded-full transition shadow-md"
                     >
                       Volunteer in {activeDistrictData.name}
                     </Link>
                     <Link
                       href="/csr-partnerships"
-                      className="flex-1 sm:flex-none text-center bg-cream-100 hover:bg-cream-200 text-brand-950 text-xs font-bold px-4 py-2.5 rounded-full border border-cream-300 transition"
+                      className="flex-1 sm:flex-none text-center bg-white hover:bg-blue-50 text-[#0B1B38] text-xs font-bold px-5 py-2.5 rounded-full border border-[#193B8A]/50 transition"
                     >
                       Sponsor District Project
                     </Link>
@@ -216,241 +184,208 @@ export default function WhereWeWorkPage() {
                 </div>
               </ScrollReveal>
 
-              {/* Beneficiary Profile Spotlight in Asymmetric Tech Shell */}
+              {/* Beneficiary Profile Spotlight */}
               <ScrollReveal animation="fade-left" delay={100}>
-                <div id="beneficiaries" className="bg-gradient-to-r from-brand-950 via-brand-900 to-[#23120f] text-white p-5 sm:p-8 rounded-[2rem] rounded-tr-none shadow-xl border border-brand-800 space-y-3 sm:space-y-4">
-                  <span className="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-cream-200 bg-brand-900 px-3 py-1 rounded-full border border-brand-700">
+                <div
+                  id="beneficiaries"
+                  className="bg-gradient-to-r from-[#0B1B38] via-[#132959] to-[#0B1B38] bg-texture-dark-grid text-white p-6 sm:p-8 rounded-tl-sm rounded-bl-sm rounded-tr-[2.5rem] rounded-br-xl shadow-xl border border-white/15 border-l-4 border-l-[#D6AD60] space-y-4"
+                >
+                  <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.16em] text-[#D6AD60] bg-white/10 px-3 py-1 rounded-full border border-[#D6AD60]/30 inline-block">
                     BENEFICIARY PROFILE
                   </span>
-                  <h3 className="text-lg sm:text-xl font-bold">
-                    Serving Marginalized & Vulnerable Segments
+                  <h3 className="font-serif text-lg sm:text-xl font-bold text-white">
+                    Serving Marginalized &amp; Vulnerable Segments
                   </h3>
-                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-cream-100">
-                    <li className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-cream-300 flex-shrink-0" />
-                      <span>Rural & Tribal Communities</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-cream-300 flex-shrink-0" />
-                      <span>Coastal Fisherfolk & Farmers</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-cream-300 flex-shrink-0" />
-                      <span>Women Self-Help Groups (SHGs)</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-cream-300 flex-shrink-0" />
-                      <span>Unemployed Rural Youth</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-cream-300 flex-shrink-0" />
-                      <span>Mothers & Infants in Remote Pockets</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <CheckCircle2 className="w-4 h-4 text-cream-300 flex-shrink-0" />
-                      <span>Smallholder Climate-Risk Farmers</span>
-                    </li>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-slate-200">
+                    {[
+                      'Rural & Tribal Communities',
+                      'Coastal Fisherfolk & Farmers',
+                      'Women Self-Help Groups (SHGs)',
+                      'Unemployed Rural Youth',
+                      'Mothers & Infants in Remote Pockets',
+                      'Smallholder Climate-Risk Farmers'
+                    ].map((seg) => (
+                      <li key={seg} className="flex items-center gap-2">
+                        <CheckCircle2 className="w-4 h-4 text-[#D6AD60] flex-shrink-0" />
+                        <span>{seg}</span>
+                      </li>
+                    ))}
                   </ul>
                 </div>
               </ScrollReveal>
-
             </div>
-
           </div>
         </div>
       </section>
 
-      {/* 4. Training Centres Section - Asymmetric Field Hubs */}
-      <section id="training-centres" className="py-12 sm:py-20 bg-cream-50 border-t border-cream-200">
+      {/* 4. Training Centres Section */}
+      <section
+        id="training-centres"
+        className="py-14 sm:py-20 bg-[#F4F7FB] bg-texture-grid-light border-t border-slate-200/70"
+      >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
-            <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
-              <span className="text-[10px] sm:text-xs font-bold tracking-wider text-brand-800 uppercase bg-cream-200 px-3 py-1 rounded-full border border-cream-300">
-                SKILL HUBS & HEALTH UNITS
-              </span>
-              <h2 className="text-2xl sm:text-4xl font-extrabold text-brand-950 tracking-tight">
-                Training Centres & Field Action Hubs
+            <div className="text-center max-w-2xl mx-auto space-y-2.5 mb-12">
+              <div className="inline-flex items-center justify-center gap-3">
+                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
+                <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
+                  SKILL HUBS &amp; HEALTH UNITS
+                </span>
+                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]" />
+              </div>
+              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] tracking-tight">
+                Training Centres &amp; Field Action Hubs
               </h2>
-              <p className="text-xs sm:text-base text-cream-900/80">
-                Strategically placed across Odisha to ensure practical skill imparting and last-mile preventive diagnostic outreach.
+              <div className="w-10 h-[2px] bg-[#D6AD60] mx-auto" />
+              <p className="text-xs sm:text-sm text-slate-500">
+                Strategically placed across Odisha to ensure practical skill
+                imparting and last-mile preventive diagnostic outreach.
               </p>
             </div>
           </ScrollReveal>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-            <ScrollReveal animation="fade-up" delay={50}>
-              <div className="rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm bg-white border border-cream-200 hover:shadow-xl transition-all h-full overflow-hidden flex flex-col justify-between group">
-                <div className="relative aspect-[16/10] w-full bg-cream-200 overflow-hidden">
-                  <Image
-                    src="/images/drive/photo_35_Facilities12.JPG"
-                    alt="Bhubaneswar Tech Campus"
-                    fill
-                    sizes="(max-width: 640px) 100vw, 25vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-2 left-2">
-                    <span className="text-[10px] font-bold uppercase text-brand-900 bg-white/90 backdrop-blur-sm px-2 py-0.5 rounded shadow-sm">Central Hub</span>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+            {[
+              {
+                src: '/images/drive/photo_35_Facilities12.JPG',
+                tag: 'Central Hub',
+                title: 'Bhubaneswar Tech Campus',
+                desc: 'Advanced high-tech skilling labs, biotechnology research, and CSR command center.',
+                shape: 'rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm'
+              },
+              {
+                src: '/images/drive/photo_37_IMG_20240229_114035.jpg',
+                tag: 'Skill Hub',
+                title: 'Bhadrak SkillEM Center',
+                desc: 'DDU-GKY and PMKVY trade classrooms, sewing and electrical workshops, computer lab.',
+                shape: 'rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm'
+              },
+              {
+                src: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+                tag: 'Mobile Clinic',
+                title: 'Southern Coastal Health Van',
+                desc: 'Mobile preventive medical diagnostics, water quality testing, and maternal health vans.',
+                shape: 'rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm'
+              },
+              {
+                src: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+                tag: 'Agro Hub',
+                title: 'Koraput Tribal Agro Hub',
+                desc: 'Agroforestry training, organic composting workshops, and native sapling distribution.',
+                shape: 'rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm'
+              }
+            ].map((hub, idx) => (
+              <ScrollReveal key={hub.title} animation="fade-up" delay={idx * 60} className="h-full">
+                <div
+                  className={`${hub.shape} bg-white border border-slate-200/80 border-t-[3px] ${
+                    idx % 2 === 0 ? 'border-t-[#193B8A]' : 'border-t-[#D6AD60]'
+                  } hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 h-full overflow-hidden flex flex-col justify-between group`}
+                >
+                  <div className="relative aspect-[16/10] w-full bg-[#0B1B38] overflow-hidden">
+                    <Image
+                      src={hub.src}
+                      alt={hub.title}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 25vw"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute top-2.5 left-2.5">
+                      <span className="text-[10px] font-bold uppercase text-[#0B1B38] bg-[#D6AD60] px-2.5 py-0.5 rounded-full shadow-sm">
+                        {hub.tag}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="p-5 flex-1">
+                    <h4 className="font-serif font-bold text-[#0B1B38] text-base group-hover:text-[#193B8A] transition-colors">
+                      {hub.title}
+                    </h4>
+                    <p className="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                      {hub.desc}
+                    </p>
                   </div>
                 </div>
-                <div className="p-4 sm:p-5 space-y-1.5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h4 className="font-bold text-brand-950 text-base group-hover:text-brand-800 transition-colors">Bhubaneswar Tech Campus</h4>
-                    <p className="text-xs text-cream-800 mt-1">Advanced high-tech skilling labs, biotechnology research, and CSR command center.</p>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={100}>
-              <div className="rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm bg-white border border-cream-200 hover:shadow-xl transition-all h-full overflow-hidden flex flex-col justify-between group">
-                <div className="relative aspect-[16/10] w-full bg-cream-200 overflow-hidden">
-                  <Image
-                    src="/images/drive/photo_37_IMG_20240229_114035.jpg"
-                    alt="Bhadrak SkillEM Center"
-                    fill
-                    sizes="(max-width: 640px) 100vw, 25vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-2 left-2">
-                    <span className="text-[10px] font-bold uppercase text-brand-900 bg-white/90 backdrop-blur-sm px-2 py-0.5 rounded shadow-sm">Skill Hub</span>
-                  </div>
-                </div>
-                <div className="p-4 sm:p-5 space-y-1.5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h4 className="font-bold text-brand-950 text-base group-hover:text-brand-800 transition-colors">Bhadrak SkillEM Center</h4>
-                    <p className="text-xs text-cream-800 mt-1">DDU-GKY and PMKVY trade classrooms, sewing and electrical workshops, computer lab.</p>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={150}>
-              <div className="rounded-tl-3xl rounded-br-3xl rounded-tr-sm rounded-bl-sm bg-white border border-cream-200 hover:shadow-xl transition-all h-full overflow-hidden flex flex-col justify-between group">
-                <div className="relative aspect-[16/10] w-full bg-cream-200 overflow-hidden">
-                  <Image
-                    src="/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg"
-                    alt="Southern Coastal Health Van"
-                    fill
-                    sizes="(max-width: 640px) 100vw, 25vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-2 left-2">
-                    <span className="text-[10px] font-bold uppercase text-brand-900 bg-white/90 backdrop-blur-sm px-2 py-0.5 rounded shadow-sm">Mobile Clinic</span>
-                  </div>
-                </div>
-                <div className="p-4 sm:p-5 space-y-1.5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h4 className="font-bold text-brand-950 text-base group-hover:text-brand-800 transition-colors">Southern Coastal Health Van</h4>
-                    <p className="text-xs text-cream-800 mt-1">Mobile preventive medical diagnostics, water quality testing, and maternal health vans.</p>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={200}>
-              <div className="rounded-tr-3xl rounded-bl-3xl rounded-tl-sm rounded-br-sm bg-white border border-cream-200 hover:shadow-xl transition-all h-full overflow-hidden flex flex-col justify-between group">
-                <div className="relative aspect-[16/10] w-full bg-cream-200 overflow-hidden">
-                  <Image
-                    src="/images/drive/photo_47_IMG_20251219_155359.jpg"
-                    alt="Koraput Tribal Agro Hub"
-                    fill
-                    sizes="(max-width: 640px) 100vw, 25vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-2 left-2">
-                    <span className="text-[10px] font-bold uppercase text-brand-900 bg-white/90 backdrop-blur-sm px-2 py-0.5 rounded shadow-sm">Agro Hub</span>
-                  </div>
-                </div>
-                <div className="p-4 sm:p-5 space-y-1.5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h4 className="font-bold text-brand-950 text-base group-hover:text-brand-800 transition-colors">Koraput Tribal Agro Hub</h4>
-                    <p className="text-xs text-cream-800 mt-1">Agroforestry training, organic composting workshops, and native sapling distribution.</p>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
+              </ScrollReveal>
+            ))}
           </div>
         </div>
       </section>
 
       {/* 5. Partner Institutions Section */}
-      <section id="institutions" className="py-12 sm:py-20 bg-brand-950 text-white border-t border-brand-900">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
+      <section
+        id="institutions"
+        className="py-14 sm:py-20 bg-[#0B1B38] bg-texture-dark-grid text-white border-t border-white/10 relative overflow-hidden"
+      >
+        <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
           <ScrollReveal animation="fade-up">
-            <div className="text-center max-w-3xl mx-auto space-y-2 sm:space-y-3 mb-10 sm:mb-14">
-              <span className="text-[10px] sm:text-xs font-bold tracking-wider text-cream-200 uppercase bg-brand-900 px-3 py-1 rounded-full border border-brand-700">
-                INSTITUTIONAL SYNERGY
-              </span>
-              <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+            <div className="text-center max-w-2xl mx-auto space-y-2.5 mb-12">
+              <div className="inline-flex items-center justify-center gap-3">
+                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]/70" />
+                <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#D6AD60] uppercase">
+                  INSTITUTIONAL SYNERGY
+                </span>
+                <span className="w-6 sm:w-8 h-[1px] bg-[#D6AD60]/70" />
+              </div>
+              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-white tracking-tight">
                 Partner Institutions Under Dinabandhu Foundation
               </h2>
-              <p className="text-xs sm:text-base text-cream-200">
-                Three pillars of higher education, vocational skilling, and grassroots CSR working together.
+              <div className="w-10 h-[2px] bg-[#D6AD60] mx-auto" />
+              <p className="text-xs sm:text-sm text-slate-300">
+                Three pillars of higher education, vocational skilling, and
+                grassroots CSR working together.
               </p>
             </div>
           </ScrollReveal>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <ScrollReveal animation="fade-up" delay={50}>
-              <div className="bg-brand-900/80 p-6 rounded-2xl rounded-tr-none border-t-4 border-t-brand-600 border border-brand-800 space-y-3.5 h-full hover:shadow-xl transition-all flex flex-col justify-between">
-                <div>
-                  <div className="mb-3 p-2.5 bg-white rounded-xl flex items-center justify-center shadow h-16 w-full overflow-hidden">
-                    <Image
-                      src="/images/trident-logo.png"
-                      alt="Trident Academy of Technology Logo"
-                      width={180}
-                      height={50}
-                      className="max-h-12 max-w-full object-contain"
-                    />
+            {[
+              {
+                logo: '/images/trident-logo.png',
+                tag: 'Higher Education',
+                name: 'Trident Academy of Technology',
+                desc: 'Flagship technical college offering UG and PG programs in Engineering, Biotech & Computer Applications (10,000+ graduates).'
+              },
+              {
+                logo: '/images/skillem-logo.png',
+                tag: 'Skilling Arm',
+                name: 'SkillEM',
+                desc: 'Central and State government vocational schemes implementation (DDU-GKY, PMKVY) with verified industry job placement linkages.'
+              },
+              {
+                logo: '/images/indevin-logo.png',
+                tag: 'CSR Apex Integrator',
+                name: 'Indevin',
+                desc: 'Corporate social responsibility vertical managing village health camps, climate afforestation, and transparent impact audits.'
+              }
+            ].map((inst, idx) => (
+              <ScrollReveal key={inst.name} animation="fade-up" delay={idx * 80} className="h-full">
+                <div className="bg-[#152647]/80 backdrop-blur-md p-6 rounded-tl-xl rounded-tr-[2.75rem] rounded-bl-[2.75rem] rounded-br-md border border-white/15 border-t-[3px] border-t-[#D6AD60] space-y-3.5 h-full hover:shadow-2xl hover:border-[#D6AD60]/60 transition-all flex flex-col justify-between">
+                  <div>
+                    <div className="mb-4 p-2.5 bg-white rounded-xl flex items-center justify-center shadow h-16 w-full overflow-hidden">
+                      <Image
+                        src={inst.logo}
+                        alt={`${inst.name} Logo`}
+                        width={180}
+                        height={50}
+                        className="max-h-12 max-w-full object-contain"
+                      />
+                    </div>
+                    <span className="text-[10px] font-bold text-[#D6AD60] uppercase tracking-[0.14em]">
+                      {inst.tag}
+                    </span>
+                    <h3 className="font-serif text-xl font-bold text-white mt-1">
+                      {inst.name}
+                    </h3>
+                    <p className="text-xs text-slate-300 mt-2 leading-relaxed">
+                      {inst.desc}
+                    </p>
                   </div>
-                  <span className="text-xs font-semibold text-cream-200 uppercase">Higher Education</span>
-                  <h3 className="text-xl font-bold text-white mt-1">Trident Academy of Technology</h3>
-                  <p className="text-xs text-cream-100 mt-2 leading-relaxed">Flagship technical college offering UG and PG programs in Engineering, Biotech & Computer Applications (10,000+ graduates).</p>
                 </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={100}>
-              <div className="bg-brand-900/80 p-6 rounded-2xl rounded-tr-none border-t-4 border-t-cream-400 border border-brand-800 space-y-3.5 h-full hover:shadow-xl transition-all flex flex-col justify-between">
-                <div>
-                  <div className="mb-3 p-2.5 bg-white rounded-xl flex items-center justify-center shadow h-16 w-full overflow-hidden">
-                    <Image
-                      src="/images/skillem-logo.png"
-                      alt="SkillEM Logo"
-                      width={180}
-                      height={50}
-                      className="max-h-12 max-w-full object-contain"
-                    />
-                  </div>
-                  <span className="text-xs font-semibold text-cream-200 uppercase">Skilling Arm</span>
-                  <h3 className="text-xl font-bold text-white mt-1">SkillEM</h3>
-                  <p className="text-xs text-cream-100 mt-2 leading-relaxed">Central and State government vocational schemes implementation (DDU-GKY, PMKVY) with verified industry job placement linkages.</p>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal animation="fade-up" delay={150}>
-              <div className="bg-brand-900/80 p-6 rounded-2xl rounded-tr-none border-t-4 border-t-brand-500 border border-brand-800 space-y-3.5 h-full hover:shadow-xl transition-all flex flex-col justify-between">
-                <div>
-                  <div className="mb-3 p-2.5 bg-white rounded-xl flex items-center justify-center shadow h-16 w-full overflow-hidden">
-                    <Image
-                      src="/images/indevin-logo.png"
-                      alt="Indevin Logo"
-                      width={180}
-                      height={50}
-                      className="max-h-12 max-w-full object-contain"
-                    />
-                  </div>
-                  <span className="text-xs font-semibold text-cream-200 uppercase">CSR Apex Integrator</span>
-                  <h3 className="text-xl font-bold text-white mt-1">Indevin</h3>
-                  <p className="text-xs text-cream-100 mt-2 leading-relaxed">Corporate social responsibility vertical managing village health camps, climate afforestation, and transparent impact audits.</p>
-                </div>
-              </div>
-            </ScrollReveal>
+              </ScrollReveal>
+            ))}
           </div>
         </div>
       </section>
-
     </div>
   );
 }

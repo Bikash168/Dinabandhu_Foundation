@@ -61,7 +61,7 @@ export default function SocialIcons({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.ariaLabel}
-            className="flex-1 h-10 rounded-xl bg-white border border-cream-200 text-brand-900 hover:bg-brand-800 hover:text-cream-50 hover:border-brand-800 flex items-center justify-center transition-all duration-200 shadow-sm active:scale-95"
+            className="flex-1 h-10 rounded-xl bg-white border border-slate-200 text-[#0B1B38] hover:bg-[#0504A5] hover:text-white hover:border-[#0504A5] flex items-center justify-center transition-all duration-200 shadow-sm active:scale-95"
             title={item.name}
           >
             {getIcon(item.icon, 'w-4 h-4')}
@@ -81,16 +81,16 @@ export default function SocialIcons({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.ariaLabel}
-            className="flex items-center gap-3 p-3 bg-white hover:bg-cream-100/80 rounded-2xl border border-cream-200 hover:border-brand-700 shadow-sm hover:shadow-md transition-all duration-200 group"
+            className="flex items-center gap-3 p-3 bg-[#F4F7FB] hover:bg-white rounded-xl border border-slate-200 hover:border-[#193B8A] shadow-sm hover:shadow-md transition-all duration-200 group"
           >
-            <div className="w-10 h-10 rounded-xl bg-brand-50 group-hover:bg-brand-800 text-brand-800 group-hover:text-cream-50 flex items-center justify-center transition-colors shadow-sm flex-shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-[#0B1B38] group-hover:bg-[#193B8A] text-[#D6AD60] group-hover:text-white flex items-center justify-center transition-colors shadow-sm flex-shrink-0">
               {getIcon(item.icon, 'w-5 h-5')}
             </div>
             <div className="min-w-0 flex-1">
-              <span className="font-bold text-xs sm:text-sm text-brand-950 block truncate group-hover:text-brand-800 transition-colors">
+              <span className="font-bold text-xs sm:text-sm text-[#0B1B38] block truncate group-hover:text-[#193B8A] transition-colors">
                 {item.name}
               </span>
-              <span className="text-[11px] text-cream-700 block truncate">
+              <span className="text-[11px] text-slate-500 block truncate">
                 {item.handle}
               </span>
             </div>
@@ -151,7 +151,7 @@ export default function SocialIcons({
           target="_blank"
           rel="noopener noreferrer"
           aria-label={item.ariaLabel}
-          className="w-9 h-9 rounded-full bg-brand-900/90 hover:bg-brand-700 text-cream-200 hover:text-white border border-brand-800/80 hover:border-brand-500 flex items-center justify-center transition-all duration-200 shadow hover:shadow-lg hover:-translate-y-0.5"
+          className="w-9 h-9 rounded-full bg-[#0B1B38] hover:bg-[#193B8A] text-[#D6AD60] hover:text-white border border-[#D6AD60]/40 hover:border-[#193B8A] flex items-center justify-center transition-all duration-200 shadow hover:shadow-lg hover:-translate-y-0.5"
           title={`${item.name} (${item.handle})`}
         >
           {getIcon(item.icon, 'w-4 h-4')}
