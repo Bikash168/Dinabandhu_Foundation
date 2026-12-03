@@ -1,261 +1,60 @@
 'use client';
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import {
   Menu,
   X,
-  ChevronDown,
   ShieldCheck,
   Mail,
   MapPin,
   Clock,
-  ArrowRight
+  ArrowRight,
 } from 'lucide-react';
 import { FOUNDATION_META } from '@/data/foundationData';
 import SocialIcons from './SocialIcons';
-
-interface SubMenuItem {
-  label: string;
-  href: string;
-  description: string;
-  accentClass?: string;
-}
 
 interface NavItem {
   id: string;
   label: string;
   href: string;
-  showChevron?: boolean;
-  alignRight?: boolean;
-  twoColumn?: boolean;
-  subItems?: SubMenuItem[];
 }
 
 const NAV_ITEMS: NavItem[] = [
-  {
-    id: 'home',
-    label: 'Home',
-    href: '/'
-  },
-  {
-    id: 'about',
-    label: 'About Us',
-    href: '/about',
-    showChevron: true,
-    twoColumn: true,
-    subItems: [
-      {
-        label: 'Our Story',
-        href: '/about#story',
-        description: 'Founded in 1999 by Mrs. Shovana Devi'
-      },
-      {
-        label: 'Our Founder',
-        href: '/about#founder',
-        description: 'Late Sri Dinabandhu Panigrahi (1917–1997)'
-      },
-      {
-        label: 'Leadership & Governance',
-        href: '/about#governance',
-        description: 'Dr. B.B. Panigrahi & Smt. Smitarani Panigrahi'
-      },
-      {
-        label: 'Vision & Mission',
-        href: '/about#vision',
-        description: 'Aggressive positive thinking & execution'
-      },
-      {
-        label: 'Core Values & The Trust',
-        href: '/about#trust',
-        description: 'Indian Trust Act 1882 • 12AA & 80G Certified'
-      },
-      {
-        label: 'Our Team',
-        href: '/about#team',
-        description: 'Dedicated 20-member field force'
-      },
-      {
-        label: 'Legal Status & Registrations',
-        href: '/about#legal',
-        description: 'Bhubaneswar statutory registration'
-      },
-      {
-        label: 'Annual Reports',
-        href: '/media?tab=reports',
-        description: 'Audited financial statements'
-      }
-    ]
-  },
-  {
-    id: 'work',
-    label: 'What we do',
-    href: '/what-we-do',
-    showChevron: true,
-    subItems: [
-      {
-        label: 'Health',
-        href: '/what-we-do?tab=health',
-        description: 'Preventive care, screening & maternal health (8 Focus Areas)',
-        accentClass: 'text-[#0504A5]'
-      },
-      {
-        label: 'Environment and Sustainability',
-        href: '/what-we-do?tab=environment',
-        description: 'Tree plantation, water, waste & eco-clubs (8 Focus Areas)',
-        accentClass: 'text-emerald-800'
-      },
-      {
-        label: 'Skill Development',
-        href: '/what-we-do?tab=skills',
-        description: 'DDU-GKY, PMKVY, women SHGs & digital tools (8 Focus Areas)',
-        accentClass: 'text-amber-800'
-      }
-    ]
-  },
-  {
-    id: 'where',
-    label: 'Where we work',
-    href: '/where-we-work',
-    subItems: [
-      {
-        label: 'Districts Served',
-        href: '/where-we-work#districts',
-        description: '10 operational districts across Odisha'
-      },
-      {
-        label: 'Training Centres',
-        href: '/where-we-work#training-centres',
-        description: 'Bhubaneswar, Bhadrak, Ganjam & Koraput'
-      },
-      {
-        label: 'Partner Institutions',
-        href: '/where-we-work#institutions',
-        description: 'Trident Academy of Tech, SkillEM, Indevin'
-      },
-      {
-        label: 'Beneficiary Profile',
-        href: '/where-we-work#beneficiaries',
-        description: 'Rural & Tribal Communities'
-      }
-    ]
-  },
-  {
-    id: 'impact',
-    label: 'Impact Stories',
-    href: '/impact'
-  },
-  {
-    id: 'involved',
-    label: 'Get Involved',
-    href: '/get-involved',
-    alignRight: true,
-    subItems: [
-      {
-        label: 'Volunteer',
-        href: '/get-involved?type=volunteer',
-        description: 'Join village health camps & afforestation drives'
-      },
-      {
-        label: 'Corporate CSR Partnership',
-        href: '/csr-partnerships',
-        description: '12AA & 80G Certified CSR Apex Integrator',
-        accentClass: 'text-[#0504A5]'
-      },
-      {
-        label: 'Collaborate / Partner With Us',
-        href: '/get-involved?type=collaborate',
-        description: 'Institutional, NGO & research alliances'
-      },
-      {
-        label: 'Fundraise For Us',
-        href: '/get-involved?type=fundraise',
-        description: 'Champion grassroots empowerment causes'
-      },
-      {
-        label: 'Internship',
-        href: '/get-involved?type=internship',
-        description: 'Experiential learning in community development'
-      }
-    ]
-  },
-  {
-    id: 'contact',
-    label: 'Contact Us',
-    href: '/contact'
-  },
-  {
-    id: 'media',
-    label: 'Media Corner',
-    href: '/media',
-    alignRight: true,
-    subItems: [
-      {
-        label: 'News & Updates',
-        href: '/media?tab=news',
-        description: 'Field dispatches & press releases'
-      },
-      {
-        label: 'Events & Campaigns',
-        href: '/media?tab=events',
-        description: 'Tree plantation weeks & diagnostic camps'
-      },
-      {
-        label: 'Photo & Video Gallery',
-        href: '/media?tab=gallery',
-        description: 'Grassroots action in focus'
-      },
-      {
-        label: 'Annual Reports & Newsletters',
-        href: '/media?tab=reports',
-        description: 'Audited accounts & impact decks'
-      }
-    ]
-  },
-  {
-    id: 'blog',
-    label: 'Blog',
-    href: '/media?tab=stories'
-  }
+  { id: 'home', label: 'Home', href: '/' },
+  { id: 'about', label: 'About Us', href: '/about' },
+  { id: 'work', label: 'What we do', href: '/what-we-do' },
+  { id: 'where', label: 'Where we work', href: '/where-we-work' },
+  { id: 'impact', label: 'Impact Stories', href: '/impact' },
+  { id: 'involved', label: 'Get Involved', href: '/get-involved' },
+  { id: 'contact', label: 'Contact Us', href: '/contact' },
+  { id: 'media', label: 'Media Corner', href: '/media' },
+  { id: 'blog', label: 'Blog', href: '/media?tab=stories' },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
-  const [openAccordion, setOpenAccordion] = useState<string | null>(null);
-  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
-  const navRef = useRef<HTMLElement>(null);
 
-  const toggleAccordion = (key: string) => {
-    setOpenAccordion(openAccordion === key ? null : key);
-  };
-
-  const isNavItemActive = (href: string) => {
-    const cleanHref = href.split('?')[0];
+  const isNavItemActive = (item: NavItem) => {
+    if (item.id === 'blog') return false;
+    const cleanHref = item.href.split('?')[0];
     if (cleanHref === '/') return pathname === '/';
     return pathname === cleanHref || pathname.startsWith(`${cleanHref}/`);
   };
 
-  // Close drawer and dropdowns on Escape key press or outside click
+  // Close drawer on Escape key press
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setDrawerOpen(false);
-        setOpenDropdown(null);
-      }
-    };
-    const handleClickOutside = (e: MouseEvent) => {
-      if (navRef.current && !navRef.current.contains(e.target as Node)) {
-        setOpenDropdown(null);
       }
     };
     window.addEventListener('keydown', handleKeyDown);
-    document.addEventListener('mousedown', handleClickOutside);
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
-      document.removeEventListener('mousedown', handleClickOutside);
     };
   }, []);
 
@@ -269,11 +68,8 @@ export default function Navbar() {
 
   return (
     <>
-      {/* Main Header with royal blue gradient, distinct serif links, gold accents & all footer social icons */}
-      <header
-        ref={navRef}
-        className="w-full sticky top-0 z-40 bg-gradient-to-r from-[#0504A5] via-[#0808BA] to-[#0504A5] text-white shadow-lg border-b-2 border-[#D6AD60]/55 backdrop-blur-md"
-      >
+      {/* Main Header: one nav item -> one page, clean royal blue gradient, serif links & social icons */}
+      <header className="w-full sticky top-0 z-40 bg-[#0504A5] bg-gradient-to-r from-[#0504A5] via-[#0808BA] to-[#0504A5] text-white shadow-lg border-b-2 border-[#D6AD60]/55 backdrop-blur-md">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
           <div className="flex items-center justify-between h-16 sm:h-20 gap-3">
             {/* Left: Official Logo in Crisp White Seal */}
@@ -302,112 +98,37 @@ export default function Navbar() {
               </div>
             </Link>
 
-            {/* Center/Right: Larger, Distinct Desktop Horizontal Navigation Links + Submenu Dropdowns */}
+            {/* Center: Direct One-Page Desktop Horizontal Navigation Links */}
             <nav
               className="hidden lg:flex items-center justify-center gap-1 xl:gap-2 2xl:gap-3 flex-1 min-w-0"
               aria-label="Primary Navigation"
             >
               {NAV_ITEMS.map((item) => {
-                const hasSubItems = Boolean(item.subItems && item.subItems.length > 0);
-                const isOpen = openDropdown === item.id;
-                const isActive = isNavItemActive(item.href);
-
-                const linkClasses = `relative inline-flex items-center gap-1 font-serif text-[13.5px] xl:text-[15.5px] 2xl:text-[16.5px] font-medium tracking-[0.015em] px-2 xl:px-2.5 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-2 after:right-2 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
-                  isActive || isOpen
-                    ? 'text-[#D6AD60] bg-white/10 after:scale-x-100'
-                    : 'text-white/95 hover:text-[#D6AD60] hover:bg-white/10 after:scale-x-0 hover:after:scale-x-100'
-                }`;
-
-                if (!hasSubItems) {
-                  return (
-                    <Link
-                      key={item.id}
-                      href={item.href}
-                      className={linkClasses}
-                    >
-                      {item.label}
-                    </Link>
-                  );
-                }
-
+                const isActive = isNavItemActive(item);
                 return (
-                  <div
+                  <Link
                     key={item.id}
-                    className="relative"
-                    onMouseEnter={() => setOpenDropdown(item.id)}
-                    onMouseLeave={() => setOpenDropdown(null)}
+                    href={item.href}
+                    className={`relative inline-flex items-center font-serif text-[13.5px] xl:text-[15.5px] 2xl:text-[16.5px] font-medium tracking-[0.015em] px-2.5 xl:px-3 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-2.5 after:right-2.5 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
+                      isActive
+                        ? 'text-[#D6AD60] bg-white/10 after:scale-x-100'
+                        : 'text-white/95 hover:text-[#D6AD60] hover:bg-white/10 after:scale-x-0 hover:after:scale-x-100'
+                    }`}
                   >
-                    <div className="flex items-center">
-                      <Link
-                        href={item.href}
-                        onClick={() => setOpenDropdown(null)}
-                        onFocus={() => setOpenDropdown(item.id)}
-                        className={linkClasses}
-                        aria-expanded={isOpen}
-                        aria-haspopup="true"
-                      >
-                        <span>{item.label}</span>
-                        {item.showChevron && (
-                          <ChevronDown
-                            className={`w-3.5 h-3.5 opacity-90 transition-transform duration-200 ${
-                              isOpen ? 'rotate-180 text-[#D6AD60]' : ''
-                            }`}
-                          />
-                        )}
-                      </Link>
-                    </div>
-
-                    {/* Dropdown Sub-menu preserving all previous submenu links */}
-                    {isOpen && item.subItems && (
-                      <div
-                        className={`absolute top-full pt-2 z-50 ${
-                          item.alignRight ? 'right-0' : 'left-0'
-                        } ${item.twoColumn ? 'w-[470px]' : 'w-72'}`}
-                      >
-                        <div className="bg-white text-slate-800 rounded-xl shadow-2xl border border-slate-200/90 border-t-[3px] border-t-[#D6AD60] p-2.5 overflow-hidden">
-                          <div
-                            className={
-                              item.twoColumn
-                                ? 'grid grid-cols-2 gap-1.5'
-                                : 'flex flex-col gap-1'
-                            }
-                          >
-                            {item.subItems.map((sub) => (
-                              <Link
-                                key={sub.href + sub.label}
-                                href={sub.href}
-                                onClick={() => setOpenDropdown(null)}
-                                className="block px-3 py-2 rounded-lg hover:bg-blue-50/80 transition-colors group"
-                              >
-                                <strong
-                                  className={`block text-xs font-bold leading-snug group-hover:text-[#0504A5] ${
-                                    sub.accentClass ?? 'text-slate-900'
-                                  }`}
-                                >
-                                  {sub.label}
-                                </strong>
-                                <span className="block text-[11px] text-slate-500 leading-tight mt-0.5">
-                                  {sub.description}
-                                </span>
-                              </Link>
-                            ))}
-                          </div>
-                        </div>
-                      </div>
-                    )}
-                  </div>
+                    {item.label}
+                  </Link>
                 );
               })}
             </nav>
 
-            {/* Right: All 5 Social Media Icons (matching Footer) + Mobile Hamburger */}
+            {/* Right: Social Media Icons + Mobile Hamburger */}
             <div className="flex items-center gap-3 sm:gap-4 flex-shrink-0">
               <div className="hidden sm:flex items-center">
                 <SocialIcons variant="navbar" />
               </div>
 
-              {/* Hamburger Menu Toggle Icon (Mobile / Tablet < lg) */}
               <button
+                type="button"
                 onClick={() => setDrawerOpen(true)}
                 className="lg:hidden p-2 rounded-lg border border-white/25 text-white hover:bg-white/10 transition focus:outline-none focus:ring-2 focus:ring-white/60"
                 aria-label="Open Navigation Menu"
@@ -458,6 +179,7 @@ export default function Navbar() {
           </div>
 
           <button
+            type="button"
             onClick={() => setDrawerOpen(false)}
             className="p-2 rounded-xl text-blue-100 hover:text-white hover:bg-white/10 transition"
             aria-label="Close Navigation Menu"
@@ -466,71 +188,31 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Drawer Scrollable Navigation Links preserving all previous submenus */}
+        {/* Drawer Direct Page Links */}
         <div className="flex-1 overflow-y-auto px-5 py-6 space-y-2">
           {NAV_ITEMS.map((item) => {
-            const hasSubItems = Boolean(item.subItems && item.subItems.length > 0);
-            const isExpanded = openAccordion === item.id;
-
-            if (!hasSubItems) {
-              const isContact = item.id === 'contact';
-              return (
-                <Link
-                  key={item.id}
-                  href={item.href}
-                  onClick={() => setDrawerOpen(false)}
-                  className={
-                    isContact
-                      ? 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-white bg-[#0504A5] hover:bg-blue-900 transition shadow-sm'
-                      : 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:text-[#0504A5] hover:bg-blue-50/70 transition'
-                  }
-                >
-                  <span>{item.label}</span>
-                  <ArrowRight
-                    className={`w-4 h-4 ${isContact ? 'text-blue-200' : 'text-slate-400'}`}
-                  />
-                </Link>
-              );
-            }
-
+            const isContact = item.id === 'contact';
+            const isActive = isNavItemActive(item);
             return (
-              <div
+              <Link
                 key={item.id}
-                className="border border-slate-200 rounded-xl overflow-hidden"
+                href={item.href}
+                onClick={() => setDrawerOpen(false)}
+                className={
+                  isContact
+                    ? 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-white bg-[#0504A5] hover:bg-[#193B8A] transition shadow-sm'
+                    : isActive
+                    ? 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-[#0504A5] bg-blue-50/90 border border-[#D6AD60]/50 transition'
+                    : 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:text-[#0504A5] hover:bg-blue-50/70 transition'
+                }
               >
-                <button
-                  onClick={() => toggleAccordion(item.id)}
-                  className="w-full flex items-center justify-between px-4 py-3 text-sm font-bold text-slate-800 hover:text-[#0504A5] hover:bg-slate-50 transition text-left"
-                >
-                  <span>{item.label}</span>
-                  <ChevronDown
-                    className={`w-4 h-4 text-slate-400 transition-transform ${
-                      isExpanded ? 'rotate-180' : ''
-                    }`}
-                  />
-                </button>
-                {isExpanded && item.subItems && (
-                  <div className="bg-slate-50 px-4 py-2.5 space-y-1.5 text-xs border-t border-slate-200">
-                    {item.subItems.map((sub) => (
-                      <Link
-                        key={sub.href + sub.label}
-                        href={sub.href}
-                        onClick={() => setDrawerOpen(false)}
-                        className="block py-1.5 px-2 rounded-lg hover:bg-white hover:text-[#0504A5] transition"
-                      >
-                        <strong
-                          className={`block ${sub.accentClass ?? 'text-slate-800'}`}
-                        >
-                          {sub.label}
-                        </strong>
-                        <span className="text-slate-500 text-[11px]">
-                          {sub.description}
-                        </span>
-                      </Link>
-                    ))}
-                  </div>
-                )}
-              </div>
+                <span>{item.label}</span>
+                <ArrowRight
+                  className={`w-4 h-4 ${
+                    isContact ? 'text-blue-200' : isActive ? 'text-[#D6AD60]' : 'text-slate-400'
+                  }`}
+                />
+              </Link>
             );
           })}
         </div>
