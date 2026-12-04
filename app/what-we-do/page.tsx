@@ -23,41 +23,41 @@ const PILLAR_PHOTOS: Record<
 > = {
   health: [
     {
-      src: '/images/pillars/pillar-health.jpg',
-      title: 'Community Yoga & Holistic Wellness Program',
+      src: '/images/initiatives/mega-blood-donation.jpg',
+      title: 'Mega Blood Donation & Preventive Outreach',
       subtitle:
-        'Mindfulness, physical well-being and daily health awareness across campus & centers',
+        'Voluntary blood donation camps with BMC Blood Bank alongside community wellness programs',
     },
     {
-      src: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
-      title: 'Mobile Diagnostic Clinic in Action',
-      subtitle: 'Preventive doctor screenings across coastal hamlets',
+      src: '/images/initiatives/swachhta-shramdaan.jpg',
+      title: 'Swachhta Clean Campus & Hygiene Drive',
+      subtitle: 'Grassroots sanitation and preventive public health mobilization',
     },
   ],
   environment: [
     {
-      src: '/images/pillars/pillar-environment.jpg',
-      title: 'Solar Clean Energy Rooftop Generation',
+      src: '/images/initiatives/solar-inauguration.jpg',
+      title: 'On-Grid Rooftop Solar Power Inauguration',
       subtitle:
-        'Decentralized solar renewable infrastructure and clean power adoption',
+        'Decentralized clean solar energy alongside automated composting and MBBR water treatment',
     },
     {
-      src: '/images/drive/photo_47_IMG_20251219_155359.jpg',
-      title: 'Youth Mangrove & Forest Afforestation',
-      subtitle: 'Restoring natural cyclone protection in coastal belt',
+      src: '/images/initiatives/compost-unit.jpg',
+      title: 'Automated Composting & Waste Segregation',
+      subtitle: 'Converting biomass into organic manure and championing plastic-free campuses',
     },
   ],
   skills: [
     {
-      src: '/images/pillars/pillar-skill.jpg',
-      title: 'Academic Technical Library & Higher Skill Hub',
+      src: '/images/initiatives/bput-research-conclave.jpg',
+      title: 'BPUT Research & ODSIC Innovation Conclaves',
       subtitle:
-        'State-of-the-art educational infrastructure empowering students with industry knowledge',
+        'Technical engineering conclaves, project competitions, and applied skills excellence',
     },
     {
-      src: '/images/drive/photo_38_IMG_20250712_125403.jpg',
-      title: 'Women SHG Skill & Stitching Hub',
-      subtitle: 'Garment manufacturing & self-reliance training',
+      src: '/images/initiatives/odisha-womens-conclave.jpg',
+      title: 'Women Leadership & Youth Skill Hubs',
+      subtitle: 'Garment crafting, upcycling innovation & self-reliance cohorts across Odisha',
     },
   ],
 };

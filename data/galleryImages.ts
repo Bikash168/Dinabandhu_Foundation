@@ -11,6 +11,156 @@ export interface GalleryPhoto {
 
 export const GALLERY_PHOTOS: GalleryPhoto[] = [
   {
+    id: 'init-solar-inauguration',
+    src: '/images/initiatives/solar-inauguration.jpg',
+    title: 'Rooftop On-Grid Solar System Inauguration',
+    category: 'environment',
+    categoryLabel: 'Environment',
+    location: 'Bhubaneswar Hostels Rooftop',
+    date: 'January 2025',
+    description: 'Chairperson Smt. Smitarani Panigrahi inaugurating the on-grid rooftop solar power plant advancing clean renewable campus energy.'
+  },
+  {
+    id: 'init-solar-press',
+    src: '/images/initiatives/solar-press-interview.jpg',
+    title: 'Media Briefing on Clean Solar Infrastructure',
+    category: 'environment',
+    categoryLabel: 'Environment',
+    location: 'Bhubaneswar Solar Array',
+    date: 'January 2025',
+    description: 'Chairperson Smt. Smitarani Panigrahi interacting with regional press at the newly commissioned rooftop solar installation.'
+  },
+  {
+    id: 'init-compost',
+    src: '/images/initiatives/compost-unit.jpg',
+    title: 'Automated Organic Composting Machine',
+    category: 'environment',
+    categoryLabel: 'Environment',
+    location: 'Bhubaneswar Eco Campus',
+    date: 'Zero-Waste Initiative',
+    description: 'In-house automated composting plant converting organic biomass and campus kitchen waste into rich natural bio-fertilizer.'
+  },
+  {
+    id: 'init-stp',
+    src: '/images/initiatives/stp-water-plant.jpg',
+    title: 'Sewage Treatment Plant (MBBR & UV Recycling)',
+    category: 'environment',
+    categoryLabel: 'Environment',
+    location: 'Bhubaneswar Water Care Unit',
+    date: 'Water Conservation',
+    description: 'Moving Bed Biofilm Reactor (MBBR) sewage treatment and UV purification plant recycling water sustainably.'
+  },
+  {
+    id: 'init-bins',
+    src: '/images/initiatives/waste-segregation-bins.jpg',
+    title: 'Three-Stream Source Waste Segregation System',
+    category: 'environment',
+    categoryLabel: 'Environment',
+    location: 'Campus & Field Hubs',
+    date: 'Zero-Waste Drive',
+    description: 'Color-coded Dry, Wet, and Plastic waste segregation stations promoting responsible sorting habits across students and staff.'
+  },
+  {
+    id: 'init-greenhouse',
+    src: '/images/initiatives/greenhouse-saffron.jpg',
+    title: 'Climate-Controlled Trident Green House',
+    category: 'campus',
+    categoryLabel: 'Campus & Facilities',
+    location: 'Bhubaneswar Research Wing',
+    date: 'Agri-Tech Innovation',
+    description: 'Fully air-conditioned poly house cultivating saffron, exotic flowers, and research crops under controlled micro-climates.'
+  },
+  {
+    id: 'init-polyhouse',
+    src: '/images/initiatives/polyhouse-organic.jpg',
+    title: 'Medicinal Plants & Organic Vegetables Poly House',
+    category: 'environment',
+    categoryLabel: 'Environment',
+    location: 'Bhubaneswar Botanical Wing',
+    date: 'Sustainable Farming',
+    description: 'Protected cultivation hub supporting medicinal flora, orchids, and chemical-free organic fruit and vegetable farming.'
+  },
+  {
+    id: 'init-blood-1',
+    src: '/images/initiatives/blood-donation-camp-1.jpg',
+    title: 'Voluntary Blood Donation & Youth Health Drive',
+    category: 'health',
+    categoryLabel: 'Public Health',
+    location: 'Bhubaneswar Campus Hall',
+    date: 'Community Health',
+    description: 'NSS and Youth Red Cross volunteers coordinating safe blood donation alongside medical staff and donors.'
+  },
+  {
+    id: 'init-blood-mega',
+    src: '/images/initiatives/mega-blood-donation.jpg',
+    title: 'Mega Blood Donation Camp With BMC Blood Bank',
+    category: 'health',
+    categoryLabel: 'Public Health',
+    location: 'Trident Campus, Bhubaneswar',
+    date: 'March 2024',
+    description: 'NSS & Youth Red Cross Mega Blood Donation Camp organized in collaboration with BMC Blood Bank and Sri Satya Sai Seva Organization.'
+  },
+  {
+    id: 'init-swachhta',
+    src: '/images/initiatives/swachhta-shramdaan.jpg',
+    title: 'Shramdaan Swachhta Cleanliness Campaign',
+    category: 'community',
+    categoryLabel: 'Community Welfare',
+    location: 'Bhubaneswar Campus Grounds',
+    date: 'Swachhta Drive',
+    description: 'Leadership, faculty, and NSS student volunteers joining hands in a morning cleanliness and community hygiene drive.'
+  },
+  {
+    id: 'init-plastic-free',
+    src: '/images/initiatives/plastic-free-meeting.jpg',
+    title: 'Plastic-Free Campus Policy Review Meet',
+    category: 'campus',
+    categoryLabel: 'Campus & Facilities',
+    location: 'Boardroom, Bhubaneswar',
+    date: 'Sustainability Review',
+    description: 'Smt. Smitarani Panigrahi and senior coordinators reviewing action plans for eliminating single-use plastics.'
+  },
+  {
+    id: 'init-womens-conclave',
+    src: '/images/initiatives/odisha-womens-conclave.jpg',
+    title: 'Odisha Women’s Conclave Youth Delegation',
+    category: 'community',
+    categoryLabel: 'Community Welfare',
+    location: 'Jayadev Bhawan, Bhubaneswar',
+    date: 'December 2023',
+    description: 'Volunteers and leadership team representing Ever Green Forum & Dinabandhu Foundation initiatives at Odisha Women’s Conclave.'
+  },
+  {
+    id: 'init-bput-conclave',
+    src: '/images/initiatives/bput-research-conclave.jpg',
+    title: 'BPUT Research Conclave at Trident Campus',
+    category: 'skilling',
+    categoryLabel: 'Skill Development',
+    location: 'Trident Academy of Technology',
+    date: 'December 2023',
+    description: 'Academic and engineering researchers convening on applied science, engineering innovation, and regional development.'
+  },
+  {
+    id: 'init-odsic',
+    src: '/images/initiatives/odsic-project-competition.jpg',
+    title: 'ODSIC 2024 Innovative Project Competition',
+    category: 'skilling',
+    categoryLabel: 'Skill Development',
+    location: 'TAT Auditorium, Bhubaneswar',
+    date: '2024 Edition',
+    description: 'Odisha Diploma Students Innovative Project Competition nurturing practical technical prototypes and industry skills.'
+  },
+  {
+    id: 'init-trash-craft',
+    src: '/images/initiatives/trash-to-craft.jpg',
+    title: 'Best-Out-Of-Waste Eco Fashion & Upcycling Showcase',
+    category: 'skilling',
+    categoryLabel: 'Skill Development',
+    location: 'Student Activity Wing',
+    date: 'Eco Innovation',
+    description: 'Students designing wearable apparel and creative crafts purely from recycled newspapers, packaging, and discarded materials.'
+  },
+  {
     id: 'photo-yoga',
     src: '/images/pillars/pillar-health.jpg',
     title: 'Community Yoga, Meditation & Holistic Health Program',

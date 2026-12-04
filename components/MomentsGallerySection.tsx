@@ -15,14 +15,53 @@ interface MomentCard {
 
 const MOMENT_CARDS: MomentCard[] = [
   {
-    badge: 'PUBLIC HEALTH • PURI DISTRICT',
-    title: 'Mobile Diagnostic Clinic in Coastal Hamlets',
+    badge: 'PUBLIC HEALTH • BLOOD & SANITATION',
+    title: 'Mega Blood Donation & Swachhta Drives',
     images: [
-      '/images/pillars/pillar-health.jpg',
-      '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
-      '/images/drive/photo_6_385022059_819309399981698_5885252841370628177_n.jpg',
-      '/images/drive/photo_7_385022926_819309253315046_273852854398458510_n.jpg',
-      '/images/drive/photo_10_385363863_819309229981715_364656010134523861_n.jpg'
+      '/images/initiatives/mega-blood-donation.jpg',
+      '/images/initiatives/blood-donation-camp-1.jpg',
+      '/images/initiatives/swachhta-shramdaan.jpg',
+      '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg'
+    ]
+  },
+  {
+    badge: 'CLEAN ENERGY • GREEN INFRASTRUCTURE',
+    title: 'Solar Power, Composting & Water Recycling',
+    images: [
+      '/images/initiatives/solar-inauguration.jpg',
+      '/images/initiatives/compost-unit.jpg',
+      '/images/initiatives/stp-water-plant.jpg',
+      '/images/initiatives/waste-segregation-bins.jpg'
+    ]
+  },
+  {
+    badge: 'AGRO-ECOLOGY • POLY HOUSE LABS',
+    title: 'Climate-Controlled Green House & Organics',
+    images: [
+      '/images/initiatives/greenhouse-saffron.jpg',
+      '/images/initiatives/polyhouse-organic.jpg',
+      '/images/initiatives/trash-to-craft.jpg',
+      '/images/drive/photo_47_IMG_20251219_155359.jpg'
+    ]
+  },
+  {
+    badge: 'CONCLAVES • INNOVATION & SKILLS',
+    title: 'BPUT Research & ODSIC Project Conclaves',
+    images: [
+      '/images/initiatives/bput-research-conclave.jpg',
+      '/images/initiatives/odsic-project-competition.jpg',
+      '/images/drive/photo_1__MG_2324.JPG',
+      '/images/drive/photo_35_Facilities12.JPG'
+    ]
+  },
+  {
+    badge: 'WOMEN & YOUTH • STATEWIDE OUTREACH',
+    title: 'Odisha Women’s Conclave & Plastic-Free Policy',
+    images: [
+      '/images/initiatives/odisha-womens-conclave.jpg',
+      '/images/initiatives/plastic-free-meeting.jpg',
+      '/images/initiatives/solar-press-interview.jpg',
+      '/images/drive/photo_45_IMG_20251219_155051.jpg'
     ]
   },
   {
@@ -32,48 +71,7 @@ const MOMENT_CARDS: MomentCard[] = [
       '/images/drive/photo_38_IMG_20250712_125403.jpg',
       '/images/drive/photo_40_IMG_20250712_130414.jpg',
       '/images/drive/photo_41_IMG_20250712_133612.jpg',
-      '/images/drive/photo_42_IMG_20250712_133746.jpg',
       '/images/drive/photo_43_IMG_20250712_134816.jpg'
-    ]
-  },
-  {
-    badge: 'ENVIRONMENT • KENDRAPARA MANGROVES',
-    title: 'Panchayat Youth Afforestation Drive',
-    images: [
-      '/images/pillars/pillar-environment.jpg',
-      '/images/drive/photo_47_IMG_20251219_155359.jpg',
-      '/images/drive/photo_18_475788975_122138965892513320_4797780344660842673_n.jpg',
-      '/images/drive/photo_44_IMG_20251219_154821.jpg'
-    ]
-  },
-  {
-    badge: 'COMMUNITY • BALASORE DISTRICT',
-    title: 'Village Gram Sabha & Micro-Enterprise Meet',
-    images: [
-      '/images/drive/photo_45_IMG_20251219_155051.jpg',
-      '/images/drive/photo_46_IMG_20251219_155154.jpg',
-      '/images/drive/photo_24_649725186_17900227023241395_1965993920680395895_n.jpg',
-      '/images/drive/photo_49_IMG_20251219_155507.jpg'
-    ]
-  },
-  {
-    badge: 'INFRASTRUCTURE • BHUBANESWAR ACADEMIC WING',
-    title: 'Modern IT Educational Infrastructure',
-    images: [
-      '/images/pillars/pillar-skill.jpg',
-      '/images/drive/photo_35_Facilities12.JPG',
-      '/images/drive/photo_36_IMG_8840.JPG',
-      '/images/drive/photo_37_IMG_20240229_114035.jpg'
-    ]
-  },
-  {
-    badge: 'CONVOCATION • MAIN TRAINING CAMPUS',
-    title: 'Certified Trainees Graduation & Placement',
-    images: [
-      '/images/drive/photo_1__MG_2324.JPG',
-      '/images/drive/photo_2_55508152_2106799479439589_3739223460182753280_n.jpg',
-      '/images/drive/photo_3_55541955_2106835156102688_8434230654446600192_n.jpg',
-      '/images/drive/photo_19_475810885_122138966672513320_6008051724389098794_n.jpg'
     ]
   }
 ];

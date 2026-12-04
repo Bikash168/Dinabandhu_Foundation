@@ -49,7 +49,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     sectionHeading: 'On-Ground Volunteering Opportunities',
     sectionDescription:
       'Whether you are a student, medical practitioner, engineer, educator, or retired professional, your grassroots participation accelerates lasting community change.',
-    image: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+    image: '/images/initiatives/swachhta-shramdaan.jpg',
     imageAlt: 'Dinabandhu Foundation field medical and community volunteering outreach',
     formTitle: 'Apply to Volunteer With Us',
     defaultInterest: 'Mobile Health Camps & Preventive Screening',
@@ -95,7 +95,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     sectionHeading: 'Transparent CSR Apex Integration via Indevin',
     sectionDescription:
       'Registered since 1999 under the Indian Trust Act 1882, Dinabandhu Foundation executes end-to-end district programs with baseline surveys, geo-tagged monitoring, and academic backing from Trident Academy of Technology.',
-    image: '/images/drive/photo_35_Facilities12.JPG',
+    image: '/images/initiatives/bput-research-conclave.jpg',
     imageAlt: 'Bhubaneswar Tech Campus and CSR Coordination Infrastructure',
     formTitle: 'Initiate a Corporate CSR Partnership Inquiry',
     formOrgLabel: 'Company / Organization Name *',
@@ -147,7 +147,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     sectionHeading: 'Co-Creating Scalable Impact Through Institutional Synergy',
     sectionDescription:
       'Combining Trident Academy of Technology research labs, SkillEM vocational hubs, and Indevin grassroots field operations creates a high-leverage platform for joint programs.',
-    image: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+    image: '/images/initiatives/plastic-free-meeting.jpg',
     imageAlt: 'Field partnership and community training session in Odisha',
     formTitle: 'Propose an Institutional Collaboration',
     formOrgLabel: 'Institution / NGO / Department Name *',
@@ -195,7 +195,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     sectionHeading: 'High-Leverage Grassroots Campaigns You Can Champion',
     sectionDescription:
       'Every rupee mobilized goes directly toward measurable village outcomes—from solar repair toolkits for rural youth to kitchen-garden seeds and diagnostic test kits.',
-    image: '/images/drive/photo_22_492248972_679440235027284_422606119096619358_n.jpeg',
+    image: '/images/initiatives/odisha-womens-conclave.jpg',
     imageAlt: 'Women empowerment and community fundraising impact in Odisha',
     formTitle: 'Start a Fundraising Campaign With Us',
     formOrgLabel: 'Group / Alumni Chapter / Campaign Name (Optional)',
@@ -243,7 +243,7 @@ export const GET_INVOLVED_PATHWAYS: GetInvolvedPathway[] = [
     sectionHeading: 'Experiential Internship Tracks for Driven Students',
     sectionDescription:
       'Open to undergraduate and postgraduate learners in Social Work (MSW), Public Health, Environmental Science, Engineering, Management, and Rural Development.',
-    image: '/images/drive/photo_37_IMG_20240229_114035.jpg',
+    image: '/images/initiatives/odsic-project-competition.jpg',
     imageAlt: 'Student and youth learning at Dinabandhu Foundation training center',
     formTitle: 'Apply for a Foundation Internship',
     formOrgLabel: 'College / University & Degree Program *',

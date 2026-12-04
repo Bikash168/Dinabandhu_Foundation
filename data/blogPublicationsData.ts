@@ -285,7 +285,7 @@ export const BLOG_STORIES: BlogArticle[] = [
       'Today, the group manages regular monthly supply contracts with 100% micro-credit discipline—demonstrating how dignity of livelihood empowers women to participate confidently in household and community decisions.',
     ],
     outcomeStat: '12 Women Earning • 100% Micro-Credit Discipline',
-    image: '/images/drive/photo_22_492248972_679440235027284_422606119096619358_n.jpeg',
+    image: '/images/initiatives/odisha-womens-conclave.jpg',
   },
   {
     id: 'ranjan-solar',
@@ -305,7 +305,7 @@ export const BLOG_STORIES: BlogArticle[] = [
       'With over 45 rooftop solar installations supported locally, green skilling turned clean energy adoption into sustainable village-level entrepreneurship earning ₹18,000+ monthly.',
     ],
     outcomeStat: '₹18,000+ Monthly Earnings • 45 Solar Units Supported',
-    image: '/images/drive/photo_37_IMG_20240229_114035.jpg',
+    image: '/images/initiatives/solar-inauguration.jpg',
   },
   {
     id: 'sanatan-water',
@@ -325,7 +325,7 @@ export const BLOG_STORIES: BlogArticle[] = [
       'Within one season, participating hamlets achieved a 65% reduction in seasonal water-borne illness cases across 400+ screened households.',
     ],
     outcomeStat: '65% Fewer Illness Cases • 400+ Families Screened',
-    image: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+    image: '/images/initiatives/mega-blood-donation.jpg',
   },
   {
     id: 'subrat-agro-waste',
@@ -345,6 +345,6 @@ export const BLOG_STORIES: BlogArticle[] = [
       'Today, 25 metric tons of agricultural waste has been diverted from burning, directly cutting chemical fertilizer expenses for 60 neighboring vegetable farmers.',
     ],
     outcomeStat: '25 Metric Tons Diverted • 60 Local Farmers Benefited',
-    image: '/images/pillars/pillar-environment.jpg',
+    image: '/images/initiatives/compost-unit.jpg',
   },
 ];

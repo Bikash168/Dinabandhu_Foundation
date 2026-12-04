@@ -15,10 +15,20 @@ const PILLAR_PHOTOS: Record<
 > = {
   health: [
     {
-      src: '/images/pillars/pillar-health.jpg',
-      title: 'Community Yoga & Holistic Wellness Program',
+      src: '/images/initiatives/mega-blood-donation.jpg',
+      title: 'Mega Blood Donation Camp (NSS & Youth Red Cross)',
       subtitle:
-        'Mindfulness, physical well-being and daily health awareness across campus & centers',
+        'Organized with BMC Blood Bank and Sri Satya Sai Seva Organization for community health resilience',
+    },
+    {
+      src: '/images/initiatives/blood-donation-camp-1.jpg',
+      title: 'Voluntary Blood Donation & Youth Care Volunteers',
+      subtitle: 'Trained student volunteers supporting blood donors and medical teams',
+    },
+    {
+      src: '/images/initiatives/swachhta-shramdaan.jpg',
+      title: 'Swachhta Cleanliness & Hygiene Drive',
+      subtitle: 'Community sanitation mobilization keeping environments clean and disease-free',
     },
     {
       src: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
@@ -28,28 +38,58 @@ const PILLAR_PHOTOS: Record<
   ],
   environment: [
     {
-      src: '/images/pillars/pillar-environment.jpg',
-      title: 'Solar Clean Energy Rooftop Generation',
+      src: '/images/initiatives/solar-inauguration.jpg',
+      title: 'On-Grid Rooftop Solar System Inauguration',
       subtitle:
-        'Decentralized solar renewable infrastructure and clean power adoption',
+        'Clean renewable solar installation inaugurated by Chairperson Smt. Smitarani Panigrahi',
     },
     {
-      src: '/images/drive/photo_47_IMG_20251219_155359.jpg',
-      title: 'Youth Mangrove & Forest Afforestation',
-      subtitle: 'Restoring natural cyclone protection in coastal belt',
+      src: '/images/initiatives/compost-unit.jpg',
+      title: 'Automated Organic Composting Machine',
+      subtitle: 'Zero-waste organic biomass conversion into eco-friendly agricultural compost',
+    },
+    {
+      src: '/images/initiatives/stp-water-plant.jpg',
+      title: 'Sewage Treatment Plant (MBBR & UV Recycling)',
+      subtitle: 'Advanced biofilm & UV wastewater treatment supporting water conservation',
+    },
+    {
+      src: '/images/initiatives/waste-segregation-bins.jpg',
+      title: 'Dry, Wet & Plastic Source Waste Segregation',
+      subtitle: 'Three-stream recycling culture across campus and rural awareness drives',
+    },
+    {
+      src: '/images/initiatives/greenhouse-saffron.jpg',
+      title: 'Climate-Controlled Saffron & Exotic Crop Green House',
+      subtitle: 'Protected agricultural innovation advancing resource efficiency',
+    },
+    {
+      src: '/images/initiatives/polyhouse-organic.jpg',
+      title: 'Medicinal & Organic Poly House Cultivation',
+      subtitle: 'Sustainable horticulture for medicinal flora, orchids & organic produce',
     },
   ],
   skills: [
     {
-      src: '/images/pillars/pillar-skill.jpg',
-      title: 'Academic Technical Library & Higher Skill Hub',
+      src: '/images/initiatives/bput-research-conclave.jpg',
+      title: 'BPUT Research Conclave 2023 at Trident Campus',
       subtitle:
-        'State-of-the-art educational infrastructure empowering students with industry knowledge',
+        'Uniting faculty, technical students, and industry mentors in applied engineering innovation',
     },
     {
-      src: '/images/drive/photo_38_IMG_20250712_125403.jpg',
-      title: 'Women SHG Skill & Stitching Hub',
-      subtitle: 'Garment manufacturing & self-reliance training',
+      src: '/images/initiatives/odsic-project-competition.jpg',
+      title: 'ODSIC 2024 Diploma Students Project Competition',
+      subtitle: 'Hands-on technical prototyping & innovation awards for emerging engineers',
+    },
+    {
+      src: '/images/initiatives/trash-to-craft.jpg',
+      title: 'Best-Out-Of-Waste Creative Upcycling Showcase',
+      subtitle: 'Youth developing sustainable green-design fashion & recycled prototypes',
+    },
+    {
+      src: '/images/initiatives/odisha-womens-conclave.jpg',
+      title: 'Odisha Women’s Conclave Youth Leadership',
+      subtitle: 'Women and youth leaders participating in state-level empowerment forums',
     },
   ],
 };

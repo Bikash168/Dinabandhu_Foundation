@@ -98,7 +98,7 @@ export const CAMPAIGN_EVENTS: CampaignEvent[] = [
     location: 'Bhubaneswar Campus, Khordha',
     desc: 'Annual symposium bringing together industry leaders, clean energy enterprises, faculty mentors, and 500 vocational trainees.',
     type: 'Conference',
-    image: '/images/drive/photo_1__MG_2324.JPG',
+    image: '/images/initiatives/bput-research-conclave.jpg',
   },
   {
     id: 'coastal-health-yatra',
@@ -107,7 +107,7 @@ export const CAMPAIGN_EVENTS: CampaignEvent[] = [
     location: 'Puri & Ganjam Districts',
     desc: 'Mobile preventive health van conducting borewell water testing, diabetes & BP screening, eye checkups, and nutritional awareness.',
     type: 'Health Camp',
-    image: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+    image: '/images/initiatives/mega-blood-donation.jpg',
   },
   {
     id: 'ddu-gky-mobilization',
@@ -116,7 +116,7 @@ export const CAMPAIGN_EVENTS: CampaignEvent[] = [
     location: 'Bhadrak, Khordha & Nuapada',
     desc: 'Career counselling camps guiding rural youth into placement-linked electrical, solar, computer, and industrial trades.',
     type: 'SkillEM Skilling',
-    image: '/images/drive/photo_43_IMG_20250712_134816.jpg',
+    image: '/images/initiatives/odsic-project-competition.jpg',
   },
   {
     id: 'swachhta-water-literacy',
@@ -125,7 +125,7 @@ export const CAMPAIGN_EVENTS: CampaignEvent[] = [
     location: '10 Districts in Odisha',
     desc: 'Door-to-door household water chlorination education, village sanitation drives, kitchen gardens, and youth clean-up rallies.',
     type: 'Sanitation & Ecology',
-    image: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+    image: '/images/initiatives/swachhta-shramdaan.jpg',
   },
 ];
 
@@ -138,7 +138,7 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
     location: 'Bhadrak & Khordha',
     summary:
       'A field documentary following SkillEM solar trainees from classroom hands-on wiring modules to managing rooftop arrays in coastal villages.',
-    thumbnail: '/images/pillars/pillar-environment.jpg',
+    thumbnail: '/images/initiatives/solar-press-interview.jpg',
   },
   {
     id: 'vid-mobile-clinic',
@@ -148,7 +148,7 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
     location: 'Ganjam & Koraput',
     summary:
       'Doctor consultations, water-quality diagnostics, and maternal nutrition workshops reaching underserved rural hamlets.',
-    thumbnail: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+    thumbnail: '/images/initiatives/blood-donation-camp-1.jpg',
   },
   {
     id: 'vid-agroforestry',
@@ -158,7 +158,7 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
     location: 'Koraput District',
     summary:
       'How native sapling nurseries, organic composting pits, and rainwater structures strengthen smallholder highland farms.',
-    thumbnail: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+    thumbnail: '/images/initiatives/polyhouse-organic.jpg',
   },
   {
     id: 'vid-legacy-1999',
@@ -168,7 +168,7 @@ export const VIDEO_HIGHLIGHTS: VideoHighlight[] = [
     location: 'Bhubaneswar, Odisha',
     summary:
       'Tracing the Foundation’s journey from Mrs. Shovana Devi’s 1999 vision in memory of Sri Dinabandhu Panigrahi to 10,000+ lives touched.',
-    thumbnail: '/images/drive/photo_35_Facilities12.JPG',
+    thumbnail: '/images/initiatives/plastic-free-meeting.jpg',
   },
 ];
 

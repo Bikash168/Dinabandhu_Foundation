@@ -107,7 +107,7 @@ export const IMPACT_STORIES: ImpactStory[] = [
     period: 'FY 2024–25',
     impactMetric: 'Monthly earnings ₹18,000+ • 45 Solar Installations Supported',
     sdg: 'SDG 1 & SDG 13',
-    image: '/images/drive/photo_37_IMG_20240229_114035.jpg',
+    image: '/images/initiatives/solar-inauguration.jpg',
     metrics: [
       { label: 'Monthly Earnings', value: '₹18,000+' },
       { label: 'Solar Units Maintained', value: '45 Systems' },
@@ -133,7 +133,7 @@ export const IMPACT_STORIES: ImpactStory[] = [
     period: 'FY 2024–25',
     impactMetric: '25 Metric Tons Bio-Waste Diverted • 60 Local Farmers Benefited',
     sdg: 'SDG 12 & SDG 13',
-    image: '/images/pillars/pillar-skill.jpg',
+    image: '/images/initiatives/compost-unit.jpg',
     metrics: [
       { label: 'Bio-Waste Diverted', value: '25 Tons' },
       { label: 'Farmers Supplied', value: '60 Farmers' },
@@ -159,7 +159,7 @@ export const IMPACT_STORIES: ImpactStory[] = [
     period: 'FY 2024–25',
     impactMetric: '12 Women in SHG Earning • 100% Repayment on Micro-Credit',
     sdg: 'SDG 5 & SDG 10',
-    image: '/images/drive/photo_22_492248972_679440235027284_422606119096619358_n.jpeg',
+    image: '/images/initiatives/odisha-womens-conclave.jpg',
     metrics: [
       { label: 'Active Women Producers', value: '12 Members' },
       { label: 'Micro-Credit Repayment', value: '100%' },
@@ -237,7 +237,7 @@ export const IMPACT_STORIES: ImpactStory[] = [
     period: 'FY 2025–26',
     impactMetric: 'Doorstep Preventive Counselling • Kitchen Garden Adoption',
     sdg: 'SDG 3 & SDG 10',
-    image: '/images/pillars/pillar-health.jpg',
+    image: '/images/initiatives/blood-donation-camp-1.jpg',
     metrics: [
       { label: 'Priority Group', value: 'Mothers & Infants' },
       { label: 'Delivery Vehicle', value: 'Mobile Health Van' },
@@ -263,7 +263,7 @@ export const IMPACT_STORIES: ImpactStory[] = [
     period: 'FY 2024–25',
     impactMetric: 'Native Sapling Plantation • Composting Adoption Across Hamlets',
     sdg: 'SDG 13 & SDG 15',
-    image: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+    image: '/images/initiatives/polyhouse-organic.jpg',
     metrics: [
       { label: 'Agro Zone', value: 'Highland Koraput' },
       { label: 'Practice Adopted', value: 'Agroforestry' },
@@ -289,7 +289,7 @@ export const IMPACT_STORIES: ImpactStory[] = [
     period: 'FY 2025–26',
     impactMetric: 'Watershed Recharge • Improved Dryland Crop Resilience',
     sdg: 'SDG 6 & SDG 13',
-    image: '/images/pillars/pillar-environment.jpg',
+    image: '/images/initiatives/stp-water-plant.jpg',
     metrics: [
       { label: 'Agro Zone', value: 'Western Drylands' },
       { label: 'Core Asset', value: 'Rainwater Structures' },

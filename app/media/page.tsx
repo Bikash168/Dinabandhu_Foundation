@@ -81,7 +81,7 @@ function MediaCornerContent() {
       location: 'Bhubaneswar Campus',
       desc: 'Annual symposium bringing together industry leaders, solar enterprises, and 500 vocational trainees.',
       type: 'Conference',
-      image: '/images/drive/photo_1__MG_2324.JPG',
+      image: '/images/initiatives/bput-research-conclave.jpg',
     },
     {
       title: 'Coastal Health & Safe Water Yatra',
@@ -89,7 +89,7 @@ function MediaCornerContent() {
       location: 'Puri & Ganjam Districts',
       desc: 'Mobile preventive health camp conducting water testing, eye checkups, and nutritional screening.',
       type: 'Health Camp',
-      image: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+      image: '/images/initiatives/mega-blood-donation.jpg',
     },
     {
       title: 'DDU-GKY & PMKVY Youth Mobilization Drives',
@@ -97,7 +97,7 @@ function MediaCornerContent() {
       location: 'Bhadrak, Khordha & Nuapada',
       desc: 'Free counseling sessions for 10th/12th dropouts and graduates linking to government-certified trades.',
       type: 'SkillEM Skilling',
-      image: '/images/drive/photo_43_IMG_20250712_134816.jpg',
+      image: '/images/initiatives/odsic-project-competition.jpg',
     },
     {
       title: 'Swachhta & Safe Water Community Literacy',
@@ -105,7 +105,7 @@ function MediaCornerContent() {
       location: '10 Districts in Odisha',
       desc: 'Door-to-door water chlorination education, toilet hygiene workshops, and youth clean-up rallies.',
       type: 'Sanitation',
-      image: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+      image: '/images/initiatives/swachhta-shramdaan.jpg',
     },
   ];
 
