@@ -8,12 +8,14 @@ interface SocialIconsProps {
   variant?: 'topbar' | 'navbar' | 'footer' | 'navy' | 'drawer' | 'card';
   className?: string;
   showLabels?: boolean;
+  transparent?: boolean;
 }
 
 export default function SocialIcons({
   variant = 'footer',
   className = '',
-  showLabels = false
+  showLabels = false,
+  transparent = false,
 }: SocialIconsProps) {
   const getIcon = (iconName: string, iconClassName: string) => {
     switch (iconName) {
@@ -112,7 +114,7 @@ export default function SocialIcons({
 
   if (variant === 'navbar') {
     return (
-      <div className={`flex items-center gap-1.5 xl:gap-2 ${className}`}>
+      <div className={`flex items-center gap-1 xl:gap-1.5 ${className}`}>
         {SOCIAL_LINKS.map((item) => (
           <a
             key={item.name}
@@ -120,7 +122,11 @@ export default function SocialIcons({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.ariaLabel}
-            className="w-7 h-7 xl:w-8 xl:h-8 rounded-full bg-[#F4F7FB] hover:bg-[#0504A5] text-[#193B8A] hover:text-white border border-slate-200 hover:border-[#0504A5] flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5 hover:shadow-md"
+            className={`w-7 h-7 xl:w-[30px] xl:h-[30px] rounded-full border flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5 hover:shadow-md ${
+              transparent
+                ? 'bg-white/15 hover:bg-white text-white hover:text-[#193B8A] border-white/40 hover:border-white backdrop-blur-sm'
+                : 'bg-[#F4F7FB] hover:bg-[#0504A5] text-[#193B8A] hover:text-white border-slate-200 hover:border-[#0504A5]'
+            }`}
             title={`${item.name} (${item.handle})`}
           >
             {getIcon(item.icon, 'w-3.5 h-3.5 xl:w-4 xl:h-4')}

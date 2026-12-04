@@ -315,7 +315,20 @@ export default function Navbar() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [expandedMobileId, setExpandedMobileId] = useState<string | null>(null);
+  const [isScrolled, setIsScrolled] = useState(false);
   const navRef = useRef<HTMLElement>(null);
+
+  const isHome = pathname === '/';
+  const isTransparent = isHome && !isScrolled;
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 36);
+    };
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const isNavItemActive = (item: NavItem) => {
     const cleanHref = item.href.split('?')[0];
@@ -354,42 +367,58 @@ export default function Navbar() {
 
   return (
     <>
-      {/* Main Header: white background with royal blue serif links, gold accent border & blue social icons */}
+      {/* Main Header: transparent over homepage hero, transitioning cleanly to white with blue text on scroll */}
       <header
         ref={navRef}
-        className="w-full sticky top-0 z-40 bg-white/95 backdrop-blur-md text-[#193B8A] shadow-md border-b-2 border-[#D6AD60]/60"
+        className={`w-full z-40 transition-all duration-300 ${
+          isHome ? 'fixed top-0 left-0 right-0' : 'sticky top-0'
+        } ${
+          isTransparent
+            ? 'bg-black/50 backdrop-blur-[2px] text-white border-b border-white/15'
+            : 'bg-white/95 backdrop-blur-md text-[#193B8A] shadow-md border-b-2 border-[#D6AD60]/60'
+        }`}
       >
-        <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-6 xl:px-10">
-          <div className="flex items-center justify-between h-16 sm:h-20 gap-2 sm:gap-3">
+        <div className="max-w-[1520px] mx-auto px-3 sm:px-5 lg:px-5 xl:px-5">
+          <div className="flex items-center justify-between h-16 sm:h-20 lg:h-[84px] gap-2">
             {/* Left: Official Logo in Crisp White Seal */}
-            <Link
-              href="/"
-              className="flex items-center gap-2 sm:gap-2.5 flex-1 lg:flex-initial lg:flex-shrink-0 min-w-0 group"
-              aria-label="Dinabandhu Foundation Home"
-            >
-              <div className="relative w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 flex-shrink-0 bg-white rounded-full p-1 shadow-sm ring-2 ring-[#D6AD60]/60 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
-                <Image
-                  src="/images/logo.png"
-                  alt="Dinabandhu Foundation Official Seal"
-                  width={56}
-                  height={56}
-                  className="object-contain w-full h-full"
-                  priority
-                />
-              </div>
-              <div className="flex flex-col lg:hidden min-w-0">
-                <span className="font-bold text-xs xs:text-sm sm:text-base text-[#0504A5] tracking-tight leading-tight truncate">
-                  DINABANDHU FOUNDATION
-                </span>
-                <span className="text-[9px] xs:text-[10px] text-[#193B8A]/85 truncate">
-                  Est. 1999 • Bhubaneswar, Odisha
-                </span>
-              </div>
-            </Link>
+            <div className="flex-1 lg:flex-none lg:w-auto xl:w-[172px] flex items-center justify-start min-w-0">
+              <Link
+                href="/"
+                className="flex items-center gap-2 sm:gap-2.5 min-w-0 group"
+                aria-label="Dinabandhu Foundation Home"
+              >
+                <div className="relative w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 xl:w-[70px] xl:h-[70px] flex-shrink-0 bg-white rounded-full p-0.5 shadow-sm ring-2 ring-[#D6AD60]/60 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
+                  <Image
+                    src="/images/logo.png"
+                    alt="Dinabandhu Foundation Official Seal"
+                    width={76}
+                    height={76}
+                    className="object-contain w-full h-full"
+                    priority
+                  />
+                </div>
+                <div className="flex flex-col lg:hidden min-w-0">
+                  <span
+                    className={`font-bold text-xs xs:text-sm sm:text-base tracking-tight leading-tight truncate ${
+                      isTransparent ? 'text-white drop-shadow-sm' : 'text-[#0504A5]'
+                    }`}
+                  >
+                    DINABANDHU FOUNDATION
+                  </span>
+                  <span
+                    className={`text-[9px] xs:text-[10px] truncate ${
+                      isTransparent ? 'text-white/90' : 'text-[#193B8A]/85'
+                    }`}
+                  >
+                    Est. 1999 • Bhubaneswar, Odisha
+                  </span>
+                </div>
+              </Link>
+            </div>
 
             {/* Center: Desktop Navigation Links */}
             <nav
-              className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1.5 2xl:gap-3 flex-1 min-w-0"
+              className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-1.5 flex-1 min-w-0"
               aria-label="Primary Navigation"
             >
               {NAV_ITEMS.map((item) => {
@@ -397,10 +426,15 @@ export default function Navbar() {
                 const hasSubItems = Boolean(item.subItems && item.subItems.length > 0);
                 const isOpen = openDropdown === item.id;
 
-                const linkClasses = `relative inline-flex items-center gap-0.5 xl:gap-1 font-serif text-[12.5px] xl:text-[14.5px] 2xl:text-[16px] font-semibold tracking-[0.01em] px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-1.5 xl:after:left-2 after:right-1.5 xl:after:right-2 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${isActive || isOpen
-                  ? 'text-[#0504A5] bg-blue-50 after:scale-x-100'
-                  : 'text-[#193B8A] hover:text-[#0504A5] hover:bg-blue-50/70 after:scale-x-0 hover:after:scale-x-100'
-                  }`;
+                const linkClasses = `relative inline-flex items-center justify-center gap-0.5 xl:gap-1 font-sans leading-none text-[15.5px] xl:text-[19px] 2xl:text-[21px] font-bold tracking-[0.01em] px-1.5 xl:px-2 2xl:px-2.5 py-2.5 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-1.5 xl:after:left-2 2xl:after:left-2.5 after:right-1.5 xl:after:right-2 2xl:after:right-2.5 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
+                  isTransparent
+                    ? isActive || isOpen
+                      ? 'text-white bg-white/20 backdrop-blur-sm after:scale-x-100 drop-shadow-[0_1px_4px_rgba(0,0,0,0.6)]'
+                      : 'text-white/95 hover:text-white hover:bg-white/15 after:scale-x-0 hover:after:scale-x-100 drop-shadow-[0_1px_4px_rgba(0,0,0,0.6)]'
+                    : isActive || isOpen
+                    ? 'text-[#0504A5] bg-blue-50 after:scale-x-100'
+                    : 'text-[#193B8A] hover:text-[#0504A5] hover:bg-blue-50/70 after:scale-x-0 hover:after:scale-x-100'
+                }`;
 
                 if (!hasSubItems) {
                   return (
@@ -427,8 +461,15 @@ export default function Navbar() {
                     >
                       <span>{item.label}</span>
                       <ChevronDown
-                        className={`w-3 h-3 xl:w-3.5 xl:h-3.5 flex-shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#0504A5]' : 'text-[#193B8A]/80'
-                          }`}
+                        className={`w-3 h-3 xl:w-3.5 xl:h-3.5 flex-shrink-0 transition-transform duration-200 ${
+                          isOpen ? 'rotate-180' : ''
+                        } ${
+                          isTransparent
+                            ? 'text-white/90'
+                            : isOpen
+                            ? 'text-[#0504A5]'
+                            : 'text-[#193B8A]/80'
+                        }`}
                       />
                     </Link>
 
@@ -439,7 +480,7 @@ export default function Navbar() {
                           : item.id === 'impact'
                             ? 'left-1/2 -translate-x-1/2'
                             : 'left-0'
-                          } ${item.subItems.length > 4 ? 'w-[490px]' : 'w-80'}`}
+                          } ${item.subItems.length > 4 ? 'w-[520px]' : 'w-80'}`}
                       >
                         <div
                           className={`bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200 border-t-[3px] border-t-[#D6AD60] p-3 ${item.subItems.length > 4
@@ -458,14 +499,14 @@ export default function Navbar() {
                                   }`}
                               >
                                 <strong
-                                  className={`block text-xs font-bold leading-snug ${isSubActive
+                                  className={`block text-[13px] font-bold leading-snug ${isSubActive
                                     ? 'text-[#0504A5]'
                                     : 'text-[#0B1B38] group-hover:text-[#0504A5]'
                                     }`}
                                 >
                                   {sub.label}
                                 </strong>
-                                <span className="block text-[11px] text-slate-500 leading-tight mt-0.5">
+                                <span className="block text-xs text-slate-500 leading-tight mt-0.5">
                                   {sub.description}
                                 </span>
                               </Link>
@@ -480,15 +521,19 @@ export default function Navbar() {
             </nav>
 
             {/* Right: Social Media Icons + Mobile Hamburger */}
-            <div className="flex items-center gap-2 sm:gap-3 xl:gap-4 flex-shrink-0">
+            <div className="flex items-center justify-end gap-2 sm:gap-3 lg:w-auto xl:w-[172px] flex-shrink-0">
               <div className="hidden sm:flex items-center">
-                <SocialIcons variant="navbar" />
+                <SocialIcons variant="navbar" transparent={isTransparent} />
               </div>
 
               <button
                 type="button"
                 onClick={() => setDrawerOpen(true)}
-                className="lg:hidden p-2 rounded-lg border border-slate-200 text-[#0504A5] hover:bg-blue-50 transition focus:outline-none focus:ring-2 focus:ring-[#193B8A]/40"
+                className={`lg:hidden p-2 rounded-lg border transition focus:outline-none focus:ring-2 ${
+                  isTransparent
+                    ? 'border-white/35 bg-white/10 text-white hover:bg-white/20 focus:ring-white/40'
+                    : 'border-slate-200 text-[#0504A5] hover:bg-blue-50 focus:ring-[#193B8A]/40'
+                }`}
                 aria-label="Open Navigation Menu"
               >
                 <Menu className="w-5 h-5 sm:w-6 sm:h-6" />
