@@ -51,7 +51,9 @@ module.exports = {
         }
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+        sans: ['Calibri', '"Myriad Pro"', '"Segoe UI"', 'sans-serif'],
+        serif: ['Calibri', '"Myriad Pro"', '"Segoe UI"', 'sans-serif'],
+        mono: ['Calibri', '"Myriad Pro"', '"Segoe UI"', 'sans-serif'],
       },
       animation: {
         'float': 'float 4s ease-in-out infinite',

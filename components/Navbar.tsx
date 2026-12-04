@@ -74,20 +74,247 @@ const NAV_ITEMS: NavItem[] = [
       },
     ],
   },
-  { id: 'work', label: 'What we do', href: '/what-we-do' },
-  { id: 'where', label: 'Where we work', href: '/where-we-work' },
-  { id: 'impact', label: 'Impact Stories', href: '/impact' },
-  { id: 'involved', label: 'Get Involved', href: '/get-involved' },
-  { id: 'media', label: 'Media Corner', href: '/media' },
-  { id: 'blog', label: 'Blog', href: '/blog' },
-  { id: 'contact', label: 'Contact Us', href: '/contact' },
+  {
+    id: 'work',
+    label: 'What we do',
+    href: '/what-we-do',
+    subItems: [
+      {
+        label: 'Health',
+        href: '/what-we-do/health',
+        description: 'Preventive care, screening, nutrition & rural health outreach',
+      },
+      {
+        label: 'Environment and Sustainability',
+        href: '/what-we-do/environment-and-sustainability',
+        description: 'Native afforestation, water conservation & climate resilience',
+      },
+      {
+        label: 'Skill Development',
+        href: '/what-we-do/skill-development',
+        description: 'Vocational training, digital literacy & green livelihoods',
+      },
+    ],
+  },
+  {
+    id: 'where',
+    label: 'Where we work',
+    href: '/where-we-work',
+    subItems: [
+      {
+        label: 'Odisha',
+        href: '/where-we-work/odisha',
+        description: 'Statewide grassroots presence across 7 geographic zones',
+      },
+      {
+        label: 'Districts Served',
+        href: '/where-we-work/districts-served',
+        description: '10 active operational districts from Bhadrak to Koraput',
+      },
+      {
+        label: 'Training Centres',
+        href: '/where-we-work/training-centres',
+        description: 'Campus labs, SkillEM hubs, agro centres & health vans',
+      },
+      {
+        label: 'Partner Institutions',
+        href: '/where-we-work/partner-institutions',
+        description: 'Trident Academy of Technology, SkillEM & Indevin synergy',
+      },
+      {
+        label: 'Beneficiary Profile',
+        href: '/where-we-work/beneficiary-profile',
+        description: 'Serving marginalized women, rural youth, farmers & infants',
+      },
+      {
+        label: 'Rural & Tribal Communities',
+        href: '/where-we-work/rural-and-tribal-communities',
+        description: 'Participatory village empowerment across 200+ rural pockets',
+      },
+    ],
+  },
+  {
+    id: 'impact',
+    label: 'Impact Stories',
+    href: '/impact',
+    subItems: [
+      {
+        label: 'Stories by Category',
+        href: '/impact/categories',
+        description: 'All field stories segregated across 4 core themes',
+      },
+      {
+        label: 'Green Skills & Clean Energy',
+        href: '/impact/green-skills',
+        description: 'Solar micro-enterprises, composting & certified trades',
+      },
+      {
+        label: 'Preventive Health & Water',
+        href: '/impact/health',
+        description: 'Mobile clinics, clean water drives & maternal wellness',
+      },
+      {
+        label: 'Women SHGs & Livelihoods',
+        href: '/impact/women-shgs',
+        description: 'Coastal & rural women collectives building self-reliance',
+      },
+      {
+        label: 'Environment & Climate Action',
+        href: '/impact/environment',
+        description: 'Tribal agroforestry, rainwater harvesting & resilience',
+      },
+      {
+        label: 'Evidence & Impact Data',
+        href: '/impact/evidence-data',
+        description: 'Baseline vs. outcome data, SDG KPIs & field logs',
+      },
+    ],
+  },
+  {
+    id: 'involved',
+    label: 'Get Involved',
+    href: '/get-involved',
+    subItems: [
+      {
+        label: 'Volunteer',
+        href: '/get-involved/volunteer',
+        description: 'On-ground health camps, tree plantations & mentoring',
+      },
+      {
+        label: 'Corporate CSR Partnership',
+        href: '/get-involved/corporate-csr-partnership',
+        description: 'Schedule VII CSR programs with 12AA & 80G compliance',
+      },
+      {
+        label: 'Collaborate / Partner With Us',
+        href: '/get-involved/collaborate',
+        description: 'Academic, NGO, employer & government alliances',
+      },
+      {
+        label: 'Fundraise For Us',
+        href: '/get-involved/fundraise',
+        description: 'Rally communities for village clinics & green skills',
+      },
+      {
+        label: 'Internship',
+        href: '/get-involved/internship',
+        description: 'Certified student field learning across social & tech domains',
+      },
+    ],
+  },
+  {
+    id: 'media',
+    label: 'Media Corner',
+    href: '/media',
+    subItems: [
+      {
+        label: 'News & Updates',
+        href: '/media/news-and-updates',
+        description: 'Latest field dispatches, milestones & announcements',
+      },
+      {
+        label: 'Events & Campaigns',
+        href: '/media/events-and-campaigns',
+        description: 'Conclaves, coastal health yatras & mobilization drives',
+      },
+      {
+        label: 'Photo Gallery',
+        href: '/media/photo-gallery',
+        description: 'Filterable field photography & zoomable lightbox',
+      },
+      {
+        label: 'Video Gallery',
+        href: '/media/video-gallery',
+        description: 'Documentaries & field stories on @DinabandhuFoundation',
+      },
+      {
+        label: 'Press Coverage',
+        href: '/media/press-coverage',
+        description: 'Media mentions, press briefs & official media kit',
+      },
+    ],
+  },
+  {
+    id: 'blog',
+    label: 'Blog',
+    href: '/blog',
+    subItems: [
+      {
+        label: 'Annual Reports',
+        href: '/blog/annual-reports',
+        description: 'Audited annual accounts & 12AA/80G statutory reports',
+      },
+      {
+        label: 'Impact Reports',
+        href: '/blog/impact-reports',
+        description: 'Thematic field evaluations across Health, Skills & CSR',
+      },
+      {
+        label: 'Newsletters',
+        href: '/blog/newsletters',
+        description: 'Quarterly village & coastal Odisha field bulletins',
+      },
+      {
+        label: 'Event Reports',
+        href: '/blog/event-reports',
+        description: 'Conclave proceedings, health yatras & training drives',
+      },
+      {
+        label: 'Blog / Stories of Change',
+        href: '/blog/stories-of-change',
+        description: 'Long-form essays & grassroots reflections from Odisha',
+      },
+      {
+        label: 'Success Stories',
+        href: '/blog/success-stories',
+        description: 'Verified milestones from trainees, SHGs & villages',
+      },
+    ],
+  },
+  {
+    id: 'contact',
+    label: 'Contact Us',
+    href: '/contact',
+    subItems: [
+      {
+        label: 'Contact Details',
+        href: '/contact/contact-details',
+        description: 'Official helpline, email, office hours & FAQs',
+      },
+      {
+        label: 'Head Office',
+        href: '/contact/head-office',
+        description: 'Central Trust Secretariat in Bhubaneswar, Odisha',
+      },
+      {
+        label: 'Training Centre Locations',
+        href: '/contact/training-centre-locations',
+        description: 'Campus labs, Bhadrak SkillEM hub & mobile units',
+      },
+      {
+        label: 'Enquiry Form',
+        href: '/contact/enquiry-form',
+        description: 'General support, volunteering & community queries',
+      },
+      {
+        label: 'Admission / Training Enquiry',
+        href: '/contact/admission-training-enquiry',
+        description: 'DDU-GKY/PMKVY trades & Trident academic counselling',
+      },
+      {
+        label: 'Partnership Enquiry',
+        href: '/contact/partnership-enquiry',
+        description: 'Schedule VII CSR, NGO & university collaborations',
+      },
+    ],
+  },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
-  const [aboutExpandedMobile, setAboutExpandedMobile] = useState(false);
+  const [expandedMobileId, setExpandedMobileId] = useState<string | null>(null);
   const navRef = useRef<HTMLElement>(null);
 
   const isNavItemActive = (item: NavItem) => {
@@ -160,9 +387,9 @@ export default function Navbar() {
               </div>
             </Link>
 
-            {/* Center: Desktop Navigation Links (Only About Us carries a submenu) */}
+            {/* Center: Desktop Navigation Links */}
             <nav
-              className="hidden lg:flex items-center justify-center gap-1 lg:gap-1.5 xl:gap-2.5 2xl:gap-4 flex-1 min-w-0"
+              className="hidden lg:flex items-center justify-center gap-0.5 xl:gap-1.5 2xl:gap-3 flex-1 min-w-0"
               aria-label="Primary Navigation"
             >
               {NAV_ITEMS.map((item) => {
@@ -170,11 +397,10 @@ export default function Navbar() {
                 const hasSubItems = Boolean(item.subItems && item.subItems.length > 0);
                 const isOpen = openDropdown === item.id;
 
-                const linkClasses = `relative inline-flex items-center gap-1 font-serif text-[13.5px] xl:text-[15.5px] 2xl:text-[17px] font-semibold tracking-[0.015em] px-2 xl:px-3 2xl:px-3.5 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-2 xl:after:left-3 after:right-2 xl:after:right-3 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${
-                  isActive || isOpen
-                    ? 'text-[#0504A5] bg-blue-50 after:scale-x-100'
-                    : 'text-[#193B8A] hover:text-[#0504A5] hover:bg-blue-50/70 after:scale-x-0 hover:after:scale-x-100'
-                }`;
+                const linkClasses = `relative inline-flex items-center gap-0.5 xl:gap-1 font-serif text-[12.5px] xl:text-[14.5px] 2xl:text-[16px] font-semibold tracking-[0.01em] px-1.5 xl:px-2 2xl:px-3 py-2 rounded-lg transition-all duration-200 whitespace-nowrap after:content-[''] after:absolute after:bottom-0.5 after:left-1.5 xl:after:left-2 after:right-1.5 xl:after:right-2 after:h-[2px] after:rounded-full after:bg-[#D6AD60] after:transition-transform after:duration-200 ${isActive || isOpen
+                  ? 'text-[#0504A5] bg-blue-50 after:scale-x-100'
+                  : 'text-[#193B8A] hover:text-[#0504A5] hover:bg-blue-50/70 after:scale-x-0 hover:after:scale-x-100'
+                  }`;
 
                 if (!hasSubItems) {
                   return (
@@ -201,15 +427,26 @@ export default function Navbar() {
                     >
                       <span>{item.label}</span>
                       <ChevronDown
-                        className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                          isOpen ? 'rotate-180 text-[#0504A5]' : 'text-[#193B8A]/80'
-                        }`}
+                        className={`w-3 h-3 xl:w-3.5 xl:h-3.5 flex-shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#0504A5]' : 'text-[#193B8A]/80'
+                          }`}
                       />
                     </Link>
 
                     {isOpen && item.subItems && (
-                      <div className="absolute top-full left-0 pt-2 z-50 w-[490px]">
-                        <div className="bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200 border-t-[3px] border-t-[#D6AD60] p-3 grid grid-cols-2 gap-1.5">
+                      <div
+                        className={`absolute top-full pt-2 z-50 ${['involved', 'media', 'blog', 'contact'].includes(item.id)
+                          ? 'right-0'
+                          : item.id === 'impact'
+                            ? 'left-1/2 -translate-x-1/2'
+                            : 'left-0'
+                          } ${item.subItems.length > 4 ? 'w-[490px]' : 'w-80'}`}
+                      >
+                        <div
+                          className={`bg-white text-slate-800 rounded-2xl shadow-2xl border border-slate-200 border-t-[3px] border-t-[#D6AD60] p-3 ${item.subItems.length > 4
+                            ? 'grid grid-cols-2 gap-1.5'
+                            : 'flex flex-col gap-1'
+                            }`}
+                        >
                           {item.subItems.map((sub) => {
                             const isSubActive = pathname === sub.href;
                             return (
@@ -217,16 +454,14 @@ export default function Navbar() {
                                 key={sub.href}
                                 href={sub.href}
                                 onClick={() => setOpenDropdown(null)}
-                                className={`block px-3 py-2.5 rounded-xl transition-colors group ${
-                                  isSubActive ? 'bg-blue-50/90' : 'hover:bg-[#F4F7FB]'
-                                }`}
+                                className={`block px-3 py-2.5 rounded-xl transition-colors group ${isSubActive ? 'bg-blue-50/90' : 'hover:bg-[#F4F7FB]'
+                                  }`}
                               >
                                 <strong
-                                  className={`block text-xs font-bold leading-snug ${
-                                    isSubActive
-                                      ? 'text-[#0504A5]'
-                                      : 'text-[#0B1B38] group-hover:text-[#0504A5]'
-                                  }`}
+                                  className={`block text-xs font-bold leading-snug ${isSubActive
+                                    ? 'text-[#0504A5]'
+                                    : 'text-[#0B1B38] group-hover:text-[#0504A5]'
+                                    }`}
                                 >
                                   {sub.label}
                                 </strong>
@@ -274,9 +509,8 @@ export default function Navbar() {
 
       {/* Slide-over Right Navigation Drawer for Mobile / Tablet */}
       <aside
-        className={`fixed top-0 right-0 h-full w-full max-w-[92vw] sm:max-w-md bg-white z-50 shadow-2xl flex flex-col justify-between transform transition-transform duration-300 ease-out ${
-          drawerOpen ? 'translate-x-0' : 'translate-x-full'
-        }`}
+        className={`fixed top-0 right-0 h-full w-full max-w-[92vw] sm:max-w-md bg-white z-50 shadow-2xl flex flex-col justify-between transform transition-transform duration-300 ease-out ${drawerOpen ? 'translate-x-0' : 'translate-x-full'
+          }`}
         aria-label="Mobile Navigation Menu"
       >
         {/* Drawer Top Header */}
@@ -319,6 +553,7 @@ export default function Navbar() {
             const hasSubItems = Boolean(item.subItems && item.subItems.length > 0);
 
             if (hasSubItems && item.subItems) {
+              const isMobileExpanded = expandedMobileId === item.id;
               return (
                 <div
                   key={item.id}
@@ -328,28 +563,26 @@ export default function Navbar() {
                     <Link
                       href={item.href}
                       onClick={() => setDrawerOpen(false)}
-                      className={`flex-1 px-4 py-3 text-sm font-bold transition ${
-                        isActive ? 'text-[#0504A5] bg-blue-50/70' : 'text-slate-800 hover:text-[#0504A5]'
-                      }`}
+                      className={`flex-1 px-4 py-3 text-sm font-bold transition ${isActive ? 'text-[#0504A5] bg-blue-50/70' : 'text-slate-800 hover:text-[#0504A5]'
+                        }`}
                     >
                       {item.label}
                     </Link>
                     <button
                       type="button"
-                      onClick={() => setAboutExpandedMobile(!aboutExpandedMobile)}
+                      onClick={() => setExpandedMobileId(isMobileExpanded ? null : item.id)}
                       className="px-3.5 py-3 text-slate-500 hover:text-[#0504A5] border-l border-slate-200"
-                      aria-label="Toggle About Us submenu"
-                      aria-expanded={aboutExpandedMobile}
+                      aria-label={`Toggle ${item.label} submenu`}
+                      aria-expanded={isMobileExpanded}
                     >
                       <ChevronDown
-                        className={`w-4 h-4 transition-transform ${
-                          aboutExpandedMobile ? 'rotate-180 text-[#0504A5]' : ''
-                        }`}
+                        className={`w-4 h-4 transition-transform ${isMobileExpanded ? 'rotate-180 text-[#0504A5]' : ''
+                          }`}
                       />
                     </button>
                   </div>
 
-                  {aboutExpandedMobile && (
+                  {isMobileExpanded && (
                     <div className="bg-[#F4F7FB] px-3 py-2.5 space-y-1 border-t border-slate-200">
                       {item.subItems.map((sub) => {
                         const isSubActive = pathname === sub.href;
@@ -358,16 +591,14 @@ export default function Navbar() {
                             key={sub.href}
                             href={sub.href}
                             onClick={() => setDrawerOpen(false)}
-                            className={`block py-1.5 px-2.5 rounded-lg transition group ${
-                              isSubActive ? 'bg-white' : 'hover:bg-white'
-                            }`}
+                            className={`block py-1.5 px-2.5 rounded-lg transition group ${isSubActive ? 'bg-white' : 'hover:bg-white'
+                              }`}
                           >
                             <strong
-                              className={`block text-xs ${
-                                isSubActive
-                                  ? 'text-[#0504A5]'
-                                  : 'text-[#0B1B38] group-hover:text-[#0504A5]'
-                              }`}
+                              className={`block text-xs ${isSubActive
+                                ? 'text-[#0504A5]'
+                                : 'text-[#0B1B38] group-hover:text-[#0504A5]'
+                                }`}
                             >
                               {sub.label}
                             </strong>
@@ -392,15 +623,14 @@ export default function Navbar() {
                   isContact
                     ? 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-white bg-[#0504A5] hover:bg-[#193B8A] transition shadow-sm'
                     : isActive
-                    ? 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-[#0504A5] bg-blue-50/90 border border-[#D6AD60]/50 transition'
-                    : 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:text-[#0504A5] hover:bg-blue-50/70 transition'
+                      ? 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-[#0504A5] bg-blue-50/90 border border-[#D6AD60]/50 transition'
+                      : 'flex items-center justify-between px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:text-[#0504A5] hover:bg-blue-50/70 transition'
                 }
               >
                 <span>{item.label}</span>
                 <ArrowRight
-                  className={`w-4 h-4 ${
-                    isContact ? 'text-blue-200' : isActive ? 'text-[#D6AD60]' : 'text-slate-400'
-                  }`}
+                  className={`w-4 h-4 ${isContact ? 'text-blue-200' : isActive ? 'text-[#D6AD60]' : 'text-slate-400'
+                    }`}
                 />
               </Link>
             );

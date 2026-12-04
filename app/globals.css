@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: Calibri, "Myriad Pro", "Segoe UI", sans-serif;
+  }
+}
+
 :root {
   /* 2-Color Combination from User Reference: */
   /* Color 1: Deep Terracotta Maroon (Door: #6b3a33) */
@@ -19,7 +30,7 @@
 body {
   color: var(--text-charcoal);
   background-color: var(--bg-cream);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: Calibri, "Myriad Pro", "Segoe UI", sans-serif;
   overflow-x: hidden;
 }
 
