@@ -63,19 +63,19 @@ export default function IntegratedVerticalsSection() {
               const shortName = v.name.replace(' of Technology', '');
               return (
                 <ScrollReveal key={v.name} animation="fade-up" delay={idx * 80}>
-                  <div className="py-8 sm:py-9 first:pt-6 last:pb-6 grid grid-cols-1 md:grid-cols-12 gap-5 items-start group hover:bg-[#F4F7FB]/60 px-2 sm:px-4 rounded-xl transition-colors">
+                  <div className="py-8 sm:py-9 first:pt-6 last:pb-6 grid grid-cols-1 md:grid-cols-12 gap-6 items-center group hover:bg-[#F4F7FB]/60 px-2 sm:px-4 rounded-xl transition-colors">
                     {/* Number & Official Logo Column */}
-                    <div className="md:col-span-4 flex md:flex-col items-center md:items-start justify-between gap-4">
-                      <span className="font-sans text-2xl sm:text-3xl font-bold text-[#D6AD60] leading-none">
+                    <div className="md:col-span-4 flex md:flex-col items-center justify-between md:justify-center gap-4 md:gap-5">
+                      <span className="font-sans text-2xl sm:text-3xl font-bold text-[#D6AD60] leading-none md:self-start">
                         {STEP_NUMBERS[idx]}
                       </span>
-                      <div className="h-12 w-32 flex items-center justify-end md:justify-start">
+                      <div className="h-20 sm:h-24 md:h-28 w-full max-w-[180px] sm:max-w-[210px] flex items-center justify-end md:justify-center">
                         <Image
                           src={v.logo}
                           alt={`${v.name} Official Logo`}
-                          width={140}
-                          height={48}
-                          className="max-h-11 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                          width={220}
+                          height={120}
+                          className="max-h-20 sm:max-h-24 md:max-h-28 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
                         />
                       </div>
                     </div>
