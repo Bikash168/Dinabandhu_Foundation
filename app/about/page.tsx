@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Link from 'next/link';
 import Image from 'next/image';
 import {
   CheckCircle2,
@@ -13,10 +14,17 @@ import {
   Leaf,
   HandHeart,
   ShieldCheck,
+  Scale,
+  HeartHandshake,
+  Sprout,
+  BookOpenCheck,
+  Download,
+  ArrowRight,
 } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
 import PageHeader from '@/components/PageHeader';
 import SectionDivider from '@/components/SectionDivider';
+import { FOUNDATION_META } from '@/data/foundationData';
 
 const LEADERSHIP_PROFILES = [
   {
@@ -96,6 +104,95 @@ const AREAS_OF_WORK = [
   },
 ];
 
+const CORE_VALUES = [
+  {
+    title: 'Transparency & Accountability',
+    description:
+      'Transparent, accountable and high-impact deployment of every fund entrusted to us across Schedule VII CSR mandates.',
+    icon: Scale,
+    accent: '#193B8A',
+  },
+  {
+    title: 'Inclusive Progress',
+    description:
+      'Equal access to world-standard opportunities for rural women, tribal youth and underprivileged communities.',
+    icon: HeartHandshake,
+    accent: '#D6AD60',
+  },
+  {
+    title: 'Sustainability',
+    description:
+      'Climate action, native afforestation and green skills that keep progress lasting for present and future generations.',
+    icon: Sprout,
+    accent: '#193B8A',
+  },
+  {
+    title: 'Empowerment Through Learning',
+    description:
+      'Education, aggressive positive thinking and practical skills that turn potential into dignified, steady livelihoods.',
+    icon: BookOpenCheck,
+    accent: '#D6AD60',
+  },
+];
+
+const TEAM_UNITS = [
+  {
+    src: '/images/drive/photo_1__MG_2324.JPG',
+    tag: 'Leadership',
+    title: 'Trustees & Directors',
+    desc: 'Guiding institutional strategy, higher technical education standards, and transparent governance.',
+  },
+  {
+    src: '/images/drive/photo_47_IMG_20251219_155359.jpg',
+    tag: 'Ecology',
+    title: 'Ecological Specialists',
+    desc: 'Leading native plantation drives, watershed management, soil conservation, and school eco-clubs.',
+  },
+  {
+    src: '/images/drive/photo_38_IMG_20250712_125403.jpg',
+    tag: 'SkillEM',
+    title: 'Master Trainers & Mobilizers',
+    desc: 'Executing DDU-GKY, PMKVY, solar installation, and women SHG trade courses with job linkages.',
+  },
+  {
+    src: '/images/drive/photo_15_472067853_122132348918513320_7317603235333479596_n.jpg',
+    tag: 'Health',
+    title: 'Field Health Coordinators',
+    desc: 'Managing mobile health screening clinics, maternal nutrition, and safe drinking-water awareness.',
+  },
+];
+
+const ANNUAL_REPORTS = [
+  {
+    title: 'Annual Audited Report 2025–26',
+    type: 'Statutory Report',
+    period: 'FY 2025-26',
+    size: '2.4 MB • PDF',
+    desc: 'Comprehensive financial statements, 12AA & 80G compliance audit, governance report, and beneficiary reach across 10 Odisha districts.',
+  },
+  {
+    title: 'Impact Assessment Report: Green Skills & Youth Livelihoods',
+    type: 'Impact Report',
+    period: '2024–2026',
+    size: '3.8 MB • PDF',
+    desc: 'Detailed analysis of 2,000+ trained youth, employment linkages, income upliftment data, and UN SDG alignment.',
+  },
+  {
+    title: 'Grassroots Health & Water Screening Report',
+    type: 'Field Study',
+    period: '2025–2026',
+    size: '1.9 MB • PDF',
+    desc: 'Findings from mobile preventive clinics in Ganjam, Koraput and Puri on seasonal water-borne diseases and community nutrition.',
+  },
+  {
+    title: 'Indevin CSR Apex Portfolio & Corporate Partnership Guide',
+    type: 'CSR Deck',
+    period: 'Current Edition',
+    size: '4.1 MB • PDF',
+    desc: 'Guidelines for corporate donors, CSR project matrices, monitoring methodologies, and tax-exemption mechanisms.',
+  },
+];
+
 export default function AboutPage() {
   return (
     <div className="w-full overflow-x-hidden">
@@ -108,10 +205,10 @@ export default function AboutPage() {
         bottomColor="#ffffff"
       />
 
-      {/* 2. OUR BACKGROUND & FOUNDER PORTRAIT */}
+      {/* 2. OUR STORY & FOUNDER PORTRAIT */}
       <section
         id="story"
-        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -163,7 +260,7 @@ export default function AboutPage() {
             </div>
 
             {/* Founder Archival Portrait Cameo Card */}
-            <div id="founder" className="lg:col-span-5">
+            <div id="founder" className="scroll-mt-24 lg:col-span-5">
               <ScrollReveal animation="fade-left">
                 <div className="bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white rounded-t-[4.5rem] rounded-b-2xl p-6 sm:p-8 shadow-2xl border border-white/15 border-t-4 border-t-[#D6AD60] space-y-5 text-center relative overflow-hidden group">
                   <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
@@ -217,10 +314,10 @@ export default function AboutPage() {
         <SectionDivider variant="slant-down" fillColor="#F4F7FB" />
       </section>
 
-      {/* 3. LEADERSHIP & GOVERNANCE - OPEN SPLIT PROFILES (NO BOXED CARDS) */}
+      {/* 3. LEADERSHIP & GOVERNANCE - OPEN SPLIT PROFILES */}
       <section
         id="governance"
-        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
@@ -297,14 +394,14 @@ export default function AboutPage() {
         <SectionDivider variant="slant-up" fillColor="#0B1B38" accentGold />
       </section>
 
-      {/* 4. THE TRUST - FULL-BLEED DARK NAVY CONSTITUTION BAND */}
+      {/* 4. THE TRUST & LEGAL STATUS - FULL-BLEED DARK NAVY CONSTITUTION BAND */}
       <section
         id="trust"
-        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white relative overflow-hidden"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#0B1B38] bg-gradient-to-br from-[#0B1B38] via-[#132959] to-[#0B1B38] text-white relative overflow-hidden"
       >
         <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 relative z-10">
-          <div id="legal" className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div id="legal" className="scroll-mt-28 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-4">
               <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs font-bold text-[#D6AD60] uppercase tracking-[0.18em]">
                 <ShieldCheck className="w-4 h-4" />
@@ -399,12 +496,12 @@ export default function AboutPage() {
         <SectionDivider variant="curve-convex" fillColor="#F4F7FB" />
       </section>
 
-      {/* 5. VISION & MISSION - OPEN BORDERLESS COLUMNS */}
+      {/* 5. VISION, MISSION & CORE VALUES */}
       <section
         id="vision"
-        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
       >
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-16">
           <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-300/80">
             {/* Vision Column */}
             <ScrollReveal animation="fade-right">
@@ -496,15 +593,112 @@ export default function AboutPage() {
               </div>
             </ScrollReveal>
           </div>
+
+          {/* Core Values Subsection (#core-values) */}
+          <div id="core-values" className="scroll-mt-28 pt-12 border-t border-slate-300/80 space-y-8">
+            <div className="max-w-2xl space-y-2">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
+                <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
+                  OUR GUIDING PRINCIPLES
+                </span>
+              </div>
+              <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0B1B38]">
+                Core Values That Anchor Every Initiative
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+              {CORE_VALUES.map((val, idx) => {
+                const Icon = val.icon;
+                return (
+                  <ScrollReveal key={val.title} animation="fade-up" delay={idx * 60}>
+                    <div
+                      className="pt-5 border-t-4 space-y-3 group"
+                      style={{ borderTopColor: val.accent }}
+                    >
+                      <div className="w-10 h-10 rounded-xl bg-white border border-slate-200 text-[#193B8A] flex items-center justify-center shadow-sm group-hover:bg-[#0B1B38] group-hover:text-[#D6AD60] transition-colors">
+                        <Icon className="w-5 h-5" />
+                      </div>
+                      <h3 className="font-serif text-lg font-bold text-[#0B1B38]">
+                        {val.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        {val.description}
+                      </p>
+                    </div>
+                  </ScrollReveal>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         <SectionDivider variant="peaks" fillColor="#ffffff" />
       </section>
 
-      {/* 6. OUR AREAS OF WORK - CLEAN NUMBERED EDITORIAL INDEX (NO CARDS) */}
+      {/* 6. OUR TEAM (#team) - PHOTO-FIRST FIELD EXECUTION DIRECTORY */}
+      <section
+        id="team"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
+      >
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
+          <ScrollReveal animation="fade-up">
+            <div className="max-w-2xl space-y-2.5 mb-12">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
+                <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
+                  OUR TEAM
+                </span>
+              </div>
+              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] tracking-tight">
+                Dedicated Team &amp; Field Execution Force
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600">
+                With a dedicated team of 20 professionals across Odisha, our personnel blend academic expertise, technical skills training, and grassroots social work.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7">
+            {TEAM_UNITS.map((member, idx) => (
+              <ScrollReveal key={member.title} animation="fade-up" delay={idx * 60}>
+                <figure className="group space-y-3">
+                  <div className="relative aspect-[16/10] w-full bg-[#0B1B38] rounded-2xl overflow-hidden shadow-md border border-slate-200/80">
+                    <Image
+                      src={member.src}
+                      alt={member.title}
+                      fill
+                      sizes="(max-width: 640px) 100vw, 25vw"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute top-2.5 left-2.5">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-[#0B1B38] bg-[#D6AD60] px-2.5 py-0.5 rounded-full shadow-sm">
+                        {member.tag}
+                      </span>
+                    </div>
+                  </div>
+                  <figcaption className="border-b border-slate-200 pb-4">
+                    <h3 className="font-serif font-bold text-[#0B1B38] text-base group-hover:text-[#193B8A] transition-colors">
+                      {member.title}
+                    </h3>
+                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">
+                      {member.desc}
+                    </p>
+                  </figcaption>
+                </figure>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+
+        <SectionDivider variant="curve-convex" fillColor="#F4F7FB" />
+      </section>
+
+      {/* 7. OUR AREAS OF WORK - NUMBERED EDITORIAL INDEX */}
       <section
         id="areas-of-work"
-        className="pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-[#F4F7FB] bg-texture-grid-light relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20">
           <ScrollReveal animation="fade-up">
@@ -532,7 +726,7 @@ export default function AboutPage() {
               return (
                 <ScrollReveal key={area.title} animation="fade-up" delay={idx * 50} className="h-full">
                   <div
-                    className={`h-full py-6 sm:py-7 border-b border-slate-200 flex items-start gap-4 sm:gap-5 group hover:bg-[#F4F7FB]/70 transition-colors px-2 sm:px-4 ${
+                    className={`h-full py-6 sm:py-7 border-b border-slate-200 flex items-start gap-4 sm:gap-5 group hover:bg-white/80 transition-colors px-2 sm:px-4 ${
                       idx % 2 === 0 ? 'md:border-r md:border-slate-200 md:pr-8' : 'md:pl-8'
                     }`}
                   >
@@ -554,6 +748,76 @@ export default function AboutPage() {
                 </ScrollReveal>
               );
             })}
+          </div>
+        </div>
+
+        <SectionDivider variant="slant-down" fillColor="#ffffff" />
+      </section>
+
+      {/* 8. ANNUAL REPORTS (#annual-reports) - AUDITED PUBLICATIONS LEDGER */}
+      <section
+        id="annual-reports"
+        className="scroll-mt-24 pt-14 pb-24 sm:pt-20 sm:pb-28 bg-white bg-texture-dots-light relative overflow-hidden"
+      >
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div className="max-w-2xl space-y-2">
+              <div className="inline-flex items-center gap-3">
+                <span className="w-6 h-[1.5px] bg-[#D6AD60]" />
+                <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#9A7B3E] uppercase">
+                  AUDITED PUBLICATIONS
+                </span>
+              </div>
+              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#0B1B38] tracking-tight">
+                Annual Reports &amp; Statutory Filings
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-600">
+                Access audited financial accounts, Section 12AA &amp; 80G compliance reports, and field assessment studies.
+              </p>
+            </div>
+
+            <Link
+              href="/media?tab=reports"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#193B8A] hover:text-[#0B1B38] transition-colors flex-shrink-0"
+            >
+              <span>View Full Publications Archive</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+
+          <div className="border-t border-b border-slate-200 divide-y divide-slate-200">
+            {ANNUAL_REPORTS.map((rep) => (
+              <div
+                key={rep.title}
+                className="py-5 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4 hover:bg-[#F4F7FB]/70 px-2 sm:px-4 transition-colors"
+              >
+                <div className="space-y-1 max-w-3xl">
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#193B8A] bg-[#F4F7FB] px-2.5 py-0.5 rounded-full border border-[#D6AD60]/40">
+                      {rep.type}
+                    </span>
+                    <span className="text-xs font-mono text-slate-500">{rep.period}</span>
+                    <span className="text-[11px] font-mono text-slate-400">• {rep.size}</span>
+                  </div>
+                  <h3 className="font-serif text-base sm:text-lg font-bold text-[#0B1B38]">
+                    {rep.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    {rep.desc}
+                  </p>
+                </div>
+
+                <div className="flex-shrink-0">
+                  <a
+                    href={`mailto:${FOUNDATION_META.email}?subject=Request%20Report%20${encodeURIComponent(rep.title)}`}
+                    className="btn-shine inline-flex items-center gap-1.5 bg-[#0B1B38] hover:bg-[#193B8A] text-white text-xs font-semibold px-4 py-2 rounded-full transition-all shadow-sm"
+                  >
+                    <Download className="w-3.5 h-3.5 text-[#D6AD60]" />
+                    <span>Request PDF</span>
+                  </a>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
 

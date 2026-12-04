@@ -120,7 +120,7 @@ export default function SocialIcons({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={item.ariaLabel}
-            className="w-7 h-7 xl:w-8 xl:h-8 rounded-full bg-white/12 hover:bg-[#D6AD60] text-white hover:text-[#0B1B38] border border-white/25 hover:border-[#D6AD60] flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5 hover:shadow-md"
+            className="w-7 h-7 xl:w-8 xl:h-8 rounded-full bg-[#F4F7FB] hover:bg-[#0504A5] text-[#193B8A] hover:text-white border border-slate-200 hover:border-[#0504A5] flex items-center justify-center transition-all duration-200 shadow-sm hover:-translate-y-0.5 hover:shadow-md"
             title={`${item.name} (${item.handle})`}
           >
             {getIcon(item.icon, 'w-3.5 h-3.5 xl:w-4 xl:h-4')}
