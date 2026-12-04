@@ -127,7 +127,7 @@ export default function HeroCarousel() {
 
       {/* Reduced & Centered Content Box */}
       <div className="relative z-10 w-full max-w-2xl mx-auto px-14 sm:px-6">
-        <div className="bg-[#0B1B38]/65 backdrop-blur-sm border border-white/20 rounded-2xl px-6 py-6 sm:px-10 sm:py-8 text-center shadow-2xl space-y-3 sm:space-y-4 transition-all duration-500">
+        <div className="bg-[#0B1B38]/60 backdrop-blur-md border border-[#D6AD60]/45 ring-1 ring-white/15 rounded-tl-[3.5rem] rounded-br-[3.5rem] rounded-tr-lg rounded-bl-lg px-7 py-6 sm:px-12 sm:py-8 text-center shadow-2xl space-y-3 sm:space-y-4 transition-all duration-500">
           <h1 className="font-sans text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight drop-shadow-sm">
             {currentSlide.title}
           </h1>

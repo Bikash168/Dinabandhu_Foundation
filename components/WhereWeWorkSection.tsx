@@ -117,12 +117,12 @@ export default function WhereWeWorkSection() {
             </div>
           </ScrollReveal>
 
-          <div className="mt-8 sm:mt-10 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="mt-8 sm:mt-10 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-4 gap-8 border-t border-slate-200 pt-8">
             {UN_SDGS.map((sdg, idx) => (
-              <ScrollReveal key={sdg.sdg} animation="fade-up" delay={idx * 70} className="h-full">
+              <ScrollReveal key={sdg.sdg} animation="fade-up" delay={idx * 70}>
                 <div
-                  className="h-full bg-white rounded-tl-md rounded-tr-2xl rounded-bl-2xl rounded-br-[3rem] p-5 sm:p-6 border border-slate-100 border-l-4 shadow-[0_10px_30px_-10px_rgba(11,27,56,0.08)] hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300 group"
-                  style={{ borderLeftColor: sdg.color }}
+                  className="pt-5 border-t-4 space-y-2.5 group"
+                  style={{ borderTopColor: sdg.color }}
                 >
                   <span
                     className="inline-block text-[10px] font-bold tracking-widest uppercase px-2.5 py-0.5 rounded-full text-white shadow-sm"
@@ -130,10 +130,10 @@ export default function WhereWeWorkSection() {
                   >
                     {sdg.sdg}
                   </span>
-                  <h4 className="font-serif text-base font-bold text-[#0B1B38] mt-1.5 group-hover:text-[#193B8A] transition-colors">
+                  <h4 className="font-sans text-base font-bold text-[#0B1B38] group-hover:text-[#193B8A] transition-colors">
                     {sdg.title}
                   </h4>
-                  <p className="text-xs text-slate-500 leading-relaxed mt-2">
+                  <p className="text-xs text-slate-600 leading-relaxed">
                     {sdg.description}
                   </p>
                 </div>

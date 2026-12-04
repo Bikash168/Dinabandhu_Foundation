@@ -11,7 +11,6 @@ import { FOUNDATION_META } from '@/data/foundationData';
 export default function OurImpactSection() {
   return (
     <section className="pt-16 pb-24 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32 bg-gradient-to-br from-[#22469E] via-[#1B3A86] to-[#132963] text-white relative overflow-hidden">
-      {/* Texture & Subtle Ambient Light Glows */}
       <div className="absolute inset-0 bg-texture-dark-grid pointer-events-none" />
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       <div
@@ -35,7 +34,7 @@ export default function OurImpactSection() {
               <span className="w-6 sm:w-8 h-[1px] bg-white/35" />
             </div>
 
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-[2.35rem] font-bold text-white leading-tight mt-3">
+            <h2 className="font-sans text-2xl sm:text-3xl lg:text-[2.35rem] font-bold text-white leading-tight mt-3">
               27 Years of Grassroots Change Across Odisha
             </h2>
 
@@ -48,22 +47,19 @@ export default function OurImpactSection() {
           </div>
         </ScrollReveal>
 
-        {/* 6 Stat Cards (3x2 on desktop) */}
-        <div className="mt-10 sm:mt-12 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 max-w-4xl mx-auto">
+        {/* Borderless Architectural KPI Hairline Matrix (Zero Pill Cards) */}
+        <div className="mt-10 sm:mt-14 max-w-5xl mx-auto border-t border-b border-white/20 grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-3">
           {FOUNDATION_META.stats.map((stat, idx) => (
-            <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60} className="h-full">
-              <div className="h-full bg-white/10 backdrop-blur-md border border-white/20 rounded-[2.5rem] px-6 py-7 sm:px-7 sm:py-8 text-center hover:bg-white/15 hover:border-[#D6AD60]/55 hover:-translate-y-1.5 transition-all duration-300 shadow-lg relative group">
-                <span
-                  className="block w-8 h-[2px] bg-[#D6AD60]/60 group-hover:w-14 group-hover:bg-[#D6AD60] transition-all duration-300 mx-auto mb-3 rounded-full"
-                  aria-hidden="true"
-                />
-                <span className="font-serif text-3xl sm:text-4xl font-bold text-[#D6AD60] block leading-none tracking-tight">
+            <ScrollReveal key={stat.label} animation="fade-up" delay={idx * 60}>
+              <div className="py-7 sm:py-9 px-5 text-center border-b xs:border-b border-white/15 lg:border-r lg:[&:nth-child(3n)]:border-r-0 lg:[&:nth-child(n+4)]:border-b-0 xs:[&:nth-child(odd)]:border-r group hover:bg-white/[0.04] transition-colors">
+                <span className="block w-8 h-[2px] bg-[#D6AD60]/60 group-hover:w-14 group-hover:bg-[#D6AD60] transition-all duration-300 mx-auto mb-3 rounded-full" />
+                <span className="font-sans text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-[#D6AD60] block leading-none tracking-tight">
                   <AnimatedCounter value={stat.value} />
                 </span>
-                <span className="text-xs sm:text-sm font-bold text-white block mt-2.5">
+                <span className="text-xs sm:text-sm font-bold text-white block mt-3">
                   {stat.label}
                 </span>
-                <span className="text-[11px] text-blue-100/75 block mt-1">
+                <span className="text-[11px] sm:text-xs text-blue-100/80 block mt-1">
                   {stat.detail}
                 </span>
               </div>

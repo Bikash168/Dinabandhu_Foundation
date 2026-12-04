@@ -16,7 +16,7 @@ import LatestUpdatesSection from '@/components/LatestUpdatesSection';
 
 export default function HomePage() {
   return (
-    <div className="w-full overflow-x-hidden">
+    <div className="w-full overflow-x-clip">
       {/* 1. HERO SECTION - FULL-BLEED CAROUSEL WITH FROSTED PILLAR CARD */}
       <HeroCarousel />
 
