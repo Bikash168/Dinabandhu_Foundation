@@ -30,14 +30,14 @@ export default function Footer() {
       <div className="absolute inset-0 bg-texture-noise pointer-events-none" />
       {/* Subtle Decorative Logo Watermark in Bottom-Right Background */}
       <div
-        className="pointer-events-none select-none absolute -bottom-16 -right-14 sm:-bottom-20 sm:-right-16 w-64 h-64 sm:w-80 sm:h-80 lg:w-[26rem] lg:h-[26rem] opacity-[0.08] z-0"
+        className="pointer-events-none select-none absolute bottom-4 right-4 sm:bottom-6 sm:right-8 w-72 h-28 sm:w-96 sm:h-36 lg:w-[28rem] lg:h-[10.5rem] opacity-[0.07] z-0"
         aria-hidden="true"
       >
         <Image
-          src="/images/logo.png"
+          src="/images/logo-white.png"
           alt=""
           fill
-          sizes="(max-width: 640px) 256px, (max-width: 1024px) 320px, 416px"
+          sizes="(max-width: 640px) 288px, (max-width: 1024px) 384px, 448px"
           className="object-contain"
         />
       </div>
@@ -46,23 +46,18 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
           {/* Col 1: Brand, Heritage Summary & Social Icons */}
           <div className="sm:col-span-2 lg:col-span-4 space-y-4">
-            <Link href="/" className="inline-flex items-center gap-3 group">
-              <div className="bg-white p-0.5 rounded-full shadow-md ring-2 ring-white/20 flex-shrink-0 w-11 h-11 flex items-center justify-center transition-transform group-hover:scale-105">
-                <Image
-                  src="/images/logo.png"
-                  alt="Dinabandhu Foundation Seal"
-                  width={44}
-                  height={44}
-                  className="object-contain w-full h-full"
-                />
-              </div>
-              <span className="font-serif font-bold text-white text-base sm:text-lg tracking-wide">
-                DINABANDHU FOUNDATION
-              </span>
+            <Link href="/" className="inline-flex items-center group">
+              <Image
+                src="/images/logo-white.png"
+                alt="SACRED Foundation — Odisha's climate champion"
+                width={220}
+                height={80}
+                className="h-14 sm:h-16 w-auto object-contain transition-transform group-hover:scale-[1.03]"
+              />
             </Link>
 
             <p className="text-xs sm:text-[13px] text-slate-300/90 leading-relaxed max-w-sm">
-              Conceptualised in 1999 by Mrs. Shovana Devi in memory of (Late) Sri Dinabandhu Panigrahi (1917–1997), Dinabandhu Foundation bridges world-standard education with grassroots socio-economic empowerment across Odisha.
+              SACRED Foundation (Dinabandhu Foundation) — Odisha&apos;s climate champion conceptualised in 1999 by Mrs. Shovana Devi in memory of (Late) Sri Dinabandhu Panigrahi (1917–1997), bridging world-standard education with grassroots socio-economic empowerment across Odisha.
             </p>
 
             <div className="pt-1 space-y-2.5">
@@ -154,7 +149,7 @@ export default function Footer() {
       <div className="border-t border-white/10 relative z-10">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-10 lg:px-14 xl:px-20 py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] sm:text-xs text-slate-400 text-center sm:text-left">
           <p>
-            © 1999–2026 Dinabandhu Foundation. All Rights Reserved. Regd. under Indian Trust Act 1882.
+            © 1999–2026 SACRED Foundation / Dinabandhu Foundation. All Rights Reserved. Regd. under Indian Trust Act 1882.
           </p>
           <div className="flex items-center gap-2.5 sm:gap-3 text-slate-300 flex-wrap justify-center font-serif">
             <Link href="/about#legal" className="hover:text-[#D6AD60] transition-colors">

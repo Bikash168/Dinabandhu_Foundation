@@ -380,39 +380,21 @@ export default function Navbar() {
       >
         <div className="max-w-[1520px] mx-auto px-3 sm:px-5 lg:px-5 xl:px-5">
           <div className="flex items-center justify-between h-16 sm:h-20 lg:h-[84px] gap-2">
-            {/* Left: Official Logo in Crisp White Seal */}
+            {/* Left: Transparent Official Logo (White Text over Dark Overlay, Dark Text over White Header) */}
             <div className="flex-1 lg:flex-none lg:w-auto xl:w-[172px] flex items-center justify-start min-w-0">
               <Link
                 href="/"
-                className="flex items-center gap-2 sm:gap-2.5 min-w-0 group"
-                aria-label="Dinabandhu Foundation Home"
+                className="flex items-center min-w-0 group"
+                aria-label="SACRED Foundation — Dinabandhu Foundation Home"
               >
-                <div className="relative w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 xl:w-[70px] xl:h-[70px] flex-shrink-0 bg-white rounded-full p-0.5 shadow-sm ring-2 ring-[#D6AD60]/60 flex items-center justify-center transition-transform group-hover:scale-105 duration-200">
-                  <Image
-                    src="/images/logo.png"
-                    alt="Dinabandhu Foundation Official Seal"
-                    width={76}
-                    height={76}
-                    className="object-contain w-full h-full"
-                    priority
-                  />
-                </div>
-                <div className="flex flex-col lg:hidden min-w-0">
-                  <span
-                    className={`font-bold text-xs xs:text-sm sm:text-base tracking-tight leading-tight truncate ${
-                      isTransparent ? 'text-white drop-shadow-sm' : 'text-[#0504A5]'
-                    }`}
-                  >
-                    DINABANDHU FOUNDATION
-                  </span>
-                  <span
-                    className={`text-[9px] xs:text-[10px] truncate ${
-                      isTransparent ? 'text-white/90' : 'text-[#193B8A]/85'
-                    }`}
-                  >
-                    Est. 1999 • Bhubaneswar, Odisha
-                  </span>
-                </div>
+                <Image
+                  src={isTransparent ? '/images/logo-white.png' : '/images/logo.png'}
+                  alt="SACRED Foundation — Odisha's climate champion"
+                  width={220}
+                  height={80}
+                  className="h-11 sm:h-12 lg:h-14 xl:h-[60px] w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03] drop-shadow-sm"
+                  priority
+                />
               </Link>
             </div>
 
@@ -561,23 +543,13 @@ export default function Navbar() {
         {/* Drawer Top Header */}
         <div className="p-5 sm:p-6 border-b border-white/15 flex items-center justify-between bg-[#0504A5] text-white">
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 relative flex-shrink-0 bg-white rounded-full p-1 shadow-md ring-2 ring-white/25 flex items-center justify-center">
-              <Image
-                src="/images/logo.png"
-                alt="Logo"
-                width={44}
-                height={44}
-                className="object-contain w-full h-full"
-              />
-            </div>
-            <div>
-              <span className="font-extrabold text-sm text-white block leading-tight">
-                DINABANDHU FOUNDATION
-              </span>
-              <span className="text-[10px] font-medium text-blue-100 uppercase">
-                Est. 1999 • Bhubaneswar
-              </span>
-            </div>
+            <Image
+              src="/images/logo-white.png"
+              alt="SACRED Foundation Logo"
+              width={165}
+              height={60}
+              className="h-11 w-auto object-contain flex-shrink-0"
+            />
           </div>
 
           <button

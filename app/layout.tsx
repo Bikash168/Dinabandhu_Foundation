@@ -11,7 +11,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Dinabandhu Foundation | Est. 1999 • Bhubaneswar, Odisha',
+  title: "SACRED Foundation • Dinabandhu Foundation | Odisha's Climate Champion",
   description: 'Nurturing Healthy Communities, Resilient Ecosystems & Skilled Lives. Registered Trust (1999) under Indian Trust Act 1882, Section 12AA & 80G Certified.',
   keywords: [
     'Dinabandhu Foundation',
